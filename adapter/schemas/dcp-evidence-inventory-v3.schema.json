@@ -1,0 +1,593 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/dcp-evidence-inventory-v3.schema.json",
+  "title": "Data-Centric complete pre-terminal evidence inventory v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scientific_profile_id",
+    "subject_id",
+    "terminal",
+    "universes",
+    "counts",
+    "failed_mandatory_gate_counts",
+    "relationship_semantics",
+    "same_table_alias_overlaps",
+    "defects",
+    "gates",
+    "outside_treatment_annotations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "m2m-adapter-dcp-evidence-inventory-v3"
+    },
+    "scientific_profile_id": {
+      "const": "M2M_ADAPTER_PREINTEGRATION_V3"
+    },
+    "subject_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "terminal": {
+      "enum": [
+        "EMITTED_EXPLICIT_ADAPTED_INPUT",
+        "UNSUPPORTED_MANDATORY_EVIDENCE",
+        "NON_BIJECTIVE_ENTITY_MAPPING"
+      ]
+    },
+    "universes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "parser_types",
+        "explicit_orm_entities",
+        "explicit_table_annotations",
+        "partial_table_evidence",
+        "treatment_eligible_tables",
+        "emitted_tables",
+        "explicit_table_names",
+        "entity_owned_fields"
+      ],
+      "properties": {
+        "parser_types": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "count",
+            "entities"
+          ],
+          "properties": {
+            "count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "entities": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/entity"
+              }
+            }
+          }
+        },
+        "explicit_orm_entities": {
+          "$ref": "#/$defs/id_set"
+        },
+        "explicit_table_annotations": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "count",
+            "annotation_ids",
+            "canonical_ids"
+          ],
+          "properties": {
+            "count": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "annotation_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            },
+            "canonical_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "uniqueItems": true
+            }
+          }
+        },
+        "partial_table_evidence": {
+          "$ref": "#/$defs/id_set"
+        },
+        "treatment_eligible_tables": {
+          "$ref": "#/$defs/id_set"
+        },
+        "emitted_tables": {
+          "$ref": "#/$defs/id_set"
+        },
+        "explicit_table_names": {
+          "$ref": "#/$defs/id_set"
+        },
+        "entity_owned_fields": {
+          "$ref": "#/$defs/id_set"
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "annotation_facts_inspected",
+        "exact_entity_annotations",
+        "exact_table_annotations",
+        "explicit_column_names",
+        "co_targeted_primary_keys",
+        "explicit_join_column_names",
+        "global_repeated_primary_key_name_entities",
+        "same_table_column_join_alias_overlaps",
+        "failed_mandatory_gates",
+        "entity_owned_fields",
+        "inspected_entity_owned_fields",
+        "fields_without_explicit_column_join_or_id",
+        "exact_column_annotations",
+        "exact_id_annotations",
+        "exact_join_column_annotations",
+        "column_annotated_fields",
+        "id_annotated_fields",
+        "join_column_annotated_fields",
+        "valid_explicit_column_fields"
+      ],
+      "properties": {
+        "annotation_facts_inspected": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "exact_entity_annotations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "exact_table_annotations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "explicit_column_names": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "co_targeted_primary_keys": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "explicit_join_column_names": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "global_repeated_primary_key_name_entities": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "same_table_column_join_alias_overlaps": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "failed_mandatory_gates": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "entity_owned_fields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "inspected_entity_owned_fields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "fields_without_explicit_column_join_or_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "exact_column_annotations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "exact_id_annotations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "exact_join_column_annotations": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "column_annotated_fields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "id_annotated_fields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "join_column_annotated_fields": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "valid_explicit_column_fields": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "failed_mandatory_gate_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "relationship_semantics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "observed_join_column_source_names",
+        "authoritative_database_relationships",
+        "authority_status",
+        "reason"
+      ],
+      "properties": {
+        "observed_join_column_source_names": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "authoritative_database_relationships": {
+          "type": "null"
+        },
+        "authority_status": {
+          "const": "UNKNOWN"
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "same_table_alias_overlaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entity_id",
+          "table_name",
+          "column_name",
+          "join_column_name"
+        ],
+        "properties": {
+          "entity_id": {
+            "type": "string"
+          },
+          "table_name": {
+            "type": "string"
+          },
+          "column_name": {
+            "type": "string"
+          },
+          "join_column_name": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "defects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/defect"
+      }
+    },
+    "gates": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/gate"
+      }
+    },
+    "outside_treatment_annotations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "annotation",
+          "target_canonical_id",
+          "target_kind",
+          "target_source_pointer",
+          "rejection_reason"
+        ],
+        "properties": {
+          "annotation": {
+            "$ref": "#/$defs/annotation"
+          },
+          "target_canonical_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "target_kind": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "target_source_pointer": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "rejection_reason": {
+            "const": "EXACT_JPA_ANNOTATION_OUTSIDE_ENTITY_OWNED_TREATMENT_TARGETS"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id_set": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "count",
+        "canonical_ids"
+      ],
+      "properties": {
+        "count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "canonical_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonical_id",
+        "semantic_key",
+        "source_pointer"
+      ],
+      "properties": {
+        "canonical_id": {
+          "type": "string"
+        },
+        "semantic_key": {
+          "type": "string"
+        },
+        "source_pointer": {
+          "type": "string",
+          "pattern": "^/entities/[0-9]+$"
+        }
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "annotation_id",
+        "resolved_kind",
+        "source_pointer",
+        "span",
+        "members"
+      ],
+      "properties": {
+        "annotation_id": {
+          "type": "string"
+        },
+        "resolved_kind": {
+          "type": "string"
+        },
+        "source_pointer": {
+          "type": "string",
+          "pattern": "^/annotation_facts/[0-9]+$"
+        },
+        "span": {
+          "type": "object"
+        },
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonical_id",
+        "semantic_key",
+        "source_pointer",
+        "column_annotations",
+        "id_annotations",
+        "join_column_annotations",
+        "missing_requirements",
+        "native_targets",
+        "evidence_status",
+        "explicit_column_identity_valid"
+      ],
+      "properties": {
+        "canonical_id": {
+          "type": "string"
+        },
+        "semantic_key": {
+          "type": "string"
+        },
+        "source_pointer": {
+          "type": "string",
+          "pattern": "^/entities/[0-9]+$"
+        },
+        "column_annotations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/annotation"
+          }
+        },
+        "id_annotations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/annotation"
+          }
+        },
+        "join_column_annotations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/annotation"
+          }
+        },
+        "missing_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "native_targets": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_status": {
+          "enum": [
+            "EXPLICIT_ANNOTATION_EVIDENCE",
+            "NO_EXPLICIT_COLUMN_JOIN_OR_ID"
+          ]
+        },
+        "explicit_column_identity_valid": {
+          "type": "boolean"
+        }
+      }
+    },
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonical_id",
+        "semantic_key",
+        "source_pointer",
+        "entity_annotations",
+        "table_annotations",
+        "explicit_table_name",
+        "fields",
+        "missing_requirements",
+        "locally_complete",
+        "native_target"
+      ],
+      "properties": {
+        "canonical_id": {
+          "type": "string"
+        },
+        "semantic_key": {
+          "type": "string"
+        },
+        "source_pointer": {
+          "type": "string",
+          "pattern": "^/entities/[0-9]+$"
+        },
+        "entity_annotations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/annotation"
+          }
+        },
+        "table_annotations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/annotation"
+          }
+        },
+        "explicit_table_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "fields": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/field"
+          }
+        },
+        "missing_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "locally_complete": {
+          "type": "boolean"
+        },
+        "native_target": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "defect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "terminal",
+        "requirement",
+        "message",
+        "entity_id",
+        "field_id",
+        "parser_fact_ids"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "terminal": {
+          "enum": [
+            "UNSUPPORTED_MANDATORY_EVIDENCE",
+            "NON_BIJECTIVE_ENTITY_MAPPING"
+          ]
+        },
+        "requirement": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "entity_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "field_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parser_fact_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/structured-failure-v3.schema.json",
+  "title": "Adapter structured failure v3",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "scientific_profile_id", "terminal", "code", "adapter_id", "treatment_id", "subject_id", "message", "failed_requirement_ids", "missing_or_invalid_evidence", "prohibited_substitutions_avoided", "emitted_native_artifact", "requirement_status_path", "loss_ids", "parser_diagnostics"],
+  "properties": {
+    "schema_version": {"const": "m2m-adapter-structured-failure-v3"},
+    "scientific_profile_id": {"const": "M2M_ADAPTER_PREINTEGRATION_V3"},
+    "terminal": {"enum": ["UNSUPPORTED_MANDATORY_EVIDENCE", "INVALID_PARSER_PACKAGE", "NON_BIJECTIVE_ENTITY_MAPPING", "INVALID_NATIVE_SHAPE", "LOSS_POLICY_VIOLATION"]},
+    "code": {"type": "string", "minLength": 1}, "adapter_id": {"type": "string", "minLength": 1}, "treatment_id": {"type": "string", "minLength": 1}, "subject_id": {"type": "string", "minLength": 1},
+    "message": {"type": "string", "minLength": 1},
+    "failed_requirement_ids": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "missing_or_invalid_evidence": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "prohibited_substitutions_avoided": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+    "emitted_native_artifact": {"const": false},
+    "requirement_status_path": {"const": "requirement-status.json"},
+    "loss_ids": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "parser_diagnostics": {"type": "array", "items": {"type": "object"}}
+  }
+}

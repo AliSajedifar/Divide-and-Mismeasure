@@ -1,0 +1,82 @@
+"""Normative V2 input contract, distinct from the V1 package contract."""
+
+from .dcp_v2_policy import MODE
+
+LOSSES = {
+    "source_schema_is_not_deployed_database": True,
+    "native_algorithm_equivalence": "NOT_ESTABLISHED",
+    "endpoint_resolution_changes_native_name_heuristics": True,
+    "multi_owner_conflicts_reduce_direct_constraints": True,
+    "unknown_deployed_values": "UNKNOWN",
+    "actual_label_conflicts": None,
+    "label_conflict_state": "NOT_EXECUTED",
+    "all_unseeded_behavior": "Possible; report degeneracy, do not infer normal effectiveness.",
+    "no_direct_owner_means": "No owner in the proved relation; persistence use is not inferred.",
+    "ownerless_joins": "Retained database tables with construction contributors; no synthetic file unit.",
+    "file_granularity": "UNCHANGED_AUTHORED_PRODUCTION_GO_FILES",
+    "numeric_features_embeddings_clusters": "NOT_COMPUTED",
+    "runtime_database_validation": "NOT_RUN",
+}
+REQUIREMENTS = {
+    "selected_tables_columns_ordered_keys": "PRESENT_SOURCE_VALIDATED",
+    "explicit_ordered_fk_endpoints": "PRESENT_SOURCE_VALIDATED",
+    "complete_zero_one_many_ownership": "PRESENT_SOURCE_VALIDATED",
+    "source_documents_all_original_units": "PRESENT_AUTHENTICATED_BYTES",
+    "source_structure": "AUTHENTICATED_EXISTING_MO2OM_MEMBER_REFERENCES",
+    "mandatory_unknowns": [],
+    "go_consumer_frontend": "NOT_IMPLEMENTED",
+    "endpoint_aware_method_loader": "NOT_IMPLEMENTED",
+    "future_label_transfer": "PURE_POLICY_IMPLEMENTED_NOT_METHOD_INTEGRATED",
+    "embedding_assets_and_clustering": "NOT_RUN",
+    "deployed_database_parity": "UNKNOWN",
+}
+CONTRACT = {
+    "input_mode": MODE,
+    "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+    "native_ready": False,
+    "consumer_bridge": "NOT_IMPLEMENTED",
+    "method_execution": "NOT_RUN",
+    "authority": "CLOSED_SELECTED_SOURCE_DECLARATIONS_ONLY",
+    "member_roles": {
+        "data.json": "Original table/column names and PK/local-FK tokens for table text; foreignKeys is NOT endpoint identity.",
+        "relationships.json": "Authoritative scoped effective FKs, ordered source/target table/column IDs, target keys, actions, all declaration occurrences.",
+        "schema-evidence.json": "Complete effective schema, original observations, source/default provenance and ordered source transitions.",
+        "original-source-observations.json": "Complete unchanged prior candidate observations; reference evidence, not accepted semantic values or execution instructions.",
+        "table-order.json": "Stable table IDs in explicit text-document order.",
+        "file-ownership.json": "Every original authored production file, exact zero/one/many direct table IDs.",
+        "source-documents.jsonl": "Unchanged complete UTF-8 source text for each original authored production file; source SHA-256 and IDs.",
+        "source-structure-reference.json": "Bound existing file-call axes and contributions; do not infer a new graph or regenerate other methods.",
+    },
+    "relationship_interface": {
+        "implementation": "dcp_v2_policy.endpoint_index and relationship_context",
+        "forbidden": "First matching PK name, local-FK/PK spelling equality, dropping composite components, table-name-only deduplication.",
+        "outgoing": "Iterate each effective relationship once; exact referenced table and ordered key. Expand its ordered local column names for text without renaming.",
+        "singleton": "One distinct source table references this exact target table and ordered target key; repeated declarations do not increase multiplicity.",
+        "incoming": "Distinct source table IDs pointing to this table via explicit endpoints; preserve all constraints separately.",
+        "text_factors": "Retain native outgoing 3/2 and incoming 4/3 repetition constants; endpoint grouping semantics change, native equivalence unverified.",
+    },
+    "label_transfer": {
+        "implementation": "dcp_v2_policy.transfer_labels",
+        "input": "Complete file ownership plus later table_id -> cluster_label map. Labels must come from actual table clustering.",
+        "seed": "Single owner or unanimous labels across every owned table: one hard seed per original file.",
+        "conflict": "TABLE_LABEL_CONFLICT; retain all table labels; no hard seed and no transfer constraints; route unchanged file to remaining source.",
+        "no_owner": "NO_DIRECT_OWNER; retain the file and route to remaining source; not a claim of no persistence use.",
+        "pending": "Incomplete table labels: TABLE_LABEL_PENDING, no hard seed. UNKNOWN ownership blocks package publication.",
+    },
+    "remaining_source_interface": {
+        "input": "Exact unit_id/path/source text and later one source vector per admitted file; exact file-call axis; table labels; direct seeds and remaining unit IDs.",
+        "routing": "Keep all files once in AllVectors_; pass only unanimous direct seeds in labeledClasses/labeledVectors. Conflicts, no owners and pending labels remain unseeded.",
+        "constraint_rule": "Only direct seeds create transferred label constraints. A file cannot belong to multiple seed groups.",
+        "all_unseeded": "Explicit degeneracy signal; integration must define/report behavior before experiments; no effectiveness claim.",
+        "status": "INTERFACE_SPECIFIED_BRIDGE_NOT_IMPLEMENTED",
+    },
+    "deferred": [
+        "Go source frontend and exact-ID method loader",
+        "endpoint text enrichment",
+        "source/table embeddings and required assets",
+        "table clustering",
+        "apply label transfer to real table labels",
+        "remaining source classification and evaluation",
+    ],
+    "algorithms": "No embedding, similarity, reward, clustering, constraint weights or community algorithm implemented or executed here.",
+}

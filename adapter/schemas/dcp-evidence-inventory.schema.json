@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/dcp-evidence-inventory.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "subject_id", "terminal", "universes", "counts", "same_table_alias_overlaps", "defects", "gates"],
+  "properties": {
+    "schema_version": {"const": "m2m-dcp-evidence-inventory-v1"},
+    "subject_id": {"type": "string", "minLength": 1},
+    "terminal": {
+      "enum": [
+        "EMITTED_EXPLICIT_ADAPTED_INPUT",
+        "UNSUPPORTED_MANDATORY_EVIDENCE",
+        "NON_BIJECTIVE_ENTITY_MAPPING"
+      ]
+    },
+    "universes": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["parser_types", "exact_orm_entity_candidates", "valid_explicit_table_identities", "complete_treatment_entities"],
+      "properties": {
+        "parser_types": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["count", "entities"],
+          "properties": {
+            "count": {"type": "integer", "minimum": 0},
+            "entities": {"type": "array", "items": {"$ref": "#/$defs/entity"}}
+          }
+        },
+        "exact_orm_entity_candidates": {"$ref": "#/$defs/id_set"},
+        "valid_explicit_table_identities": {"$ref": "#/$defs/id_set"},
+        "complete_treatment_entities": {"$ref": "#/$defs/id_set"}
+      }
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "annotation_facts_inspected",
+        "exact_entity_annotations",
+        "exact_table_annotations",
+        "explicit_column_names",
+        "co_targeted_primary_keys",
+        "explicit_join_column_names",
+        "global_repeated_primary_key_name_entities",
+        "same_table_column_join_alias_overlaps"
+      ],
+      "properties": {
+        "annotation_facts_inspected": {"$ref": "#/$defs/count"},
+        "exact_entity_annotations": {"$ref": "#/$defs/count"},
+        "exact_table_annotations": {"$ref": "#/$defs/count"},
+        "explicit_column_names": {"$ref": "#/$defs/count"},
+        "co_targeted_primary_keys": {"$ref": "#/$defs/count"},
+        "explicit_join_column_names": {"$ref": "#/$defs/count"},
+        "global_repeated_primary_key_name_entities": {"$ref": "#/$defs/count"},
+        "same_table_column_join_alias_overlaps": {"$ref": "#/$defs/count"}
+      }
+    },
+    "same_table_alias_overlaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["entity_id", "table_name", "column_name", "join_column_name"],
+        "properties": {
+          "entity_id": {"type": "string", "minLength": 1},
+          "table_name": {"type": "string", "minLength": 1},
+          "column_name": {"type": "string", "minLength": 1},
+          "join_column_name": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "defects": {"type": "array", "items": {"$ref": "#/$defs/defect"}},
+    "gates": {"type": "array", "items": {"$ref": "#/$defs/gate"}}
+  },
+  "$defs": {
+    "count": {"type": "integer", "minimum": 0},
+    "nullable_string": {"type": ["string", "null"]},
+    "string_array": {"type": "array", "items": {"type": "string"}},
+    "id_set": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["count", "canonical_ids"],
+      "properties": {
+        "count": {"$ref": "#/$defs/count"},
+        "canonical_ids": {"$ref": "#/$defs/string_array"}
+      }
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonical_id", "semantic_key", "source_pointer"],
+      "properties": {
+        "canonical_id": {"type": "string", "minLength": 1},
+        "semantic_key": {"type": "string", "minLength": 1},
+        "source_pointer": {"type": "string", "pattern": "^/entities/[0-9]+$"}
+      }
+    },
+    "annotation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["annotation_id", "resolved_kind", "source_pointer", "span", "members"],
+      "properties": {
+        "annotation_id": {"type": "string", "minLength": 1},
+        "resolved_kind": {"type": "string", "minLength": 1},
+        "source_pointer": {"type": "string", "pattern": "^/annotation_facts/[0-9]+$"},
+        "span": {"type": "object"},
+        "members": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "field": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonical_id", "semantic_key", "source_pointer", "column_annotations", "id_annotations", "join_column_annotations", "missing_requirements", "native_targets"],
+      "properties": {
+        "canonical_id": {"type": "string", "minLength": 1},
+        "semantic_key": {"type": "string", "minLength": 1},
+        "source_pointer": {"type": "string", "pattern": "^/entities/[0-9]+$"},
+        "column_annotations": {"type": "array", "items": {"$ref": "#/$defs/annotation"}},
+        "id_annotations": {"type": "array", "items": {"$ref": "#/$defs/annotation"}},
+        "join_column_annotations": {"type": "array", "items": {"$ref": "#/$defs/annotation"}},
+        "missing_requirements": {"$ref": "#/$defs/string_array"},
+        "native_targets": {"$ref": "#/$defs/string_array"}
+      }
+    },
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["canonical_id", "semantic_key", "source_pointer", "entity_annotations", "table_annotations", "explicit_table_name", "fields", "missing_requirements", "locally_complete", "native_target"],
+      "properties": {
+        "canonical_id": {"type": "string", "minLength": 1},
+        "semantic_key": {"type": "string", "minLength": 1},
+        "source_pointer": {"type": "string", "pattern": "^/entities/[0-9]+$"},
+        "entity_annotations": {"type": "array", "items": {"$ref": "#/$defs/annotation"}},
+        "table_annotations": {"type": "array", "items": {"$ref": "#/$defs/annotation"}},
+        "explicit_table_name": {"$ref": "#/$defs/nullable_string"},
+        "fields": {"type": "array", "items": {"$ref": "#/$defs/field"}},
+        "missing_requirements": {"$ref": "#/$defs/string_array"},
+        "locally_complete": {"type": "boolean"},
+        "native_target": {"$ref": "#/$defs/nullable_string"}
+      }
+    },
+    "defect": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "terminal", "requirement", "message", "entity_id", "field_id", "parser_fact_ids"],
+      "properties": {
+        "code": {"type": "string", "minLength": 1},
+        "terminal": {"enum": ["UNSUPPORTED_MANDATORY_EVIDENCE", "NON_BIJECTIVE_ENTITY_MAPPING"]},
+        "requirement": {"type": "string", "minLength": 1},
+        "message": {"type": "string", "minLength": 1},
+        "entity_id": {"$ref": "#/$defs/nullable_string"},
+        "field_id": {"$ref": "#/$defs/nullable_string"},
+        "parser_fact_ids": {"$ref": "#/$defs/string_array"}
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "upstream_revision": "a1c870ce19b4755b0bf343e2d9145bd5a0920185",
+  "variant": "benchmark-adapted-java-worker",
+  "files": {
+    "EvaluationMeasures.py": {
+      "bytes": 7406,
+      "sha256": "7a24079bc6eed41c21d3ad913efb97a2714d6624591338e0e73d9ca483d142de"
+    },
+    "HDBSCAN/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "HDBSCAN/preprocess.py": {
+      "bytes": 779,
+      "sha256": "bb24ad77338f03e804fa2fd2763d7a963ab411c438a2eb9c0ba377e9cd91d2c3"
+    },
+    "Mo2oM.py": {
+      "bytes": 8628,
+      "sha256": "a5b6d7c6998b6a4d7c47f93cbdf0c18bacb8cb659e6da2f6ee0fb1acce974a89"
+    },
+    "Mo2oM/JavaParser/ClassScanner.java": {
+      "bytes": 2808,
+      "sha256": "c15faf091714eda6ee6992b44c5ff0caab7f9f6fce1fb0d2e278725551e5975e"
+    },
+    "Mo2oM/JavaParser/Parser.java": {
+      "bytes": 5547,
+      "sha256": "0d25eae7fea3de343aa08084e5b62a80c44a43f255669b9dc62e4948d5896aad"
+    },
+    "Mo2oM/JavaParser/lib/javaparser-core-3.25.5-SNAPSHOT.jar": {
+      "bytes": 1399366,
+      "sha256": "91516af747d993f0a1bbee6790c7f72d0c270717dbc4af85d2092429d3b6c04b"
+    },
+    "Mo2oM/JavaParser/lib/json-20230618.jar": {
+      "bytes": 73447,
+      "sha256": "7004007a9fd87fe1d86f673b472c0372e5bc50bacb724c029a6112d7c4b4a640"
+    },
+    "Mo2oM/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "Mo2oM/clustering.py": {
+      "bytes": 4923,
+      "sha256": "df927a225a485dd34e40ac2572f12bf9452545909522b19a41ddc3dde5a1a227"
+    },
+    "Mo2oM/main.py": {
+      "bytes": 6209,
+      "sha256": "e98d4a7ae92c4b2911dcc0fd12b91c01ab3fce586efd4007530842f828e11200"
+    },
+    "Mo2oM/nocd/__init__.py": {
+      "bytes": 120,
+      "sha256": "b0f460ca44375b186fafdba39ccec0ea826d9e5aeb78bd850f64315cab058250"
+    },
+    "Mo2oM/nocd/data.py": {
+      "bytes": 2163,
+      "sha256": "01b698b9ca498deb448872cb5e2e857cfdbfebde2e3cc17d1859892e21d67df7"
+    },
+    "Mo2oM/nocd/generate.py": {
+      "bytes": 1301,
+      "sha256": "20b1edf3480ec4ce2a673cbe918150ef0933e834af9e99fa013b5710b97bd54d"
+    },
+    "Mo2oM/nocd/metrics/__init__.py": {
+      "bytes": 54,
+      "sha256": "98c0bd96df18bc2ee371c1c00cc191cb4d9b29a870585f4b079db85a586c0227"
+    },
+    "Mo2oM/nocd/metrics/supervised.py": {
+      "bytes": 4077,
+      "sha256": "4049a95e0d3e7a573d6ebffa195df35881670f595b8238687145b4300f18a1d3"
+    },
+    "Mo2oM/nocd/metrics/unsupervised.py": {
+      "bytes": 3210,
+      "sha256": "b5119ffd348a1f5ed1ea76ff45e934d8665b5c885ad34185bffaf32c73d7e2b8"
+    },
+    "Mo2oM/nocd/nn/__init__.py": {
+      "bytes": 70,
+      "sha256": "61fa05b93add2387440793a967054c9b207b6cb6575df9ce6e04b0ec65d611ba"
+    },
+    "Mo2oM/nocd/nn/decoder.py": {
+      "bytes": 4453,
+      "sha256": "099450a5fdbbb361668abfccc37e36eb20149987e6788c945c9e2cdf0d40b33b"
+    },
+    "Mo2oM/nocd/nn/gcn.py": {
+      "bytes": 3614,
+      "sha256": "5bacbce261caa6106a8fcaefe0fdd57671bacfb5ccf20d89e4703385b5d6837a"
+    },
+    "Mo2oM/nocd/nn/imrpoved_gcn.py": {
+      "bytes": 3628,
+      "sha256": "320fa39052c7ac0f10ae893c838a7227726f2a50d0e845fbf736dd1d82f29bcd"
+    },
+    "Mo2oM/nocd/sampler.py": {
+      "bytes": 1929,
+      "sha256": "38bc8ecd3d25f09479830e1ec9d35b39246fb8f33ad2108ad4ddcd7b78b72c03"
+    },
+    "Mo2oM/nocd/train.py": {
+      "bytes": 4558,
+      "sha256": "2b093942dbafbe60b1abe9d59818a8495b62c4c62c8f1636b59b597ffa56d073"
+    },
+    "Mo2oM/nocd/utils.py": {
+      "bytes": 5069,
+      "sha256": "8b0670b783f60e9db302ba91eff0716e6303a956ba5ad7190038046633e67eb7"
+    },
+    "Mo2oM/similarity_analysis.py": {
+      "bytes": 3890,
+      "sha256": "097e56aee1fb2e47021c193f96488e32bae768a472d0102068303432c265db1c"
+    },
+    "Mo2oM/unixcoder.py": {
+      "bytes": 10352,
+      "sha256": "50ce5aa8b9b945dd28ad8f9d24cdce2e8e7aa58d95a6cb47ab53c221dbeead95"
+    }
+  }
+}

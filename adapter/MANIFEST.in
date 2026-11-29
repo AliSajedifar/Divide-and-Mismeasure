@@ -1,0 +1,9 @@
+include LICENSE requirements.lock requirements-runtime.lock
+include scripts/adapter_source.py scripts/java_additional5_source.py
+recursive-include schemas *.json
+recursive-include configs *.json
+include tools/go_dcp_syntax.go
+include examples/go-monoembed.json
+recursive-include docs *.md
+recursive-include tests *.py *.json
+exclude src/m2m_adapters/assets/stopwords-en-nltk-3.9.1.txt

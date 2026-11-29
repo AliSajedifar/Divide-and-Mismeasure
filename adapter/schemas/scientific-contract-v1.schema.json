@@ -1,0 +1,912 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/scientific-contract-v1.schema.json",
+  "title": "Seven-method atomic scientific contract registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "contract_version",
+    "scientific_profile_id",
+    "authority",
+    "active_method_order",
+    "excluded_methods",
+    "subjects",
+    "dispositions",
+    "terminal_policies",
+    "overrides",
+    "cross_method_invariants",
+    "methods",
+    "authority_inventory_policy"
+  ],
+  "properties": {
+    "$schema": {
+      "const": "../schemas/scientific-contract-v1.schema.json"
+    },
+    "contract_version": {
+      "const": "m2m-adapter-scientific-contract-v1"
+    },
+    "scientific_profile_id": {
+      "const": "M2M_ADAPTER_PREINTEGRATION_V3"
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_document",
+        "source_sha256",
+        "continuation",
+        "reconciliation",
+        "incorporated_sources"
+      ],
+      "properties": {
+        "source_document": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "continuation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reconciliation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "incorporated_sources": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source_id",
+              "source_document",
+              "source_sha256",
+              "incorporation_basis"
+            ],
+            "properties": {
+              "source_id": {
+                "const": "A3"
+              },
+              "source_document": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_sha256": {
+                "$ref": "#/$defs/sha256"
+              },
+              "incorporation_basis": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "active_method_order": {
+      "const": [
+        "rldec",
+        "mo2om",
+        "msextractor",
+        "hierdec",
+        "magnet",
+        "data-centric",
+        "monoembed"
+      ]
+    },
+    "excluded_methods": {
+      "const": [
+        "CARGO",
+        "CO-GCN"
+      ]
+    },
+    "subjects": {
+      "const": [
+        "foodfrenzy",
+        "personal-finance",
+        "ticket-monster",
+        "sismics-docs",
+        "apache-roller"
+      ]
+    },
+    "dispositions": {
+      "const": [
+        "SATISFIED",
+        "PARTIALLY_COVERED",
+        "ABSENT",
+        "UNSUPPORTED",
+        "UNKNOWN",
+        "NOT_EVALUATED_DUE_TO_INVALID_INPUT",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "terminal_policies": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "EMITTED_VALIDATED_INPUT",
+        "EMITTED_EXPLICIT_ADAPTED_INPUT",
+        "UNSUPPORTED_MANDATORY_EVIDENCE",
+        "INVALID_PARSER_PACKAGE",
+        "NON_BIJECTIVE_ENTITY_MAPPING",
+        "INVALID_NATIVE_SHAPE",
+        "LOSS_POLICY_VIOLATION"
+      ],
+      "properties": {
+        "EMITTED_VALIDATED_INPUT": {
+          "$ref": "#/$defs/terminal_policy"
+        },
+        "EMITTED_EXPLICIT_ADAPTED_INPUT": {
+          "$ref": "#/$defs/terminal_policy"
+        },
+        "UNSUPPORTED_MANDATORY_EVIDENCE": {
+          "$ref": "#/$defs/terminal_policy"
+        },
+        "INVALID_PARSER_PACKAGE": {
+          "$ref": "#/$defs/terminal_policy"
+        },
+        "NON_BIJECTIVE_ENTITY_MAPPING": {
+          "$ref": "#/$defs/terminal_policy"
+        },
+        "INVALID_NATIVE_SHAPE": {
+          "$ref": "#/$defs/terminal_policy"
+        },
+        "LOSS_POLICY_VIOLATION": {
+          "$ref": "#/$defs/terminal_policy"
+        }
+      }
+    },
+    "overrides": {
+      "type": "array",
+      "minItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "topic",
+          "supersedes",
+          "determination"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "topic": {
+            "type": "string",
+            "minLength": 1
+          },
+          "supersedes": {
+            "type": "string",
+            "minLength": 1
+          },
+          "determination": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "cross_method_invariants": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "methods": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "items": {
+        "$ref": "#/$defs/method"
+      }
+    },
+    "authority_inventory_policy": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "terminal": {
+      "enum": [
+        "EMITTED_VALIDATED_INPUT",
+        "EMITTED_EXPLICIT_ADAPTED_INPUT",
+        "UNSUPPORTED_MANDATORY_EVIDENCE",
+        "INVALID_PARSER_PACKAGE",
+        "NON_BIJECTIVE_ENTITY_MAPPING",
+        "INVALID_NATIVE_SHAPE",
+        "LOSS_POLICY_VIOLATION"
+      ]
+    },
+    "disposition": {
+      "enum": [
+        "SATISFIED",
+        "PARTIALLY_COVERED",
+        "ABSENT",
+        "UNSUPPORTED",
+        "UNKNOWN",
+        "NOT_EVALUATED_DUE_TO_INVALID_INPUT",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "terminal_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "outcome_class",
+        "native_artifact",
+        "structured_failure",
+        "requirement_inventory",
+        "coverage_semantics",
+        "active_treatment_allowed",
+        "meaning"
+      ],
+      "properties": {
+        "outcome_class": {
+          "enum": [
+            "SUCCESS",
+            "FAILURE"
+          ]
+        },
+        "native_artifact": {
+          "enum": [
+            "REQUIRED",
+            "FORBIDDEN"
+          ]
+        },
+        "structured_failure": {
+          "enum": [
+            "REQUIRED",
+            "FORBIDDEN"
+          ]
+        },
+        "requirement_inventory": {
+          "const": "COMPLETE_EXACT_MULTISET"
+        },
+        "coverage_semantics": {
+          "enum": [
+            "MEASURED",
+            "MEASURED_OR_UNKNOWN",
+            "UNKNOWN_NULL_WITH_REASON"
+          ]
+        },
+        "active_treatment_allowed": {
+          "type": "boolean"
+        },
+        "meaning": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "loss_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requirement_id",
+        "loss_type"
+      ],
+      "properties": {
+        "requirement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "loss_type": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "atom": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requirement_id",
+        "method",
+        "treatment_id",
+        "description",
+        "input_category",
+        "scientific_mandatoryity",
+        "operational_mandatoryity",
+        "evidence_carrier",
+        "expected_entity_kind",
+        "coverage_rule",
+        "denominator_rule",
+        "mapping_obligation",
+        "loss_type",
+        "severity_rule",
+        "evidence_basis_rule",
+        "terminal_applicability",
+        "allowed_dispositions",
+        "terminal_consequence",
+        "authority_reference",
+        "authority_atom_ids",
+        "obligation_scope",
+        "evaluation_key",
+        "evidence_selector"
+      ],
+      "properties": {
+        "requirement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "enum": [
+            "rldec",
+            "mo2om",
+            "msextractor",
+            "hierdec",
+            "magnet",
+            "data-centric",
+            "monoembed"
+          ]
+        },
+        "treatment_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_category": {
+          "enum": [
+            "IDENTITY",
+            "UNIVERSE",
+            "RELATION",
+            "LEXICAL",
+            "SOURCE",
+            "ORM",
+            "ORDER",
+            "MAPPING",
+            "LOSS",
+            "NATIVE_GAP",
+            "OUTPUT",
+            "VALIDATION",
+            "RUNNER_BOUNDARY"
+          ]
+        },
+        "scientific_mandatoryity": {
+          "enum": [
+            "MANDATORY",
+            "CONDITIONAL",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "operational_mandatoryity": {
+          "enum": [
+            "MANDATORY",
+            "CONDITIONAL",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "evidence_carrier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expected_entity_kind": {
+          "enum": [
+            "TYPE",
+            "EXECUTABLE",
+            "FIELD",
+            "FILE",
+            "RELATION",
+            "DOCUMENT",
+            "MATRIX",
+            "GOVERNANCE",
+            "NONE"
+          ]
+        },
+        "coverage_rule": {
+          "enum": [
+            "EXACT",
+            "LOSSLESS",
+            "PARTIAL",
+            "ABSENT",
+            "UNKNOWN",
+            "UNSUPPORTED_ON_GATE_FAILURE",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "denominator_rule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mapping_obligation": {
+          "enum": [
+            "REQUIRED",
+            "REQUIRED_WHEN_OBSERVED",
+            "NULL_TARGET_REQUIRED",
+            "NOT_APPLICABLE"
+          ]
+        },
+        "loss_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "severity_rule": {
+          "enum": [
+            "S0_NONE",
+            "S1_LOW",
+            "S2_MEDIUM",
+            "S3_HIGH",
+            "S4_CRITICAL"
+          ]
+        },
+        "evidence_basis_rule": {
+          "enum": [
+            "MEASURED",
+            "STRUCTURALLY_IMPLIED",
+            "NATIVE_PARITY_UNVERIFIED",
+            "UNKNOWN",
+            "NOT_APPLICABLE",
+            "SAMPLE_NOT_EXERCISED"
+          ]
+        },
+        "terminal_applicability": {
+          "oneOf": [
+            {
+              "const": "ALL_ACTIVE_TERMINALS"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/terminal"
+              }
+            }
+          ]
+        },
+        "allowed_dispositions": {
+          "oneOf": [
+            {
+              "const": "ALL_GOVERNED_DISPOSITIONS"
+            },
+            {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/disposition"
+              }
+            }
+          ]
+        },
+        "terminal_consequence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_atom_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^A3-"
+          }
+        },
+        "obligation_scope": {
+          "enum": [
+            "ADAPTER_EVIDENCE",
+            "NATIVE_CONDITION_GAP",
+            "PROVENANCE_OBLIGATION",
+            "RUNNER_BOUNDARY"
+          ]
+        },
+        "evaluation_key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_selector": {
+          "type": "string",
+          "pattern": "^(parser|adapter|native|mapping|runner)[.][A-Za-z0-9_.]+$"
+        }
+      }
+    },
+    "method": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "display_name",
+        "adapter_id",
+        "treatment_id",
+        "treatment_version",
+        "claim_level",
+        "atomic_requirements",
+        "required_projection_loss_rows",
+        "native_condition_loss_row",
+        "ordering_policy",
+        "mapping_policy",
+        "fail_fast_conditions",
+        "terminal_policy",
+        "authority_atoms",
+        "closure_summary_crosswalk",
+        "legacy_requirement_bindings",
+        "derived_summary_crosswalk"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adapter_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "treatment_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "treatment_version": {
+          "type": "string",
+          "pattern": "^[1-9][0-9]*\\.0\\.0$"
+        },
+        "claim_level": {
+          "enum": [
+            "PARSER_ADAPTED",
+            "PARSER_ADAPTED_ABLATION",
+            "PARSER_ADAPTED_FEASIBILITY"
+          ]
+        },
+        "atomic_requirements": {
+          "type": "array",
+          "minItems": 10,
+          "items": {
+            "$ref": "#/$defs/atom"
+          }
+        },
+        "required_projection_loss_rows": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/loss_row"
+          }
+        },
+        "native_condition_loss_row": {
+          "$ref": "#/$defs/loss_row"
+        },
+        "ordering_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mapping_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fail_fast_conditions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object"
+          }
+        },
+        "terminal_policy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "normal_terminal",
+            "allowed_terminals",
+            "current_parser_v1_subject_terminals"
+          ],
+          "properties": {
+            "normal_terminal": {
+              "const": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+            },
+            "allowed_terminals": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "$ref": "#/$defs/terminal"
+              }
+            },
+            "current_parser_v1_subject_terminals": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "foodfrenzy",
+                "personal-finance",
+                "ticket-monster",
+                "sismics-docs",
+                "apache-roller"
+              ],
+              "properties": {
+                "foodfrenzy": {
+                  "$ref": "#/$defs/terminal"
+                },
+                "personal-finance": {
+                  "$ref": "#/$defs/terminal"
+                },
+                "ticket-monster": {
+                  "$ref": "#/$defs/terminal"
+                },
+                "sismics-docs": {
+                  "$ref": "#/$defs/terminal"
+                },
+                "apache-roller": {
+                  "$ref": "#/$defs/terminal"
+                }
+              }
+            }
+          }
+        },
+        "authority_atoms": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/authority_atom"
+          }
+        },
+        "closure_summary_crosswalk": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/summary_crosswalk"
+          }
+        },
+        "legacy_requirement_bindings": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/legacy_binding"
+          }
+        },
+        "derived_summary_crosswalk": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/derived_summary_crosswalk"
+          }
+        }
+      }
+    },
+    "authority_atom": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authority_atom_id",
+        "source_requirement_id",
+        "source_document",
+        "source_table",
+        "source_row",
+        "description",
+        "native_artifact",
+        "scientific_mandatoryity",
+        "operational_mandatoryity",
+        "phase",
+        "exact_native_semantics",
+        "treatment_override_reference",
+        "active_requirement_id"
+      ],
+      "properties": {
+        "authority_atom_id": {
+          "type": "string",
+          "pattern": "^A3-"
+        },
+        "source_requirement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_document": {
+          "const": "A3"
+        },
+        "source_table": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_row": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "native_artifact": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scientific_mandatoryity": {
+          "enum": [
+            "CORE_MANDATORY",
+            "PATH_MANDATORY",
+            "CONDITIONAL_SCIENTIFIC"
+          ]
+        },
+        "operational_mandatoryity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "phase": {
+          "type": "string",
+          "minLength": 1
+        },
+        "exact_native_semantics": {
+          "type": "string",
+          "minLength": 1
+        },
+        "treatment_override_reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "active_requirement_id": {
+          "type": "string",
+          "pattern": "^A3-"
+        }
+      }
+    },
+    "summary_crosswalk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary_id",
+        "source_requirement_id",
+        "source_table",
+        "source_row",
+        "description",
+        "scientific_mandatoryity",
+        "operational_mandatoryity",
+        "source_coverage",
+        "source_loss",
+        "source_evidence_status",
+        "active_requirement_ids",
+        "counted_as_separate_requirement"
+      ],
+      "properties": {
+        "summary_id": {
+          "type": "string",
+          "pattern": "^CLOSURE-T"
+        },
+        "source_requirement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_table": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source_row": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scientific_mandatoryity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operational_mandatoryity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_coverage": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_loss": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_evidence_status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "active_requirement_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "counted_as_separate_requirement": {
+          "const": false
+        }
+      }
+    },
+    "legacy_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "legacy_requirement_id",
+        "requirement_id",
+        "loss_type",
+        "legacy_description",
+        "explanation",
+        "loss_evidence_basis"
+      ],
+      "properties": {
+        "legacy_requirement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "requirement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "loss_type": {
+          "type": "string",
+          "minLength": 1
+        },
+        "legacy_description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "explanation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "loss_evidence_basis": {
+          "enum": [
+            "MEASURED",
+            "STRUCTURALLY_IMPLIED",
+            "NATIVE_PARITY_UNVERIFIED",
+            "SAMPLE_NOT_EXERCISED",
+            "UNKNOWN",
+            "NOT_APPLICABLE"
+          ]
+        }
+      }
+    },
+    "derived_summary_crosswalk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary_id",
+        "description",
+        "active_requirement_ids",
+        "counted_as_separate_requirement",
+        "reason"
+      ],
+      "properties": {
+        "summary_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "active_requirement_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "counted_as_separate_requirement": {
+          "const": false
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

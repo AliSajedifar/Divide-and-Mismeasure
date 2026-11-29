@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/historical-campaign-anchors-v1.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "campaigns"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "m2m-historical-campaign-anchors-v1"
+    },
+    "campaigns": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "campaign_id",
+          "campaign_contract",
+          "summary",
+          "cells"
+        ],
+        "properties": {
+          "campaign_id": {
+            "enum": [
+              "4521789f00726404387819c6aa268fe5149d26d1ddda2bb653702a8b335d2d23",
+              "cce40276370624f525c6148d045a8e2959a8dff13a76b77536b77296527e1be3"
+            ]
+          },
+          "campaign_contract": {
+            "enum": [
+              "m2m-campaign-summary-v1",
+              "m2m-campaign-summary-v2"
+            ]
+          },
+          "summary": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "path",
+              "bytes",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "bytes": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          },
+          "cells": {
+            "type": "array",
+            "minItems": 35,
+            "maxItems": 35,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "method",
+                "subject_id",
+                "run_id",
+                "terminal",
+                "scientific_checksum",
+                "run_contract",
+                "adapter_id",
+                "adapter_version",
+                "treatment_id",
+                "package_checksum_manifest",
+                "scientific_checksum_manifest"
+              ],
+              "properties": {
+                "method": {
+                  "enum": [
+                    "rldec",
+                    "mo2om",
+                    "msextractor",
+                    "hierdec",
+                    "magnet",
+                    "data-centric",
+                    "monoembed"
+                  ]
+                },
+                "subject_id": {
+                  "enum": [
+                    "foodfrenzy",
+                    "personal-finance",
+                    "ticket-monster",
+                    "sismics-docs",
+                    "apache-roller"
+                  ]
+                },
+                "run_id": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "terminal": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "scientific_checksum": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "run_contract": {
+                  "enum": [
+                    "m2m-run-manifest-v1",
+                    "m2m-run-manifest-v2"
+                  ]
+                },
+                "adapter_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "adapter_version": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "treatment_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "package_checksum_manifest": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "path",
+                    "bytes",
+                    "sha256",
+                    "listed_member_count"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "bytes": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "sha256": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    "listed_member_count": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  }
+                },
+                "scientific_checksum_manifest": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "path",
+                    "bytes",
+                    "sha256",
+                    "listed_member_count"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "bytes": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "sha256": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    },
+                    "listed_member_count": {
+                      "type": "integer",
+                      "minimum": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "url": "https://api.github.com/repos/khalsel/MonoEmbed-EMSE25-RP/commits/main",
+  "commit": "c93362c7de488b9970f2c16371fe0e9b166a4e8c",
+  "files": [
+    {
+      "path": "data/models/ME-llm2vec/340K/adapter_config.json",
+      "bytes": 831,
+      "sha256": "a286ede3776c07b0410a7f066338c50346e8ae90e23d7c989bd135c7cbe58efe",
+      "url": "https://raw.githubusercontent.com/khalsel/MonoEmbed-EMSE25-RP/c93362c7de488b9970f2c16371fe0e9b166a4e8c/data/models/ME-llm2vec/340K/adapter_config.json"
+    },
+    {
+      "path": "data/models/ME-llm2vec/340K/adapter_model.safetensors",
+      "bytes": 83943504,
+      "sha256": "5c33f84175ee2cbafc4f0917f3c7fbecef7175d68772be8333e55ad60889ae14",
+      "url": "https://raw.githubusercontent.com/khalsel/MonoEmbed-EMSE25-RP/c93362c7de488b9970f2c16371fe0e9b166a4e8c/data/models/ME-llm2vec/340K/adapter_model.safetensors"
+    },
+    {
+      "path": "data/models/ME-llm2vec/340K/llm2vec_config.json",
+      "bytes": 110,
+      "sha256": "0411696359fdaca95d479c681273f1685e609f088bae576059f6b28fcede83fe",
+      "url": "https://raw.githubusercontent.com/khalsel/MonoEmbed-EMSE25-RP/c93362c7de488b9970f2c16371fe0e9b166a4e8c/data/models/ME-llm2vec/340K/llm2vec_config.json"
+    },
+    {
+      "path": "data/models/ME-llm2vec/340K/model_args.json",
+      "bytes": 4527,
+      "sha256": "bd72d360d211079b76a5291d46dc732840813eba10728a6280b0b2b8a50693d5",
+      "url": "https://raw.githubusercontent.com/khalsel/MonoEmbed-EMSE25-RP/c93362c7de488b9970f2c16371fe0e9b166a4e8c/data/models/ME-llm2vec/340K/model_args.json"
+    },
+    {
+      "path": "data/models/ME-llm2vec/340K/special_tokens_map.json",
+      "bytes": 325,
+      "sha256": "1b1835caa5b4d70acaa210fa222b0036f1882f9525c4660fd4810fb3e1e40ff8",
+      "url": "https://raw.githubusercontent.com/khalsel/MonoEmbed-EMSE25-RP/c93362c7de488b9970f2c16371fe0e9b166a4e8c/data/models/ME-llm2vec/340K/special_tokens_map.json"
+    },
+    {
+      "path": "data/models/ME-llm2vec/340K/tokenizer.json",
+      "bytes": 9085960,
+      "sha256": "dbaf1875ce6a237bac89dea1da6873313ce61d83f726f2bdd6f7e9e8099b3e98",
+      "url": "https://raw.githubusercontent.com/khalsel/MonoEmbed-EMSE25-RP/c93362c7de488b9970f2c16371fe0e9b166a4e8c/data/models/ME-llm2vec/340K/tokenizer.json"
+    },
+    {
+      "path": "data/models/ME-llm2vec/340K/tokenizer_config.json",
+      "bytes": 51006,
+      "sha256": "cdaab4a243135459480bf2f80139e65da594efe9486bf1171b457561856f44c1",
+      "url": "https://raw.githubusercontent.com/khalsel/MonoEmbed-EMSE25-RP/c93362c7de488b9970f2c16371fe0e9b166a4e8c/data/models/ME-llm2vec/340K/tokenizer_config.json"
+    }
+  ],
+  "no_weights_retained": true
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "mono2micro_eval_request_v1",
+  "profile_id": "mono2micro_static_candidate_v1.3",
+  "projects": [{
+    "subject_id": "dispatch",
+    "source_snapshot_id": "synthetic:dispatch-1",
+    "evidence_format": "mono2micro_project_evidence_v1",
+    "evidence": {"path": "evidence.json"}
+  }],
+  "runs": [{
+    "run_id": "dispatch-example",
+    "subject_id": "dispatch",
+    "method_id": "monoembed",
+    "native_format_id": "monoembed-v1",
+    "condition": "Hand-constructed native-format example. No producer execution.",
+    "artifacts": {"assignment": {"path": "native-result.json"}},
+    "binding": {"kind": "preserved-axis-v1", "artifact": {"path": "axis.json"}}
+  }]
+}

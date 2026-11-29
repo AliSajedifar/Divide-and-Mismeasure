@@ -1,0 +1,1 @@
+{"profile_id":"mono2micro_static_candidate_v1.2","version":"1.2","count_mode":"CALLSITE_TARGET_ENTITY","relation_scope":"distinct_entity_calls","operation_scope":"source_named_declared_v1","tokenizer":"monoembed_simple_name_case_preserving_v1","cohesion_reporting":"support_gated_macro_v1.2","families":["SM","ICP","IFN","CHD","CHM","NED","ARI","PairPRF"]}

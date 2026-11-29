@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv*/
+/runs/
+*/resources/
+monoembed/data/model-cache/
+monoembed/data/docker-derived-model-cache/
+monoembed/data/docker-offload/

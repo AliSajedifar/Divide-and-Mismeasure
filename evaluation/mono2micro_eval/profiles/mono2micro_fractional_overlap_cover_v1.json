@@ -1,0 +1,16 @@
+{
+  "profile_id": "mono2micro_fractional_overlap_cover_v1",
+  "condition": "mo2om_native_threshold_overlap",
+  "structural_evidence": "Frozen v21 source_declared_callable_v1",
+  "named_evidence": "Frozen v21 source_named_declared_v1",
+  "membership": "q[u,s]=1/|M(u)| for recorded threshold memberships, zero otherwise; unassigned stays unassigned",
+  "SM": "Fractional ordered binary edge-block density using n_s=sum q[u,s]",
+  "Static_ICP": "sum (1+ln(c_uv))*(1-dot(q_u,q_v)) / sum (1+ln(c_uv)); assigned distinct-operation endpoints only",
+  "IFN": "mean_s sum_v q[v,s]*(1-product_(u in distinct Pred(v)) q[u,s]); empty predecessor exposure zero",
+  "NED_R": "Fractional named-operation mass outside inclusive [0.5*M/K,1.5*M/K]; exact rational boundary comparison",
+  "cohesion": "Pair weights q[a,s]*q[b,s], pair-mass normalized within each active named service, then service macro; zero pair-mass fallback 1",
+  "CHM_E_representation_id": "CHM_evidence_nonmatching_unknown_v1",
+  "ICP_zero_weight_policy": "Unchanged v21 present-valid-complete zero-observed-weight convention",
+  "raw_soft_scores_are_probabilities": false,
+  "parent_condition": "Same selected saved parent as Mo2oM-Hard; recorded threshold and axis verified"
+}

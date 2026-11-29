@@ -1,0 +1,1054 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/lineage-policy-v3.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "policy_id",
+    "scientific_profile_id",
+    "ancestor_campaign_id",
+    "parent_campaign_id",
+    "historical_anchor_config",
+    "parser_checksum_manifest_sha256",
+    "path_matching",
+    "unknown_rule_action",
+    "missing_declared_artifact_action",
+    "sidecar_paths_by_method",
+    "default_native_comparisons",
+    "logical_comparison_profiles",
+    "empty_native_set_policy",
+    "receipt_policy",
+    "expected_terminal_transitions",
+    "native_repair_rules"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "m2m-lineage-policy-v3"
+    },
+    "policy_id": {
+      "const": "PARSER_V1_FAILED_V11_TO_ADAPTER_V3_REPAIRS_V1"
+    },
+    "scientific_profile_id": {
+      "const": "M2M_ADAPTER_PREINTEGRATION_V3"
+    },
+    "ancestor_campaign_id": {
+      "const": "4521789f00726404387819c6aa268fe5149d26d1ddda2bb653702a8b335d2d23"
+    },
+    "parent_campaign_id": {
+      "const": "cce40276370624f525c6148d045a8e2959a8dff13a76b77536b77296527e1be3"
+    },
+    "historical_anchor_config": {
+      "const": "historical-campaign-anchors-v1.json"
+    },
+    "parser_checksum_manifest_sha256": {
+      "const": "f854914469aac6d97bfbb679608ddc50dcf7dc787ea127c1ff830c6a427109aa"
+    },
+    "path_matching": {
+      "const": "EXACT_CASE_SENSITIVE_POSIX_RELATIVE_PATH"
+    },
+    "unknown_rule_action": {
+      "const": "REJECT"
+    },
+    "missing_declared_artifact_action": {
+      "const": "REJECT_INCLUDING_ABSENT_BOTH"
+    },
+    "sidecar_paths_by_method": {
+      "const": {
+        "rldec": [
+          "structured-failure.json"
+        ],
+        "mo2om": [
+          "source-transformation-evidence.json",
+          "structured-failure.json"
+        ],
+        "msextractor": [
+          "structured-failure.json"
+        ],
+        "hierdec": [
+          "structured-failure.json"
+        ],
+        "magnet": [
+          "structured-failure.json"
+        ],
+        "data-centric": [
+          "dcp-evidence-inventory.json",
+          "structured-failure.json"
+        ],
+        "monoembed": [
+          "structured-failure.json"
+        ]
+      }
+    },
+    "default_native_comparisons": {
+      "const": [
+        "BYTE_IDENTICAL",
+        "TYPED_LOGICALLY_IDENTICAL"
+      ]
+    },
+    "logical_comparison_profiles": {
+      "const": {
+        "parquet": "EXACT_ORDERED_AXES_SHAPE_DTYPE_AND_FINITE_VALUES",
+        "npy": "EXACT_SHAPE_DTYPE_AND_FINITE_VALUES",
+        "npz": "EXACT_MEMBER_INVENTORY_SHAPE_DTYPE_AND_FINITE_VALUES"
+      }
+    },
+    "empty_native_set_policy": {
+      "const": "ALLOW_ONLY_WHEN_BOTH_VERIFIED_TERMINALS_EXPECT_NO_NATIVE_INPUT"
+    },
+    "receipt_policy": {
+      "const": {
+        "required_verification_level": "FULL_SEMANTIC_VERIFICATION_PASSED",
+        "required_fields": [
+          "run_id",
+          "method",
+          "subject_id",
+          "terminal",
+          "scientific_profile_id",
+          "scientific_digest",
+          "package_digest",
+          "scientific_members",
+          "package_members",
+          "identity_digests",
+          "parser_input_root",
+          "parser_files",
+          "method_evidence_json",
+          "_result_json",
+          "_issuer"
+        ],
+        "origin": "IN_PROCESS_INDEPENDENT_VERIFIER_RESULT_ONLY",
+        "reuse_condition": "EXACT_IDENTITY_AND_ALL_ACTUAL_FILE_HASHES_STILL_MATCH",
+        "persisted_success_label_is_evidence": false,
+        "repeat_semantic_reconstruction_per_identical_run": false
+      }
+    },
+    "expected_terminal_transitions": {
+      "type": "array",
+      "minItems": 35,
+      "maxItems": 35,
+      "prefixItems": [
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "rldec",
+                "subject_id": "foodfrenzy",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "INVALID_PARSER_PACKAGE"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "mo2om",
+                "subject_id": "foodfrenzy",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "msextractor",
+                "subject_id": "foodfrenzy",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "hierdec",
+                "subject_id": "foodfrenzy",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "magnet",
+                "subject_id": "foodfrenzy",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "data-centric",
+                "subject_id": "foodfrenzy",
+                "parent_terminal": "UNSUPPORTED_MANDATORY_EVIDENCE",
+                "current_terminal": "UNSUPPORTED_MANDATORY_EVIDENCE"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "monoembed",
+                "subject_id": "foodfrenzy",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "rldec",
+                "subject_id": "personal-finance",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "INVALID_PARSER_PACKAGE"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "mo2om",
+                "subject_id": "personal-finance",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "msextractor",
+                "subject_id": "personal-finance",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "hierdec",
+                "subject_id": "personal-finance",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "magnet",
+                "subject_id": "personal-finance",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "data-centric",
+                "subject_id": "personal-finance",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "monoembed",
+                "subject_id": "personal-finance",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "rldec",
+                "subject_id": "ticket-monster",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "INVALID_PARSER_PACKAGE"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "mo2om",
+                "subject_id": "ticket-monster",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "msextractor",
+                "subject_id": "ticket-monster",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "hierdec",
+                "subject_id": "ticket-monster",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "magnet",
+                "subject_id": "ticket-monster",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "data-centric",
+                "subject_id": "ticket-monster",
+                "parent_terminal": "UNSUPPORTED_MANDATORY_EVIDENCE",
+                "current_terminal": "UNSUPPORTED_MANDATORY_EVIDENCE"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "monoembed",
+                "subject_id": "ticket-monster",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "rldec",
+                "subject_id": "sismics-docs",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "INVALID_PARSER_PACKAGE"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "mo2om",
+                "subject_id": "sismics-docs",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "msextractor",
+                "subject_id": "sismics-docs",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "hierdec",
+                "subject_id": "sismics-docs",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "magnet",
+                "subject_id": "sismics-docs",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "data-centric",
+                "subject_id": "sismics-docs",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "monoembed",
+                "subject_id": "sismics-docs",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "rldec",
+                "subject_id": "apache-roller",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "INVALID_PARSER_PACKAGE"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "mo2om",
+                "subject_id": "apache-roller",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "msextractor",
+                "subject_id": "apache-roller",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "hierdec",
+                "subject_id": "apache-roller",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "magnet",
+                "subject_id": "apache-roller",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "data-centric",
+                "subject_id": "apache-roller",
+                "parent_terminal": "UNSUPPORTED_MANDATORY_EVIDENCE",
+                "current_terminal": "UNSUPPORTED_MANDATORY_EVIDENCE"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/terminal_transition"
+            },
+            {
+              "const": {
+                "method": "monoembed",
+                "subject_id": "apache-roller",
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+              }
+            }
+          ]
+        }
+      ],
+      "items": false
+    },
+    "native_repair_rules": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "prefixItems": [
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/repair_rule"
+            },
+            {
+              "const": {
+                "rule_id": "RLDEC-PARSER-V1-CONSUMED-REFERENCE",
+                "method": "rldec",
+                "subjects": [
+                  "foodfrenzy",
+                  "personal-finance",
+                  "ticket-monster",
+                  "sismics-docs",
+                  "apache-roller"
+                ],
+                "paths": [
+                  "class_interactions.parquet",
+                  "class_tfidf.parquet",
+                  "class_word_count.parquet",
+                  "vocabulary-manifest.json"
+                ],
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "INVALID_PARSER_PACKAGE",
+                "presence_transition": "PRESENT_TO_ABSENT",
+                "predicate_id": "RLDEC_EXACT_CONSUMED_REFERENCE_FAILURE",
+                "classification_if_changed": "PARSER_V1_FAIL_CLOSED"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/repair_rule"
+            },
+            {
+              "const": {
+                "rule_id": "MSEXTRACTOR-METHOD-CALL-MATRIX",
+                "method": "msextractor",
+                "subjects": [
+                  "foodfrenzy",
+                  "personal-finance",
+                  "ticket-monster",
+                  "sismics-docs",
+                  "apache-roller"
+                ],
+                "paths": [
+                  "class_calls.parquet"
+                ],
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "presence_transition": "PRESENT_TO_PRESENT",
+                "predicate_id": "METHOD_CALL_ONLY_OWNER_COUNT_MATRIX",
+                "classification_if_changed": "NATIVE_ARTIFACT_CORRECTION"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/repair_rule"
+            },
+            {
+              "const": {
+                "rule_id": "HIERDEC-METHOD-CALL-MATRIX",
+                "method": "hierdec",
+                "subjects": [
+                  "foodfrenzy",
+                  "personal-finance",
+                  "ticket-monster",
+                  "sismics-docs",
+                  "apache-roller"
+                ],
+                "paths": [
+                  "structural/class_calls.npy"
+                ],
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "presence_transition": "PRESENT_TO_PRESENT",
+                "predicate_id": "METHOD_CALL_ONLY_OWNER_COUNT_MATRIX",
+                "classification_if_changed": "NATIVE_ARTIFACT_CORRECTION"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/repair_rule"
+            },
+            {
+              "const": {
+                "rule_id": "MAGNET-NODE-INVENTORY",
+                "method": "magnet",
+                "subjects": [
+                  "foodfrenzy",
+                  "personal-finance",
+                  "ticket-monster",
+                  "sismics-docs",
+                  "apache-roller"
+                ],
+                "paths": [
+                  "nodes.csv"
+                ],
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "presence_transition": "PRESENT_TO_PRESENT",
+                "predicate_id": "MAGNET_CANONICAL_NODE_SUBSET_AND_ORDER",
+                "classification_if_changed": "NATIVE_ARTIFACT_CORRECTION"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/repair_rule"
+            },
+            {
+              "const": {
+                "rule_id": "MAGNET-DOCUMENT-INVENTORY",
+                "method": "magnet",
+                "subjects": [
+                  "foodfrenzy",
+                  "personal-finance",
+                  "ticket-monster",
+                  "sismics-docs",
+                  "apache-roller"
+                ],
+                "paths": [
+                  "method-documents.jsonl"
+                ],
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "presence_transition": "PRESENT_TO_PRESENT",
+                "predicate_id": "MAGNET_RETAINED_DOCUMENT_CONTENT_AND_ORDER",
+                "classification_if_changed": "NATIVE_ARTIFACT_CORRECTION"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/repair_rule"
+            },
+            {
+              "const": {
+                "rule_id": "MAGNET-OCCURRENCE-INVENTORY",
+                "method": "magnet",
+                "subjects": [
+                  "foodfrenzy",
+                  "personal-finance",
+                  "ticket-monster",
+                  "sismics-docs",
+                  "apache-roller"
+                ],
+                "paths": [
+                  "occurrences.csv"
+                ],
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "presence_transition": "PRESENT_TO_PRESENT",
+                "predicate_id": "MAGNET_RAW_FACT_OCCURRENCE_RECONCILIATION",
+                "classification_if_changed": "NATIVE_ARTIFACT_CORRECTION"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/repair_rule"
+            },
+            {
+              "const": {
+                "rule_id": "MAGNET-ADJACENCY",
+                "method": "magnet",
+                "subjects": [
+                  "foodfrenzy",
+                  "personal-finance",
+                  "ticket-monster",
+                  "sismics-docs",
+                  "apache-roller"
+                ],
+                "paths": [
+                  "adjacency.npz"
+                ],
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "presence_transition": "PRESENT_TO_PRESENT",
+                "predicate_id": "MAGNET_BINARY_SYMMETRIC_ZERO_DIAGONAL_TOPOLOGY",
+                "classification_if_changed": "NATIVE_ARTIFACT_CORRECTION"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/repair_rule"
+            },
+            {
+              "const": {
+                "rule_id": "MAGNET-RUNNER-CONTRACT",
+                "method": "magnet",
+                "subjects": [
+                  "foodfrenzy",
+                  "personal-finance",
+                  "ticket-monster",
+                  "sismics-docs",
+                  "apache-roller"
+                ],
+                "paths": [
+                  "adapted-runner-contract.json"
+                ],
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "presence_transition": "PRESENT_TO_PRESENT",
+                "predicate_id": "MAGNET_V3_RUNNER_CONTRACT_EXACT_DELTA",
+                "classification_if_changed": "NATIVE_ARTIFACT_CORRECTION"
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/repair_rule"
+            },
+            {
+              "const": {
+                "rule_id": "DCP-EXPLICIT-ORM-DOCUMENTS",
+                "method": "data-centric",
+                "subjects": [
+                  "personal-finance",
+                  "sismics-docs"
+                ],
+                "paths": [
+                  "data.json"
+                ],
+                "parent_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "current_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+                "presence_transition": "PRESENT_TO_PRESENT",
+                "predicate_id": "DCP_EXACT_EXPLICIT_ORM_DOCUMENT_RECONSTRUCTION",
+                "classification_if_changed": "NATIVE_ARTIFACT_CORRECTION"
+              }
+            }
+          ]
+        }
+      ],
+      "items": false
+    }
+  },
+  "$defs": {
+    "terminal_transition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "method",
+        "subject_id",
+        "parent_terminal",
+        "current_terminal"
+      ],
+      "properties": {
+        "method": {
+          "enum": [
+            "rldec",
+            "mo2om",
+            "msextractor",
+            "hierdec",
+            "magnet",
+            "data-centric",
+            "monoembed"
+          ]
+        },
+        "subject_id": {
+          "enum": [
+            "foodfrenzy",
+            "personal-finance",
+            "ticket-monster",
+            "sismics-docs",
+            "apache-roller"
+          ]
+        },
+        "parent_terminal": {
+          "enum": [
+            "EMITTED_EXPLICIT_ADAPTED_INPUT",
+            "UNSUPPORTED_MANDATORY_EVIDENCE"
+          ]
+        },
+        "current_terminal": {
+          "enum": [
+            "EMITTED_EXPLICIT_ADAPTED_INPUT",
+            "UNSUPPORTED_MANDATORY_EVIDENCE",
+            "INVALID_PARSER_PACKAGE"
+          ]
+        }
+      }
+    },
+    "repair_rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rule_id",
+        "method",
+        "subjects",
+        "paths",
+        "parent_terminal",
+        "current_terminal",
+        "presence_transition",
+        "predicate_id",
+        "classification_if_changed"
+      ],
+      "properties": {
+        "rule_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "enum": [
+            "rldec",
+            "mo2om",
+            "msextractor",
+            "hierdec",
+            "magnet",
+            "data-centric",
+            "monoembed"
+          ]
+        },
+        "subjects": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "foodfrenzy",
+              "personal-finance",
+              "ticket-monster",
+              "sismics-docs",
+              "apache-roller"
+            ]
+          }
+        },
+        "paths": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*[\\\\:]).+$"
+          }
+        },
+        "parent_terminal": {
+          "const": "EMITTED_EXPLICIT_ADAPTED_INPUT"
+        },
+        "current_terminal": {
+          "enum": [
+            "EMITTED_EXPLICIT_ADAPTED_INPUT",
+            "INVALID_PARSER_PACKAGE"
+          ]
+        },
+        "presence_transition": {
+          "enum": [
+            "PRESENT_TO_PRESENT",
+            "PRESENT_TO_ABSENT"
+          ]
+        },
+        "predicate_id": {
+          "enum": [
+            "DCP_EXACT_EXPLICIT_ORM_DOCUMENT_RECONSTRUCTION",
+            "MAGNET_BINARY_SYMMETRIC_ZERO_DIAGONAL_TOPOLOGY",
+            "MAGNET_CANONICAL_NODE_SUBSET_AND_ORDER",
+            "MAGNET_RAW_FACT_OCCURRENCE_RECONCILIATION",
+            "MAGNET_RETAINED_DOCUMENT_CONTENT_AND_ORDER",
+            "MAGNET_V3_RUNNER_CONTRACT_EXACT_DELTA",
+            "METHOD_CALL_ONLY_OWNER_COUNT_MATRIX",
+            "RLDEC_EXACT_CONSUMED_REFERENCE_FAILURE"
+          ]
+        },
+        "classification_if_changed": {
+          "enum": [
+            "PARSER_V1_FAIL_CLOSED",
+            "NATIVE_ARTIFACT_CORRECTION"
+          ]
+        }
+      }
+    }
+  }
+}

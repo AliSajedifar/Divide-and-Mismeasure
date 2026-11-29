@@ -1,0 +1,783 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/run-manifest-v3.schema.json",
+  "title": "Current seven-method scientific-profile run manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "run_id",
+    "method",
+    "package_version",
+    "adapter_id",
+    "adapter_version",
+    "treatment_id",
+    "treatment_version",
+    "scientific_profile_id",
+    "scientific_profile_sha256",
+    "method_registry_sha256",
+    "requirement_registry_sha256",
+    "scientific_schema_set_sha256",
+    "scientific_implementation_sha256",
+    "subject",
+    "parser",
+    "configuration",
+    "terminal",
+    "scientific_artifacts",
+    "limitations",
+    "claim_level",
+    "claim_evidence_basis",
+    "claim_reason",
+    "projection_loss_max",
+    "projection_loss_evidence_basis",
+    "projection_loss_reason",
+    "native_condition_gap_max",
+    "native_condition_gap_evidence_basis",
+    "native_condition_gap_reason",
+    "native_parity_status",
+    "native_parity_evidence_basis",
+    "native_parity_reason",
+    "adapter_entity_coverage",
+    "adapter_entity_coverage_numerator",
+    "adapter_entity_coverage_denominator",
+    "adapter_entity_coverage_evidence_basis",
+    "adapter_entity_coverage_reason",
+    "adapter_entity_coverage_null_reason",
+    "native_entity_parity",
+    "native_entity_parity_evidence_basis",
+    "native_entity_parity_reason"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "m2m-adapter-run-v3"
+    },
+    "run_id": {
+      "$ref": "#/$defs/sha"
+    },
+    "method": {
+      "enum": [
+        "rldec",
+        "mo2om",
+        "msextractor",
+        "hierdec",
+        "magnet",
+        "data-centric",
+        "monoembed"
+      ]
+    },
+    "package_version": {
+      "const": "1.2.0.dev1"
+    },
+    "adapter_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "adapter_version": {
+      "const": "1.2.0"
+    },
+    "treatment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "treatment_version": {
+      "enum": [
+        "1.0.0",
+        "2.0.0"
+      ]
+    },
+    "scientific_profile_id": {
+      "const": "M2M_ADAPTER_PREINTEGRATION_V3"
+    },
+    "scientific_profile_sha256": {
+      "$ref": "#/$defs/sha"
+    },
+    "method_registry_sha256": {
+      "$ref": "#/$defs/sha"
+    },
+    "requirement_registry_sha256": {
+      "$ref": "#/$defs/sha"
+    },
+    "scientific_schema_set_sha256": {
+      "$ref": "#/$defs/sha"
+    },
+    "scientific_implementation_sha256": {
+      "$ref": "#/$defs/sha"
+    },
+    "subject": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "subject_id",
+        "display_name",
+        "system_kind",
+        "repository_identity",
+        "repository_revision",
+        "repository_tree"
+      ],
+      "properties": {
+        "subject_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "system_kind": {
+          "const": "MONOLITH"
+        },
+        "repository_identity": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repository_tree": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "parser": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "export_id",
+            "catalog_contract",
+            "subject_contract",
+            "profile_id",
+            "parser_gate",
+            "export_gate",
+            "primary_repetition",
+            "canonical_sha256",
+            "extension_sha256",
+            "base_schema_sha256",
+            "extension_schema_sha256"
+          ],
+          "properties": {
+            "export_id": {
+              "const": "java-ten-subject-validated-parser-v1"
+            },
+            "catalog_contract": {
+              "const": "java-parser-adapter-input-catalog-v1"
+            },
+            "subject_contract": {
+              "const": "java-parser-subject-adapter-input-v1"
+            },
+            "profile_id": {
+              "const": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1"
+            },
+            "parser_gate": {
+              "const": "JAVA_TEN_SUBJECT_VALIDATED_PARSER_COMPLETE"
+            },
+            "export_gate": {
+              "const": "JAVA_TEN_SUBJECT_ADAPTER_INPUT_EXPORT_COMPLETE"
+            },
+            "primary_repetition": {
+              "const": 1
+            },
+            "canonical_sha256": {
+              "$ref": "#/$defs/sha"
+            },
+            "extension_sha256": {
+              "$ref": "#/$defs/sha"
+            },
+            "base_schema_sha256": {
+              "$ref": "#/$defs/sha"
+            },
+            "extension_schema_sha256": {
+              "$ref": "#/$defs/sha"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "provenance_contract",
+            "input_mode",
+            "profile_id",
+            "parser_gate",
+            "campaign_gate",
+            "historical_comparison",
+            "primary_repetition",
+            "selection_sha256",
+            "index_sha256",
+            "repeatability_sha256",
+            "package_manifest_sha256",
+            "package_integrity_sha256",
+            "canonical_sha256",
+            "extension_sha256",
+            "base_schema_sha256",
+            "extension_schema_sha256",
+            "execution_id",
+            "implementation",
+            "controls"
+          ],
+          "properties": {
+            "provenance_contract": {
+              "const": "m2m-r10-selected-parser-provenance-v1"
+            },
+            "input_mode": {
+              "const": "r10-selected-packages-v1"
+            },
+            "profile_id": {
+              "const": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1"
+            },
+            "parser_gate": {
+              "const": "JAVA_TEN_SUBJECT_VALIDATED_PARSER_V2_COMPLETE"
+            },
+            "campaign_gate": {
+              "const": "JAVA_PARSER_V2_R10_SEMANTIC_CAMPAIGN_COMPLETE_READY_FOR_DERIVATION_AUTHORIZATION"
+            },
+            "historical_comparison": {
+              "const": "NOT_APPLICABLE"
+            },
+            "primary_repetition": {
+              "const": 1
+            },
+            "selection_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "index_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "repeatability_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "package_manifest_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "package_integrity_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "canonical_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "extension_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "base_schema_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "extension_schema_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "execution_id": {
+              "type": "string",
+              "pattern": "^execution:[a-z-]+-final-r10-1$"
+            },
+            "implementation": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "commit",
+                "tree",
+                "runtime_artifact_set_sha256"
+              ],
+              "properties": {
+                "commit": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "tree": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "runtime_artifact_set_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            },
+            "controls": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "authority",
+                "approval",
+                "registry"
+              ],
+              "properties": {
+                "authority": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "approval": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "registry": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "provenance_contract",
+            "input_mode",
+            "profile_id",
+            "parser_gate",
+            "campaign_gate",
+            "historical_comparison",
+            "primary_repetition",
+            "selection_sha256",
+            "index_sha256",
+            "repeatability_sha256",
+            "package_manifest_sha256",
+            "package_integrity_sha256",
+            "canonical_sha256",
+            "extension_sha256",
+            "base_schema_sha256",
+            "extension_schema_sha256",
+            "execution_id",
+            "implementation",
+            "controls",
+            "annotation_occurrence_schema_sha256",
+            "occurrence_validation_contract"
+          ],
+          "properties": {
+            "provenance_contract": {
+              "const": "m2m-r10-selected-parser-provenance-v2"
+            },
+            "input_mode": {
+              "const": "r10-selected-packages-v1"
+            },
+            "profile_id": {
+              "const": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1"
+            },
+            "parser_gate": {
+              "const": "JAVA_TEN_SUBJECT_VALIDATED_PARSER_V2_COMPLETE"
+            },
+            "campaign_gate": {
+              "const": "JAVA_PARSER_V2_R10_SEMANTIC_CAMPAIGN_COMPLETE_READY_FOR_DERIVATION_AUTHORIZATION"
+            },
+            "historical_comparison": {
+              "const": "NOT_APPLICABLE"
+            },
+            "primary_repetition": {
+              "const": 1
+            },
+            "selection_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "index_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "repeatability_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "package_manifest_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "package_integrity_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "canonical_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "extension_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "base_schema_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "extension_schema_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "execution_id": {
+              "type": "string",
+              "pattern": "^execution:[a-z-]+-final-r10-1$"
+            },
+            "implementation": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "commit",
+                "tree",
+                "runtime_artifact_set_sha256"
+              ],
+              "properties": {
+                "commit": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "tree": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{40}$"
+                },
+                "runtime_artifact_set_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            },
+            "controls": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "authority",
+                "approval",
+                "registry"
+              ],
+              "properties": {
+                "authority": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "approval": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                },
+                "registry": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            },
+            "annotation_occurrence_schema_sha256": {
+              "const": "b9fedb67d6e213f69c2e2d014b13cd63817c48b7e10a738c56538cba3e748ea4"
+            },
+            "occurrence_validation_contract": {
+              "const": "m2m-r10-annotation-occurrence-validation-v1"
+            }
+          }
+        }
+      ]
+    },
+    "configuration": {
+      "type": "object"
+    },
+    "terminal": {
+      "$ref": "#/$defs/terminal"
+    },
+    "scientific_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "claim_level": {
+      "$ref": "#/$defs/claim_level"
+    },
+    "claim_evidence_basis": {
+      "$ref": "#/$defs/evidence_basis"
+    },
+    "claim_reason": {
+      "$ref": "#/$defs/reason"
+    },
+    "projection_loss_max": {
+      "$ref": "#/$defs/severity"
+    },
+    "projection_loss_evidence_basis": {
+      "$ref": "#/$defs/evidence_basis"
+    },
+    "projection_loss_reason": {
+      "$ref": "#/$defs/reason"
+    },
+    "native_condition_gap_max": {
+      "$ref": "#/$defs/severity"
+    },
+    "native_condition_gap_evidence_basis": {
+      "$ref": "#/$defs/evidence_basis"
+    },
+    "native_condition_gap_reason": {
+      "$ref": "#/$defs/reason"
+    },
+    "native_parity_status": {
+      "$ref": "#/$defs/native_parity_status"
+    },
+    "native_parity_evidence_basis": {
+      "$ref": "#/$defs/evidence_basis"
+    },
+    "native_parity_reason": {
+      "$ref": "#/$defs/reason"
+    },
+    "adapter_entity_coverage": {
+      "$ref": "#/$defs/adapter_entity_coverage"
+    },
+    "adapter_entity_coverage_numerator": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "adapter_entity_coverage_denominator": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "adapter_entity_coverage_evidence_basis": {
+      "$ref": "#/$defs/evidence_basis"
+    },
+    "adapter_entity_coverage_reason": {
+      "$ref": "#/$defs/reason"
+    },
+    "adapter_entity_coverage_null_reason": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "native_entity_parity": {
+      "$ref": "#/$defs/native_entity_parity"
+    },
+    "native_entity_parity_evidence_basis": {
+      "$ref": "#/$defs/evidence_basis"
+    },
+    "native_entity_parity_reason": {
+      "$ref": "#/$defs/reason"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "method": {
+            "const": "mo2om"
+          }
+        },
+        "required": [
+          "method"
+        ]
+      },
+      "then": {
+        "properties": {
+          "treatment_version": {
+            "const": "2.0.0"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "treatment_version": {
+            "const": "1.0.0"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "adapter_entity_coverage_denominator": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "adapter_entity_coverage_null_reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "adapter_entity_coverage_null_reason": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "claim_level": {
+            "const": "NATIVE_EQUIVALENT"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "native_parity_status": {
+            "const": "DEMONSTRATED"
+          },
+          "native_entity_parity": {
+            "const": "DEMONSTRATED"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "adapter_entity_coverage": {
+            "const": "FULL"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "adapter_entity_coverage_numerator": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "adapter_entity_coverage_denominator": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "adapter_entity_coverage_null_reason": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "adapter_entity_coverage": {
+            "const": "PARTIAL"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "adapter_entity_coverage_numerator": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "adapter_entity_coverage_denominator": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "adapter_entity_coverage_null_reason": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "adapter_entity_coverage": {
+            "const": "ABSENT"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "adapter_entity_coverage_numerator": {
+            "enum": [
+              0,
+              null
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "severity": {
+      "enum": [
+        "S0_NONE",
+        "S1_LOW",
+        "S2_MEDIUM",
+        "S3_HIGH",
+        "S4_CRITICAL",
+        null
+      ]
+    },
+    "evidence_basis": {
+      "enum": [
+        "MEASURED",
+        "STRUCTURALLY_IMPLIED",
+        "NATIVE_PARITY_UNVERIFIED",
+        "SAMPLE_NOT_EXERCISED",
+        "UNKNOWN"
+      ]
+    },
+    "claim_level": {
+      "enum": [
+        "NATIVE_EQUIVALENT",
+        "PARSER_ADAPTED",
+        "PARSER_ADAPTED_ABLATION",
+        "PARSER_ADAPTED_FEASIBILITY",
+        "UNSUPPORTED_BY_FROZEN_PROFILE"
+      ]
+    },
+    "native_parity_status": {
+      "enum": [
+        "DEMONSTRATED",
+        "PARTIAL",
+        "REJECTED",
+        "UNVERIFIED",
+        "NOT_APPLICABLE",
+        "UNSUPPORTED_MANDATORY_EVIDENCE"
+      ]
+    },
+    "adapter_entity_coverage": {
+      "enum": [
+        "FULL",
+        "PARTIAL",
+        "ABSENT"
+      ]
+    },
+    "native_entity_parity": {
+      "enum": [
+        "DEMONSTRATED",
+        "PARTIAL",
+        "REJECTED",
+        "UNVERIFIED",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "terminal": {
+      "enum": [
+        "EMITTED_EXPLICIT_ADAPTED_INPUT",
+        "UNSUPPORTED_MANDATORY_EVIDENCE",
+        "INVALID_PARSER_PACKAGE",
+        "NON_BIJECTIVE_ENTITY_MAPPING",
+        "INVALID_NATIVE_SHAPE",
+        "LOSS_POLICY_VIOLATION"
+      ]
+    }
+  }
+}

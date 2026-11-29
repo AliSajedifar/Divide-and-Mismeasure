@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/campaign-lineage.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "campaign_id", "parent_campaign_id", "baseline_version", "new_version", "reason_for_rerun", "schema_changes", "compatibility_changes", "parser_export"],
+  "properties": {
+    "schema_version": {"const": "m2m-campaign-lineage-v1"},
+    "campaign_id": {"$ref": "#/$defs/sha"},
+    "parent_campaign_id": {"const": "4521789f00726404387819c6aa268fe5149d26d1ddda2bb653702a8b335d2d23"},
+    "baseline_version": {"const": "v1.0.2"}, "new_version": {"const": "v1.1.0"},
+    "reason_for_rerun": {"type": "string", "minLength": 1},
+    "schema_changes": {"type": "array", "minItems": 5, "maxItems": 5, "uniqueItems": true, "items": {"type": "object", "additionalProperties": false,
+      "required": ["artifact", "baseline_schema_version", "new_schema_version", "reason"],
+      "properties": {
+        "artifact": {"type": "string", "minLength": 1}, "baseline_schema_version": {"type": "string", "minLength": 1},
+        "new_schema_version": {"type": "string", "minLength": 1}, "reason": {"type": "string", "minLength": 1}
+      }}},
+    "compatibility_changes": {"type": "array", "minItems": 1, "maxItems": 1, "items": {"type": "object", "additionalProperties": false,
+      "required": ["adapter_id", "change_classification", "baseline_treatment_id", "new_treatment_id", "reason"],
+      "properties": {
+        "adapter_id": {"const": "MO2OM-ADAPTER-V1"}, "change_classification": {"const": "COMPATIBILITY_FIX"},
+        "baseline_treatment_id": {"const": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V1"},
+        "new_treatment_id": {"const": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V2"},
+        "reason": {"type": "string", "minLength": 1}
+      }}},
+    "parser_export": {"type": "object", "additionalProperties": false,
+      "required": ["export_id", "profile_id", "parser_gate", "export_gate", "baseline_sha256", "new_sha256", "unchanged"],
+      "properties": {
+        "export_id": {"const": "java-ten-subject-validated-parser-v1"},
+        "profile_id": {"const": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1"},
+        "parser_gate": {"const": "JAVA_TEN_SUBJECT_VALIDATED_PARSER_COMPLETE"},
+        "export_gate": {"const": "JAVA_TEN_SUBJECT_ADAPTER_INPUT_EXPORT_COMPLETE"},
+        "baseline_sha256": {"$ref": "#/$defs/sha"}, "new_sha256": {"$ref": "#/$defs/sha"}, "unchanged": {"const": true}
+      }}
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

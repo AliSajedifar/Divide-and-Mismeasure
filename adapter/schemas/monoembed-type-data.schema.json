@@ -1,0 +1,8 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/monoembed-type-data.schema.json",
+  "type": "array",
+  "items": {"type": "object", "additionalProperties": false, "required": ["serviceName", "fullName", "content"],
+    "properties": {"serviceName": {"const": "NO_NAME_FOUND_0"}, "fullName": {"type": "string", "minLength": 1}, "content": {"type": "string", "minLength": 1}}}
+}
+

@@ -1,0 +1,16 @@
+{
+  "profile_id": "mono2micro_magnet_source_projection_v1",
+  "condition": "magnet_source_plurality_projection",
+  "classification": "Deterministic adapted supplement; not native MAGNET",
+  "population": "All exact source owners of the frozen v21 source_declared_callable_v1 population",
+  "projection": "One equal vote per admitted native callable; maximum-count label per source",
+  "tie_rule": "First label in the parent's recorded canonical integer service index order",
+  "graph": "Aggregate frozen callable pair counts by directed source-owner pair; exclude same-source pairs; apply 1+ln(c) after aggregation",
+  "SM_IFN": "Unchanged profile-1.3 ordered binary density and receiving-source-provider counting",
+  "NED_R": "Source-unit mass outside inclusive [0.5*N/K,1.5*N/K]",
+  "cohesion": "All named operations inherit projected source label; source-active service macro retains known zero-operation services",
+  "CHM_E_representation_id": "CHM_evidence_nonmatching_unknown_v1",
+  "ICP_zero_weight_policy": "Unchanged v21 present-valid-complete zero-observed-weight convention",
+  "metric_guided_projection": false,
+  "native_outputs_modified": false
+}

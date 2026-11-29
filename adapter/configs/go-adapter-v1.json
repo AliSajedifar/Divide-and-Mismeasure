@@ -1,0 +1,3212 @@
+{
+  "schema_version": "m2m-go-adapter-scientific-contract-v1",
+  "profile_id": "M2M_GO_ADAPTER_V1",
+  "common_atoms": [
+    {
+      "id": "G-C01",
+      "description": "Exact four-member custody",
+      "metric": "input_member_count",
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C02",
+      "description": "Native IDs refs spans diagnostics",
+      "metric": "record_count",
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C03",
+      "description": "Full file scope",
+      "metric": "file_count",
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C04",
+      "description": "Declaration mapping",
+      "metric": "declaration_count",
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C05",
+      "description": "Unit axes bijections",
+      "metric": "candidate_unit_count",
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C06",
+      "description": "All fact dispositions",
+      "metric": "fact_population",
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C07",
+      "description": "Exact source/text provenance",
+      "metric": "source_byte_population",
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C08",
+      "description": "Shapes and values",
+      "metric": null,
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C09",
+      "description": "Complete requirement multiset",
+      "metric": null,
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C10",
+      "description": "Independent loss populations",
+      "metric": null,
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C11",
+      "description": "Scientific implementation identity",
+      "metric": null,
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C12",
+      "description": "Independent verification and publication",
+      "metric": null,
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C13",
+      "description": "Native condition disclosure",
+      "metric": null,
+      "boundary": "NATIVE_CONDITION",
+      "adapted_mandatory": false,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    },
+    {
+      "id": "G-C14",
+      "description": "Terminal membership",
+      "metric": null,
+      "boundary": "ADAPTER",
+      "adapted_mandatory": true,
+      "requires_emission": false,
+      "evidence": [
+        "coverage-summary.json",
+        "parser-native-mapping-ledger.json",
+        "fact-dispositions.jsonl",
+        "consumer-input-contract.json"
+      ]
+    }
+  ],
+  "methods": {
+    "rldec": {
+      "treatment_id": "RLDEC_GO_FILE_TYPED_STATIC_V1",
+      "atoms": [
+        {
+          "id": "G-R01",
+          "description": "C/T/I admission",
+          "metric": "rldec_interaction_sum",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-R02",
+          "description": "Implementation pair collapse",
+          "metric": "implements_pair_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-R03",
+          "description": "Lexical TF-IDF",
+          "metric": "tfidf_cell_population",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": true,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-R04",
+          "description": "High-df similarity rule",
+          "metric": null,
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-R05",
+          "description": "Three aligned artifacts",
+          "metric": "emitted_unit_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": true,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-R06",
+          "description": "Native relation condition",
+          "metric": null,
+          "boundary": "NATIVE_CONDITION",
+          "adapted_mandatory": false,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        }
+      ]
+    },
+    "mo2om": {
+      "treatment_id": "MO2OM_GO_FILE_STATIC_SOURCE_V1",
+      "atoms": [
+        {
+          "id": "G-O01",
+          "description": "Call C",
+          "metric": "method_call_sites",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-O02",
+          "description": "Exact ordered source",
+          "metric": "source_byte_population",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-O03",
+          "description": "Structural recipe contract",
+          "metric": null,
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-O04",
+          "description": "No heuristic rebinding",
+          "metric": null,
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-O05",
+          "description": "Frontend and model condition",
+          "metric": null,
+          "boundary": "NATIVE_CONDITION",
+          "adapted_mandatory": false,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        }
+      ]
+    },
+    "msextractor": {
+      "treatment_id": "MSEX_GO_FILE_CALL_TFIDF_V1",
+      "atoms": [
+        {
+          "id": "G-X01",
+          "description": "Call C",
+          "metric": "method_call_sites",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-X02",
+          "description": "TF-IDF",
+          "metric": "tfidf_cell_population",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": true,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-X03",
+          "description": "Parquet axes",
+          "metric": "emitted_unit_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": true,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-X04",
+          "description": "No double normalization",
+          "metric": null,
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-X05",
+          "description": "Visibility and native granularity",
+          "metric": null,
+          "boundary": "NATIVE_CONDITION",
+          "adapted_mandatory": false,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        }
+      ]
+    },
+    "hierdec": {
+      "treatment_id": "HIERDEC_GO_FILE_CALL_TFIDF_V1",
+      "atoms": [
+        {
+          "id": "G-H01",
+          "description": "Call C",
+          "metric": "method_call_sites",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-H02",
+          "description": "TF-IDF",
+          "metric": "tfidf_cell_population",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": true,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-H03",
+          "description": "View names and atoms",
+          "metric": "emitted_unit_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": true,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-H04",
+          "description": "Static modality only",
+          "metric": null,
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-H05",
+          "description": "File-atom native gap",
+          "metric": null,
+          "boundary": "NATIVE_CONDITION",
+          "adapted_mandatory": false,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        }
+      ]
+    },
+    "magnet": {
+      "treatment_id": "MAGNET_GO_OPERATION_STATIC_ABLATION_V1",
+      "atoms": [
+        {
+          "id": "G-M01",
+          "description": "Operation population",
+          "metric": "operation_unit_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-M02",
+          "description": "Call occurrence conservation",
+          "metric": "method_call_sites",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-M03",
+          "description": "Binary graph collapse",
+          "metric": "undirected_pair_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-M04",
+          "description": "Document segments and overlap",
+          "metric": "operation_unit_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-M05",
+          "description": "Aligned node order",
+          "metric": "emitted_unit_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": true,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-M06",
+          "description": "Native KDM and learned features",
+          "metric": null,
+          "boundary": "NATIVE_CONDITION",
+          "adapted_mandatory": false,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        }
+      ]
+    },
+    "data-centric": {
+      "treatment_id": "DCP_GO_FILE_EXPLICIT_DATABASE_V1",
+      "atoms": [
+        {
+          "id": "G-D01",
+          "description": "Raw persistence inventory",
+          "metric": "raw_tag_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-D02",
+          "description": "Authoritative database table and column scope",
+          "metric": null,
+          "boundary": "DATABASE",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-D03",
+          "description": "Explicit PK state",
+          "metric": null,
+          "boundary": "DATABASE",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-D04",
+          "description": "Complete representable foreign keys",
+          "metric": null,
+          "boundary": "DATABASE",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-D05",
+          "description": "Complete table-to-file mapping",
+          "metric": null,
+          "boundary": "DATABASE",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-D06",
+          "description": "Code documents and frontend",
+          "metric": null,
+          "boundary": "DATABASE",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-D07",
+          "description": "Conditional database output",
+          "metric": null,
+          "boundary": "DATABASE",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-D08",
+          "description": "Unsupported preserves evidence",
+          "metric": "fact_population",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        }
+      ]
+    },
+    "monoembed": {
+      "treatment_id": "MONOEMBED_GO_FILE_SOURCE_V1",
+      "atoms": [
+        {
+          "id": "G-E01",
+          "description": "File population",
+          "metric": "file_unit_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-E02",
+          "description": "Exact source bytes",
+          "metric": "source_byte_population",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-E03",
+          "description": "Document order",
+          "metric": "emitted_unit_count",
+          "boundary": "ADAPTER",
+          "adapted_mandatory": true,
+          "requires_emission": true,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-E04",
+          "description": "Native granularity/model condition",
+          "metric": null,
+          "boundary": "NATIVE_CONDITION",
+          "adapted_mandatory": false,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        },
+        {
+          "id": "G-E05",
+          "description": "Embedding and truncation boundary",
+          "metric": null,
+          "boundary": "RUNNER",
+          "adapted_mandatory": false,
+          "requires_emission": false,
+          "evidence": [
+            "coverage-summary.json",
+            "parser-native-mapping-ledger.json",
+            "fact-dispositions.jsonl",
+            "consumer-input-contract.json"
+          ]
+        }
+      ]
+    }
+  },
+  "database_mode": "NATIVE_ONLY",
+  "supplement": "DISABLED_NOT_IMPLEMENTED",
+  "java_crosswalk": [
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C01",
+      "java_description": "Class entity granularity",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C02",
+      "java_description": "Entity universe/admission",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C03",
+      "java_description": "Source-root, test, generated and excluded-path scope",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C04",
+      "java_description": "Native FQCN identity and canonical crosswalk",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C05",
+      "java_description": "Duplicate, nested and anonymous identity handling",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C07",
+      "java_description": "Isolated-node preservation",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C08",
+      "java_description": "Direct local invocation occurrences",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C09",
+      "java_description": "EXTENDS relations",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C10",
+      "java_description": "IMPLEMENTS/interface relations",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C11",
+      "java_description": "Declared field-type relations",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C12",
+      "java_description": "Parameter-type relations",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C13",
+      "java_description": "Return-type relations",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C14",
+      "java_description": "Nested-type relations",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C15",
+      "java_description": "General type-reference relations",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C16",
+      "java_description": "Locality/resolution rule",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C17",
+      "java_description": "Direction and self-edge behavior",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C18",
+      "java_description": "Native occurrence multiplicity and layer weighting",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C19",
+      "java_description": "Sum the eight permitted raw occurrence families into the directed interaction matrix; reward-time positive-edge binarization remains runner work.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C20",
+      "java_description": "Identifier/document composition and occurrence/order rule",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C21",
+      "java_description": "Comment inclusion and association",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C22",
+      "java_description": "Tokenization, target vocabulary and TF-IDF values",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-C23",
+      "java_description": "High-document-frequency filtering and NÃ—N semantic similarity",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-P06",
+      "java_description": "Shared native order",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "A3-RL-P24",
+      "java_description": "Row identity as atom-list carrier and cross-file alignment",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-R01",
+        "G-R02",
+        "G-R03",
+        "G-R04",
+        "G-R05",
+        "G-R06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "rldec",
+      "java_requirement_id": "V3-RL-R05",
+      "java_description": "Checkpoint, DQN, clustering, and runner configuration remain outside Adapter input.",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R01",
+      "java_description": "Exact bytes/text of every supplied Java file",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-O01",
+        "G-O02",
+        "G-O03",
+        "G-O04",
+        "G-O05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R02",
+      "java_description": "Which Java paths enter the combined file; project mode recursively admits every reached .java file",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-O01",
+        "G-O02",
+        "G-O03",
+        "G-O04",
+        "G-O05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R03",
+      "java_description": "Apply the accepted V2 lexical package-declaration removal, preserving all other source bytes and exact removed input ranges.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-O01",
+        "G-O02",
+        "G-O03",
+        "G-O04",
+        "G-O05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R04",
+      "java_description": "Use governed UTF-8 source files in contained path/canonical-ID order, with one separator LF per contribution and explicit output ranges.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-O01",
+        "G-O02",
+        "G-O03",
+        "G-O04",
+        "G-O05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R05",
+      "java_description": "One row per top-level ClassOrInterfaceDeclaration; enums, records and annotations are not rows; nested declarations are absorbed into the enclosing top-level traversal, not independent rows",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-O01",
+        "G-O02",
+        "G-O03",
+        "G-O04",
+        "G-O05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R06",
+      "java_description": "Preserve simple-name aliases without renaming or merging; explicitly reconcile Roller retained/dropped native rows under the later collision policy.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-O01",
+        "G-O02",
+        "G-O03",
+        "G-O04",
+        "G-O05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R07",
+      "java_description": "list(classes_info)/JSONObject key iteration defines every row/column and output list position; no native manifest exists",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-O01",
+        "G-O02",
+        "G-O03",
+        "G-O04",
+        "G-O05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R08",
+      "java_description": "Simple names of declared methods per top-level class/interface; constructors are not included",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R09",
+      "java_description": "One occurrence per JavaParser MethodCallExpr, with caller class, lexical invoked name/textual scope, direction and multiplicity retained",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R10",
+      "java_description": "For each call, loop through classes and overwrite target when a class contains the same simple method name; receiver type, package, signature, overload and resolution terminal are ignored",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R11",
+      "java_description": "Aggregate repeated heuristic calls, divide by callee incoming-call count; current code writes only i<j, leaves lower triangle/diagonal zero and differs from paper's half-sum",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R12",
+      "java_description": "A[i,j]=1 iff current Sstr[i,j] != 0; no input diagonal; GCN normalization later adds self-loops",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R13",
+      "java_description": "Every native class row remains even when its structural row/column is zero",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-O01",
+        "G-O02",
+        "G-O03",
+        "G-O04",
+        "G-O05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R14",
+      "java_description": "Exact JavaParser cls.toString() for the top-level class/interface, including whatever comments/annotations/nested bodies that pretty-printer retains; formatting is JavaParser-generated, not an original slice",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R15",
+      "java_description": "Native document tokenized in encoder-only mode, max 512 total tokens, mean pooled and row-L2-normalized; one vector per native row",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "A3-M2M-R16",
+      "java_description": "Structural input [Sstr|A] (YÃ—2Y) and semantic input [E|A] (YÃ—(d+Y)), both sharing exactly the native row order and current asymmetric A",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "V3-MO2OM-NATIVE-CORPUS-PARITY",
+      "java_description": "The governed merged Java document is not demonstrated equal to the native corpus and native preprocessing input; this parity question is distinct from measured Adapter byte/range preservation.",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "mo2om",
+      "java_requirement_id": "V3-MO2OM-SCOPE-DOCUMENT-MERGE",
+      "java_description": "Multiple governed files merge into one document with explicit scope loss.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-O01",
+        "G-O02",
+        "G-O03",
+        "G-O04",
+        "G-O05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C01",
+      "java_description": "Class entity granularity",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C02",
+      "java_description": "Entity admission/universe",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C03",
+      "java_description": "Source-root, test, generated/excluded scope",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C04",
+      "java_description": "FQCN identity and canonical crosswalk",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C05",
+      "java_description": "Duplicate, nested and anonymous identity handling",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C06",
+      "java_description": "Interface declaration and nesting attributes/admission",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C08",
+      "java_description": "Matrix-axis alignment validation",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C09",
+      "java_description": "Isolated entity preservation",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C10",
+      "java_description": "Direct local call occurrences",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C11",
+      "java_description": "Directionality",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C12",
+      "java_description": "Call frequency/multiplicity",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C13",
+      "java_description": "Locality/resolution rule",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C14",
+      "java_description": "Self-edge behavior",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C15",
+      "java_description": "Incoming-call normalization and symmetrization",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C16",
+      "java_description": "Class-document composition and occurrence/order",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C17",
+      "java_description": "Comment inclusion",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C18",
+      "java_description": "Tokenizer, vocabulary and TF-IDF values",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C19",
+      "java_description": "TF-IDF dot product/cosine",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-C21",
+      "java_description": "Structural/semantic elementwise weighting",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-P07",
+      "java_description": "One shared entity order",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-X01",
+        "G-X02",
+        "G-X03",
+        "G-X04",
+        "G-X05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "A3-MSE-P20",
+      "java_description": "Current all-ones interface eligibility",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "msextractor",
+      "java_requirement_id": "V3-MS-R05",
+      "java_description": "Evolutionary search configuration is outside Adapter input.",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-01",
+      "java_description": "Class universe and admission/exclusion",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-02",
+      "java_description": "Native identity, duplicate, nested/anonymous handling",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-03",
+      "java_description": "One shared row/node order",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-04",
+      "java_description": "Ordered complete atom list",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-05",
+      "java_description": "Structural axis names",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-06",
+      "java_description": "Direct locally matched call relation family",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-07",
+      "java_description": "Caller-to-callee direction",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-08",
+      "java_description": "Invocation occurrence multiplicity",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-09",
+      "java_description": "Constructor, initializer/field-call, self-edge treatment",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-10",
+      "java_description": "Isolated-class preservation",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-11",
+      "java_description": "Dense NÃ—N construction, values, axes",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-12",
+      "java_description": "Exact class document composition and occurrence ownership",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-13",
+      "java_description": "Tokenizer and normalization",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-14",
+      "java_description": "Target vocabulary, TF/IDF weighting, normalization, column order",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-15",
+      "java_description": "Semantic row names/order",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "A3-HD-16",
+      "java_description": "NÃ—V values and exact cross-file alignment",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-H01",
+        "G-H02",
+        "G-H03",
+        "G-H04",
+        "G-H05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "hierdec",
+      "java_requirement_id": "V3-HD-16",
+      "java_description": "Dynamic modality absence is explicit and not zero-filled.",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M01",
+      "java_description": "Governed source-file universe, original bytes, relative paths, and exclusion policy",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M02",
+      "java_description": "Package, class, and method names used by the current lexical branch",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M03",
+      "java_description": "Method declarations, bodies, signatures, owner classes, and source spans",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M04",
+      "java_description": "Complete KDM document, namespaces, containment, indexed element paths, and analyzer-produced identities",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M05",
+      "java_description": "Use declared non-implicit methods and all constructors; exclude pseudo-initializers with identity and evidence, retain nested owners and isolates.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M06",
+      "java_description": "Use only explicit local METHOD_CALL and CONSTRUCTOR_CALL occurrences with valid canonical executable endpoints; preserve weak/excluded evidence.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M07",
+      "java_description": "Preserve explicit constructor calls; do not infer implicit chaining or promote construction-type relations into invocations.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M08",
+      "java_description": "Inheritance and implementation relations when present, including repository synthetic endpoint projection",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M09",
+      "java_description": "Reversible bijection/collision ledger between source executables and KDM method/synthetic endpoints, including overloads",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M10",
+      "java_description": "Use canonical executable-ID UTF-8 order, reversible row/axis identity, alias collision evidence, and retained isolates.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M11",
+      "java_description": "Retain all directed occurrences; measure multiplicity/direction collapse and remove self-pairs only from zero-diagonal binary symmetric adjacency.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M12",
+      "java_description": "Emit exact Parser-origin executable documents with declared lexical/comment contributors and hashes; native document parity remains unverified.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M13",
+      "java_description": "Do not fabricate native N-by-100 features; retain the S4 native feature/alignment gap separately from adapted document/adjacency checks.",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "A3-MAG-M14",
+      "java_description": "Method signatures, parameter/return terms, bodies, and lexical terms consumed by CMQ/CHD/CHM; the separate graph input is covered by MAG-M11",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "V3-MAGNET-ADJACENCY-AXES",
+      "java_description": "Both adjacency axes and cells map to canonical nodes.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "V3-MAGNET-EMPTY-DOCUMENTS",
+      "java_description": "Empty document population is measured and mapped.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "V3-MAGNET-OCCURRENCE-MAPPINGS",
+      "java_description": "Every accepted and excluded occurrence has resolvable evidence and transformation mapping.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "magnet",
+      "java_requirement_id": "V3-MAGNET-SELF-REMOVAL-MAPPINGS",
+      "java_description": "Every unique self pair removed from the diagonal is mapped.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-M01",
+        "G-M02",
+        "G-M03",
+        "G-M04",
+        "G-M05",
+        "G-M06"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M01",
+      "java_description": "Authoritative table/NoSQL-document universe, raw table identity, duplicate policy, and iteration order",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M02",
+      "java_description": "Emit ordered exact explicit ORM column names, retaining Column/JoinColumn contributors and deterministic same-table alias aggregation.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M03",
+      "java_description": "Require explicit co-targeted Id and Column.name evidence for every eligible table; preserve primary-key component identity and order.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M04",
+      "java_description": "Preserve observed explicit JoinColumn source-name tokens; these tokens do not establish target tables or target keys.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M05",
+      "java_description": "Authoritative database relationships, target tables/keys and native key inference remain unknown; never encode an unobserved database relation universe as zero.",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M06",
+      "java_description": "Exact symbol multiset/order after table-name/key repetition, abbreviation mapping, cleaning, and semantic enrichment",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M07",
+      "java_description": "Exact K-way table partition, table labels, and PotentialService content/order",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M08",
+      "java_description": "Every governed source-view file retains exact source ID, contained path, bytes, hash and mapping.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M09",
+      "java_description": "Class granularity, native simple/lowercase name identity, duplicate handling, nested/anonymous admission, and row order",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M10",
+      "java_description": "Names, method names/types, fields/types, parameters/types, inheritance/implementation, calls/reverse caller evidence, and instance creations, with native repetition/order",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M11",
+      "java_description": "Directed native method-call occurrences, resolved class endpoints, multiplicity, and undirected class-pair aggregation",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M12",
+      "java_description": "Emit the exact canonical entity-to-explicit-table bijection with annotation/member and source traceability; make no authoritative database claim.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M13",
+      "java_description": "Must-link maximum-weight and not-link minimum-weight edges among entity classes, tied to exact DB clusters",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M14",
+      "java_description": "Exact row order across class documents, vectors, calls, constraints, and final output; isolate and collision behavior",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "A3-DCP-M15",
+      "java_description": "Pairwise semantic cosine, call-frequency term, data overrides, and native normalization over exact class universe",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "V3-DCP-ANNOTATION-MAPPINGS",
+      "java_description": "Entity/Table/field/Column/Id/JoinColumn and explicit members have complete resolvable mappings.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "V3-DCP-EVIDENCE-INVENTORY",
+      "java_description": "Complete Parser/ORM/table/partial/eligible/emitted and failed-gate inventory precedes terminal selection.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "V3-DCP-FAILED-GATE-MAPPINGS",
+      "java_description": "Every failed mandatory gate and partial evidence item is mapped even on unsupported terminals.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "V3-DCP-ORM-DEFAULTS",
+      "java_description": "Default or inferred ORM names are suppressed.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "V3-DCP-PK-NAME-COLLISION",
+      "java_description": "Repeated primary-key names remain table-scoped and are not target resolution.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "V3-DCP-R02",
+      "java_description": "Explicit Entity/Table/Column/co-targeted Id records form the conditional eligible universe.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-D01",
+        "G-D02",
+        "G-D03",
+        "G-D04",
+        "G-D05",
+        "G-D06",
+        "G-D07",
+        "G-D08"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "data-centric",
+      "java_requirement_id": "V3-DCP-R06",
+      "java_description": "K is protocol configuration and is never inferred by Adapter.",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R01",
+      "java_description": "Which source roots/files and declaration kinds are admitted to typeData.json",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R02",
+      "java_description": "One record per native class-level source sample, including whatever nested/anonymous/synthetic $ types the absent analyzer admitted",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R03",
+      "java_description": "Original bytes/text and precise type spans from which class content is assembled",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R04",
+      "java_description": "Fully qualified class name, preserving package and enclosing identity",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R05",
+      "java_description": "Exact string <app>.<serviceName>.<fullName>; monolith examples use an undocumented synthetic NO_NAME_FOUND_0 service segment",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R06",
+      "java_description": "Composite row identities must be unique; final {name:cluster} construction silently overwrites duplicates",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R07",
+      "java_description": "JSON list order becomes embedding row order; Parquet index and returned label array remain position-aligned",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R08",
+      "java_description": "Emit the exact nonempty Parser declaration slice with reversible JSON serialization; preserve an explicit S3 gap to the unknown native document producer.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R09",
+      "java_description": "Once a content string is selected, its byte/character order is preserved and passed verbatim inside the fixed instruction sample",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R10",
+      "java_description": "Exact tokenizer output for native content under max sequence 512 (bundled document max 400) and fixed instruction",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R11",
+      "java_description": "One mean-pooled, contrastively specialized vector per exact native class content under base Llama-3 + MNTP + MonoEmbed 340K LoRA",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R12",
+      "java_description": "Selected artifacts are NÃ—4096, float32, columns f0â€¦f4095",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "A3-ME-R13",
+      "java_description": "Each vector row maps one-to-one to the ordered composite class identity and canonical source entity",
+      "classification": "RUNNER_BOUNDARY",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "V3-ME-OUTPUT-POINTER",
+      "java_description": "Every emitted record has exact ordinal and output JSON Pointer.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "V3-ME-POINTER-TRACEABILITY",
+      "java_description": "Every record maps through an actual entity-array JSON Pointer to exact_source_slice.",
+      "classification": "GO_REPLACEMENT",
+      "go_requirement_ids": [
+        "G-C03",
+        "G-C04",
+        "G-C05",
+        "G-C06",
+        "G-C07",
+        "G-C08",
+        "G-E01",
+        "G-E02",
+        "G-E03",
+        "G-E04",
+        "G-E05"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    },
+    {
+      "method": "monoembed",
+      "java_requirement_id": "V3-MONOEMBED-NATIVE-DOCUMENT-PRODUCER-PARITY",
+      "java_description": "Parser declaration-slice content is not demonstrated equal to the native document producer output; this parity question is distinct from exact preservation of selected Parser content and from runner embedding execution.",
+      "classification": "NATIVE_CONDITION_GAP",
+      "go_requirement_ids": [
+        "G-C13"
+      ],
+      "reason": "Original obligation retained for traceability; separate Go unit/evidence contract, not native Java parity."
+    }
+  ]
+}

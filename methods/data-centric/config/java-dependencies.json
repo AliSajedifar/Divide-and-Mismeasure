@@ -1,0 +1,38 @@
+[
+  {
+    "path": "java/javaparser-core-3.15.17.jar",
+    "url": "https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-core/3.15.17/javaparser-core-3.15.17.jar",
+    "bytes": 1194004,
+    "sha256": "45ac6540a905ab50fb6bb854fc1bfedacb61e2e15af9a6923b0063b5f404e65a"
+  },
+  {
+    "path": "java/javaparser-symbol-solver-core-3.15.17.jar",
+    "url": "https://repo.maven.apache.org/maven2/com/github/javaparser/javaparser-symbol-solver-core/3.15.17/javaparser-symbol-solver-core-3.15.17.jar",
+    "bytes": 445500,
+    "sha256": "97eae50203a2a5916f89bd4290910cdb581c8a76c8939ee2aa756cd5ad2178b9"
+  },
+  {
+    "path": "java/javassist-3.24.0-GA.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/javassist/javassist/3.24.0-GA/javassist-3.24.0-GA.jar",
+    "bytes": 777669,
+    "sha256": "aba81efa678b621203fb89aeff81d6f126f7a9dd709401e5609c42976684ae23"
+  },
+  {
+    "path": "java/guava-27.0-jre.jar",
+    "url": "https://repo.maven.apache.org/maven2/com/google/guava/guava/27.0-jre/guava-27.0-jre.jar",
+    "bytes": 2747878,
+    "sha256": "63b09db6861011e7fb2481be7790c7fd4b03f0bb884b3de2ecba8823ad19bf3f"
+  },
+  {
+    "path": "java/failureaccess-1.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0/failureaccess-1.0.jar",
+    "bytes": 3727,
+    "sha256": "d084bef9cd07a8537a1753e4850a69b7e8bab1d1e22e9f3a1e4826309a7a2336"
+  },
+  {
+    "path": "java/checker-qual-2.5.2.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/checkerframework/checker-qual/2.5.2/checker-qual-2.5.2.jar",
+    "bytes": 193322,
+    "sha256": "64b02691c8b9d4e7700f8ee2e742dce7ea2c6e81e662b7522c9ee3bf568c040a"
+  }
+]

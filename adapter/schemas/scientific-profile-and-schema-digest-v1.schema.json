@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/scientific-profile-and-schema-digest-v1.schema.json",
+  "title": "Current scientific profile and schema-set digest binding",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scientific_profile_id",
+    "scientific_profile_sha256",
+    "method_registry_sha256",
+    "requirement_registry_sha256",
+    "scientific_schema_set_sha256",
+    "scientific_implementation_sha256"
+  ],
+  "properties": {
+    "schema_version": {"const": "m2m-adapter-scientific-profile-and-schema-digest-v1"},
+    "scientific_profile_id": {"const": "M2M_ADAPTER_PREINTEGRATION_V3"},
+    "scientific_profile_sha256": {"$ref": "#/$defs/sha256"},
+    "method_registry_sha256": {"$ref": "#/$defs/sha256"},
+    "requirement_registry_sha256": {"$ref": "#/$defs/sha256"},
+    "scientific_schema_set_sha256": {"$ref": "#/$defs/sha256"},
+    "scientific_implementation_sha256": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

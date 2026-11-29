@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:m2m:go-adapter-envelope-v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "profile_id",
+    "subject_id",
+    "method",
+    "treatment_id",
+    "data"
+  ],
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "m2m-go-units-v1",
+        "m2m-go-entity-order-v1",
+        "m2m-go-coverage-v1",
+        "m2m-go-requirements-v1",
+        "m2m-go-loss-v1",
+        "m2m-go-vocabulary-v1",
+        "m2m-go-method-input-v1",
+        "m2m-go-dcp-inventory-v1",
+        "m2m-go-failure-v1",
+        "m2m-go-mapping-v1",
+        "m2m-go-transformation-v1",
+        "m2m-go-consumer-v1",
+        "m2m-go-execution-v1",
+        "m2m-go-run-v1"
+      ]
+    },
+    "profile_id": {
+      "const": "M2M_GO_ADAPTER_V1"
+    },
+    "subject_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "method": {
+      "enum": [
+        "rldec",
+        "mo2om",
+        "msextractor",
+        "hierdec",
+        "magnet",
+        "data-centric",
+        "monoembed"
+      ]
+    },
+    "treatment_id": {
+      "enum": [
+        "RLDEC_GO_FILE_TYPED_STATIC_V1",
+        "MO2OM_GO_FILE_STATIC_SOURCE_V1",
+        "MSEX_GO_FILE_CALL_TFIDF_V1",
+        "HIERDEC_GO_FILE_CALL_TFIDF_V1",
+        "MAGNET_GO_OPERATION_STATIC_ABLATION_V1",
+        "DCP_GO_FILE_EXPLICIT_DATABASE_V1",
+        "MONOEMBED_GO_FILE_SOURCE_V1"
+      ]
+    },
+    "data": {
+      "type": "object"
+    }
+  },
+  "description": "Closed versioned envelope. Role-specific content, closed key sets, populations and values are checked against independent raw-evidence reconstruction; not a replacement for native Go validation."
+}

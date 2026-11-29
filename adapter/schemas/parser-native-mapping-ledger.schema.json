@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/parser-native-mapping-ledger.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "adapter_id", "treatment_id", "subject_id", "entries"],
+  "properties": {
+    "schema_version": {"const": "m2m-parser-native-mapping-ledger-v1"}, "adapter_id": {"type": "string"}, "treatment_id": {"type": "string"}, "subject_id": {"type": "string"},
+    "entries": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["mapping_id", "canonical_ids", "parser_fact_ids", "native_artifact", "native_location", "mapping_status", "evidence_refs", "source_spans"],
+      "properties": {"mapping_id": {"type": "string"}, "canonical_ids": {"type": "array", "items": {"type": "string"}},
+        "parser_fact_ids": {"type": "array", "items": {"type": "string"}}, "native_artifact": {"type": "string"}, "native_location": {"type": "string"},
+        "mapping_status": {"enum": ["FULL", "PARTIAL", "OMITTED", "UNSUPPORTED", "COLLISION"]}, "evidence_refs": {"type": "array", "items": {"type": "string"}},
+        "source_spans": {"type": "array", "items": {"type": "object"}}}}}
+  }
+}

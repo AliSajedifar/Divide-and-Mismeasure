@@ -1,0 +1,20 @@
+{
+  "profile_id": "mono2micro_publication_operation_core_v1",
+  "policy_id": "mono2micro_publication_operation_core_v1",
+  "base_profile_id": "mono2micro_static_candidate_v1.3",
+  "stage_id": "non_rldec_freeze_v1",
+  "methods": ["msextractor", "hierdec", "mo2om", "magnet", "data-centric", "monoembed"],
+  "metric_order": ["SM", "Static_ICP", "IFN", "NED_R", "CHD", "CHM_E"],
+  "metric_ids": ["SM_density_ordered_v1", "ICP_static_logplus1_zero_observed_v1", "IFN_operation_provider_v1", "NED_relative_entity_mass_v1", "CHD_service_v1", "CHM_evidence_nonmatching_unknown_v1"],
+  "structural_scope": "source_declared_callable_v1",
+  "cohesion_size_scope": "source_named_declared_v1",
+  "callable_population": "Existing source-grounded authored callable IDs and exact source owners; include scoped anonymous functions, lambdas and closures; exclude implicit declarations and initialization containers. No file-edge expansion.",
+  "graph": "Observed declared local callable endpoints; unique saved site/target counts aggregated by operation pair. Retain producer resolution and completeness filters. Complete means conserved observed evidence under this contract, not runtime completeness.",
+  "ICP": "Unchanged 1+ln(c) for positive distinct-operation counts; only present, valid, complete zero-weight graph yields 0 with ZERO_OBSERVED_CALL_WEIGHT_CONVENTION.",
+  "CHM_E": "Explicit atoms and known-empty sets preserved; unknown structure and type positions receive deterministic operation-local nonmatching typed tokens. Existing pair Jaccard and service macro fallback retained.",
+  "NED_R": "Assigned named-operation mass outside inclusive Q <= 2*K*n_i <= 3*Q, divided by Q.",
+  "active_services": "Operation-bearing services for each specified population, consistent with the completed common-operation panel.",
+  "selection": "Frozen completed-campaign primary; same-run hard argmax for Mo2oM, native operation membership for MAGNET.",
+  "reference_metrics": false,
+  "historical_profiles_modified": false
+}

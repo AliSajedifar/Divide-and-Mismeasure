@@ -1,0 +1,110 @@
+{
+  "registry_version": "m2m-adapter-method-registry-v3",
+  "scientific_profile_id": "M2M_ADAPTER_PREINTEGRATION_V3",
+  "scientific_profile_sha256": "3c238e99d9393d2abc5be1bb01d031dd93d2f8c45b5965ffff8d02b78d0f79b5",
+  "methods": [
+    {
+      "key": "rldec",
+      "display_name": "RLDec",
+      "adapter_id": "RLDEC-ADAPTER-V1",
+      "adapter_version": "1.2.0",
+      "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+      "treatment_version": "1.0.0",
+      "default_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+      "artifacts": [
+        "class_tfidf.parquet",
+        "class_interactions.parquet",
+        "class_word_count.parquet",
+        "vocabulary-manifest.json"
+      ]
+    },
+    {
+      "key": "mo2om",
+      "display_name": "Mo2oM",
+      "adapter_id": "MO2OM-ADAPTER-V1",
+      "adapter_version": "1.2.0",
+      "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V2",
+      "treatment_version": "2.0.0",
+      "change_classification": "COMPATIBILITY_FIX",
+      "default_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+      "artifacts": [
+        "OneFileSource.java",
+        "source-transformation-evidence.json",
+        "native-alias-collision-ledger.json"
+      ]
+    },
+    {
+      "key": "msextractor",
+      "display_name": "MSExtractor",
+      "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+      "adapter_version": "1.2.0",
+      "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+      "treatment_version": "1.0.0",
+      "default_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+      "artifacts": [
+        "class_calls.parquet",
+        "class_tfidf.parquet",
+        "vocabulary-manifest.json"
+      ]
+    },
+    {
+      "key": "hierdec",
+      "display_name": "HierDec",
+      "adapter_id": "HIERDEC-ADAPTER-V1",
+      "adapter_version": "1.2.0",
+      "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+      "treatment_version": "1.0.0",
+      "default_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+      "artifacts": [
+        "structural/class_calls.npy",
+        "structural/class_names.json",
+        "semantic/class_tfidf.npy",
+        "semantic/class_names.json",
+        "hierdec-input.json"
+      ]
+    },
+    {
+      "key": "magnet",
+      "display_name": "MAGNET",
+      "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+      "adapter_version": "1.2.0",
+      "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+      "treatment_version": "1.0.0",
+      "default_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+      "artifacts": [
+        "nodes.csv",
+        "occurrences.csv",
+        "method-documents.jsonl",
+        "adjacency.npz",
+        "adapted-runner-contract.json"
+      ]
+    },
+    {
+      "key": "data-centric",
+      "display_name": "Data-Centric Process",
+      "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+      "adapter_version": "1.2.0",
+      "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+      "treatment_version": "1.0.0",
+      "default_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+      "artifacts": [
+        "data.json",
+        "dcp-evidence-inventory.json",
+        "governed-source-view",
+        "source-view-manifest.json"
+      ]
+    },
+    {
+      "key": "monoembed",
+      "display_name": "MonoEmbed",
+      "adapter_id": "MONOEMBED-ADAPTER-V1",
+      "adapter_version": "1.2.0",
+      "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+      "treatment_version": "1.0.0",
+      "default_terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+      "artifacts": [
+        "analysis/{subject_id}/typeData.json"
+      ]
+    }
+  ]
+}

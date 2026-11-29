@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/coverage-summary.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "subject_id", "parser_candidate_entities", "adapter_admitted_entities", "adapter_excluded_entities", "collision_affected_entities", "native_row_expectations", "isolated_entities", "resolution_terminal_counts", "mandatory_requirements", "highest_mandatory_loss_severity", "coverage", "partial_coverage_status"],
+  "properties": {
+    "schema_version": {"const": "m2m-coverage-summary-v1"}, "subject_id": {"type": "string"},
+    "parser_candidate_entities": {"type": "integer", "minimum": 0}, "adapter_admitted_entities": {"type": "integer", "minimum": 0},
+    "adapter_excluded_entities": {"type": "integer", "minimum": 0}, "collision_affected_entities": {"type": "integer", "minimum": 0},
+    "native_row_expectations": {"type": ["integer", "null"], "minimum": 0}, "isolated_entities": {"type": "integer", "minimum": 0},
+    "resolution_terminal_counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "mandatory_requirements": {"type": "object", "additionalProperties": false, "required": ["full", "partial", "absent"], "properties": {"full": {"type": "integer", "minimum": 0}, "partial": {"type": "integer", "minimum": 0}, "absent": {"type": "integer", "minimum": 0}}},
+    "highest_mandatory_loss_severity": {"enum": ["S0_NONE", "S1_LOW", "S2_MEDIUM", "S3_HIGH", "S4_CRITICAL"]},
+    "coverage": {"type": "object", "additionalProperties": {"type": "object", "additionalProperties": false, "required": ["numerator", "denominator"], "properties": {"numerator": {"type": "integer", "minimum": 0}, "denominator": {"type": "integer", "minimum": 0}}}},
+    "partial_coverage_status": {"enum": ["FULL_NATIVE_ENTITY_COVERAGE", "PARTIAL_NATIVE_ENTITY_COVERAGE", "ABSENT_MANDATORY_COVERAGE", "NOT_APPLICABLE"]}
+  }
+}
+

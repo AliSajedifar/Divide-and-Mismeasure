@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/source-transformation-evidence.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "subject_id", "source_order", "rule", "canonical_utf8_source", "separator", "files"],
+  "properties": {
+    "schema_version": {"const": "m2m-source-transformation-evidence-v1"}, "subject_id": {"type": "string"},
+    "source_order": {"type": "array", "items": {"type": "string"}}, "rule": {"type": "string"}, "canonical_utf8_source": {"const": true}, "separator": {"const": "LF"},
+    "files": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["ordinal", "canonical_file_id", "path", "removed_column_zero_package_lines", "input_character_count", "output_character_count"],
+      "properties": {"ordinal": {"type": "integer", "minimum": 0}, "canonical_file_id": {"type": "string"}, "path": {"type": "string"},
+        "removed_column_zero_package_lines": {"type": "integer", "minimum": 0}, "input_character_count": {"type": "integer", "minimum": 0}, "output_character_count": {"type": "integer", "minimum": 0}}}}
+  }
+}
+

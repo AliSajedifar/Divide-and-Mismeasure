@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/data-centric-data.schema.json",
+  "type": "object", "minProperties": 1,
+  "additionalProperties": {"type": "object", "additionalProperties": false, "required": ["columns", "primaryKey", "foreignKeys"],
+    "properties": {
+      "columns": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+      "primaryKey": {"oneOf": [{"type": "string", "minLength": 1}, {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "uniqueItems": true}]},
+      "foreignKeys": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true}
+    }}
+}
+

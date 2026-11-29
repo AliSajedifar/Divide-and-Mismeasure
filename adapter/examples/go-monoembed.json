@@ -1,0 +1,4 @@
+{
+  "database_mode": "native-only",
+  "native_validator_build": "validator-build.json"
+}

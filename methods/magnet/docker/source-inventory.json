@@ -1,0 +1,74 @@
+{
+  "magnet/CC-BY-4.0.txt": {
+    "bytes": 18657,
+    "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+  },
+  "magnet/docker/requirements.txt": {
+    "bytes": 1288,
+    "sha256": "214e0106563cd597e4d00c8346f4f74b782fc7f0716ff6d40d218f0a943e2adb"
+  },
+  "magnet/examples/small.json": {
+    "bytes": 54,
+    "sha256": "f6855d673d179e6d25451d9a1c2f04558534d04adf86d5ab48b8b07f2ca045e5"
+  },
+  "magnet/graph_embedding/call_graph.py": {
+    "bytes": 9398,
+    "sha256": "67757c3aeb1363704fc0e2cad1032a4766e446e8dae7e2ef7cb3f3ed7877f515"
+  },
+  "magnet/graph_embedding/create_FRDG.py": {
+    "bytes": 1848,
+    "sha256": "09e928be43dc738adf47aa7bf2bbd3334aa07cad7244fccb42518815e6536d3e"
+  },
+  "magnet/graph_embedding/dmon.py": {
+    "bytes": 5502,
+    "sha256": "b075a0827c7d3145ece87983c5825bbc69a49715b447ca16dbd1aa1dbd8520d9"
+  },
+  "magnet/graph_embedding/embeddings.py": {
+    "bytes": 23838,
+    "sha256": "eeeb885f885336e094df167069d619081f3b816a30185007a80a568c72f4516a"
+  },
+  "magnet/graph_embedding/gcn.py": {
+    "bytes": 3255,
+    "sha256": "3f0bfbcf944c5b92ec8d3b7252d229129de8bbc91e62d30083b0699b9d307461"
+  },
+  "magnet/graph_embedding/metrics.py": {
+    "bytes": 4605,
+    "sha256": "0be43cd10cce653ff7aeb1e0f37cdb5a09ba6165384239cea85edf856ec6eb79"
+  },
+  "magnet/graph_embedding/microservice_quality.py": {
+    "bytes": 10016,
+    "sha256": "5dadaab8aedf0340e506b7628fa5880f180f9343871308814d677356566659f0"
+  },
+  "magnet/graph_embedding/train.py": {
+    "bytes": 11224,
+    "sha256": "9ae3a9615f790835fc86fbcfc8f833b8ff097e1b6b95c4578649a8cd568df6de"
+  },
+  "magnet/graph_embedding/utils.py": {
+    "bytes": 1955,
+    "sha256": "b7fc5ec8ff4b4092f0e3dd6105165ee8302af70cc89ad570870df4ce87f963e1"
+  },
+  "magnet/graph_embedding/vizualization.py": {
+    "bytes": 2301,
+    "sha256": "9b9326f17ea92c05cd8902625f3a188b0143441c63a68c88ddb9f2132960b6fb"
+  },
+  "magnet/scripts/run_frdg.py": {
+    "bytes": 7433,
+    "sha256": "f04d9dbf11a996a0877bbfb7b0c39ef0a1f78bf09338480faa4b9b112376cf71"
+  },
+  "notices/Apache-2.0.txt": {
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "NOTICES.md": {
+    "bytes": 9641,
+    "sha256": "2ef70919e55138c159cde8d0c44050b70f52430f155bdd03b26b6441b2a82f09"
+  },
+  "scripts/adapter_package.py": {
+    "bytes": 5093,
+    "sha256": "ee1e5d0dee37b00d8efcbbd52690305a07e4b68900ef4d0b87a6090545fcaa57"
+  },
+  "scripts/source_inventory.py": {
+    "bytes": 2377,
+    "sha256": "bfd4dcec2947a8ad7b513ef3f9d55446063bc0958bac8240879f1d85223e4b3c"
+  }
+}

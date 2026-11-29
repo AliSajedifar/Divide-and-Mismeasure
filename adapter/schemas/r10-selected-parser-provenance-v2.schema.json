@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/r10-selected-parser-provenance-v2.schema.json",
+  "title": "Versioned r10 selected-package provenance; no full-export claim",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "provenance_contract",
+    "input_mode",
+    "profile_id",
+    "parser_gate",
+    "campaign_gate",
+    "historical_comparison",
+    "primary_repetition",
+    "selection_sha256",
+    "index_sha256",
+    "repeatability_sha256",
+    "package_manifest_sha256",
+    "package_integrity_sha256",
+    "canonical_sha256",
+    "extension_sha256",
+    "base_schema_sha256",
+    "extension_schema_sha256",
+    "execution_id",
+    "implementation",
+    "controls",
+    "annotation_occurrence_schema_sha256",
+    "occurrence_validation_contract"
+  ],
+  "properties": {
+    "provenance_contract": {
+      "const": "m2m-r10-selected-parser-provenance-v2"
+    },
+    "input_mode": {
+      "const": "r10-selected-packages-v1"
+    },
+    "profile_id": {
+      "const": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1"
+    },
+    "parser_gate": {
+      "const": "JAVA_TEN_SUBJECT_VALIDATED_PARSER_V2_COMPLETE"
+    },
+    "campaign_gate": {
+      "const": "JAVA_PARSER_V2_R10_SEMANTIC_CAMPAIGN_COMPLETE_READY_FOR_DERIVATION_AUTHORIZATION"
+    },
+    "historical_comparison": {
+      "const": "NOT_APPLICABLE"
+    },
+    "primary_repetition": {
+      "const": 1
+    },
+    "selection_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "index_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "repeatability_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "package_manifest_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "package_integrity_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "canonical_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "extension_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "base_schema_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "extension_schema_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "execution_id": {
+      "type": "string",
+      "pattern": "^execution:[a-z-]+-final-r10-1$"
+    },
+    "implementation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "commit",
+        "tree",
+        "runtime_artifact_set_sha256"
+      ],
+      "properties": {
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "tree": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "runtime_artifact_set_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "controls": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "authority",
+        "approval",
+        "registry"
+      ],
+      "properties": {
+        "authority": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "approval": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "registry": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "annotation_occurrence_schema_sha256": {
+      "const": "b9fedb67d6e213f69c2e2d014b13cd63817c48b7e10a738c56538cba3e748ea4"
+    },
+    "occurrence_validation_contract": {
+      "const": "m2m-r10-annotation-occurrence-validation-v1"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "profile_id": "mono2micro_native_cover_v1",
+  "profile_version": "native-cover-1",
+  "schema_version": "mono2micro_cover_contract_v1",
+  "metrics": {
+    "SM": "SM_operation_incidence_v1",
+    "ICP": "ICP_operation_incidence_log1p_v1",
+    "IFN": "IFN_operation_provider_incidence_v1",
+    "CHD": "CHD_operation_cover_macro_v1",
+    "CHM": "CHM_operation_cover_macro_v1",
+    "NED": "NED_type_presence_cover_5_20_v1",
+    "Omega": "Omega_type_business_reference_v1",
+    "precision": "PairPrecision_type_business_cover_v1",
+    "recall": "PairRecall_type_business_cover_v1",
+    "f1": "PairF1_type_business_cover_v1"
+  },
+  "operation_policy": "source_named_declared_v1; exact owners for TYPE covers; direct saved EXECUTABLE memberships for MAGNET; operation-bearing services only",
+  "graph_policy": "CALLSITE_TARGET_ENTITY; directed distinct operation pairs; log1p before multi-hot incidence expansion; assigned endpoints only",
+  "size_policy": "Distinct TYPE/service incidence; all admitted assigned executable owners for MAGNET; inclusive 5-20 band",
+  "reference_policy": "ai_single_responsibility_business_v1",
+  "reference_unit": "TYPE",
+  "known_empty_reference": "Keep in fixed pair universe; no positive pair assertions; never create native services",
+  "zero_division": 0,
+  "single_service_SM": 0,
+  "omega": "original shared-membership-count Omega; integer histogram arithmetic; exact degenerate agreement = 1",
+  "limits": [
+    "Potential service incidence, not observed deployment routing",
+    "Assigned-cover arithmetic retains original base populations",
+    "AI business agreement, not architectural ground truth"
+  ]
+}

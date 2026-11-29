@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mono2micro:java-annotation-occurrence-extension:v1",
+  "title": "Mono2Micro exact Java annotation occurrence extension v1 payload",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "profile_id", "base_analysis_id", "source_file_id",
+    "application_values", "default_values", "occurrence_terminals", "assurance",
+    "requirement_refs"
+  ],
+  "properties": {
+    "schema_version": {"const": "java-annotation-occurrence-extension-v1"},
+    "profile_id": {"const": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1"},
+    "base_analysis_id": {"$ref": "#/$defs/non_empty"},
+    "source_file_id": {"$ref": "#/$defs/non_empty"},
+    "application_values": {"type": "array", "items": {"$ref": "#/$defs/application"}},
+    "default_values": {"type": "array", "items": {"$ref": "#/$defs/default"}},
+    "occurrence_terminals": {"type": "array", "items": {"$ref": "#/$defs/terminal"}},
+    "assurance": {"$ref": "#/$defs/assurance"},
+    "requirement_refs": {"$ref": "#/$defs/requirements"}
+  },
+  "$defs": {
+    "non_empty": {"type": "string", "minLength": 1},
+    "id": {"type": "string", "pattern": "^[a-z-]+:[0-9a-f]{64}$"},
+    "requirements": {
+      "type": "array", "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^JPR-[A-Z]+-[0-9]{3}$"}
+    },
+    "position": {
+      "type": "object", "additionalProperties": false,
+      "required": ["line", "column"],
+      "properties": {"line": {"type": "integer", "minimum": 1}, "column": {"type": "integer", "minimum": 1}}
+    },
+    "span": {
+      "type": "object", "additionalProperties": false,
+      "required": ["file_id", "start_utf8_byte", "end_utf8_byte", "start_original_byte",
+        "end_original_byte", "start_position", "end_position"],
+      "properties": {
+        "file_id": {"$ref": "#/$defs/non_empty"},
+        "start_utf8_byte": {"type": "integer", "minimum": 0},
+        "end_utf8_byte": {"type": "integer", "minimum": 0},
+        "start_original_byte": {"type": "integer", "minimum": 0},
+        "end_original_byte": {"type": "integer", "minimum": 0},
+        "start_position": {"$ref": "#/$defs/position"},
+        "end_position": {"$ref": "#/$defs/position"}
+      }
+    },
+    "resolution": {"type": "object"},
+    "annotation_value": {"type": "object"},
+    "application": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "annotation_target_fact_id", "target_id", "target_kind",
+        "annotation_type", "type_resolution", "span", "exact_source_slice", "member_values", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "annotation_target_fact_id": {"$ref": "#/$defs/id"}, "target_id": {"$ref": "#/$defs/id"},
+        "target_kind": {"enum": ["PARAMETER", "LOCAL", "PACKAGE", "TYPE_USE", "RECORD_COMPONENT"]},
+        "annotation_type": {"$ref": "#/$defs/non_empty"}, "type_resolution": {"$ref": "#/$defs/resolution"},
+        "span": {"$ref": "#/$defs/span"}, "exact_source_slice": {"type": "string"},
+        "member_values": {"type": "array", "items": {"$ref": "#/$defs/annotation_value"}},
+        "requirement_refs": {"$ref": "#/$defs/requirements"}
+      }
+    },
+    "default": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "declaration_id", "member_name", "member_name_span",
+        "exact_member_name", "value_span", "exact_value_slice", "declaration_span",
+        "exact_declaration_slice", "value", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "declaration_id": {"$ref": "#/$defs/id"}, "member_name": {"$ref": "#/$defs/non_empty"},
+        "member_name_span": {"$ref": "#/$defs/span"}, "exact_member_name": {"type": "string"},
+        "value_span": {"$ref": "#/$defs/span"}, "exact_value_slice": {"type": "string"},
+        "declaration_span": {"$ref": "#/$defs/span"}, "exact_declaration_slice": {"type": "string"},
+        "value": {"$ref": "#/$defs/annotation_value"}, "requirement_refs": {"$ref": "#/$defs/requirements"}
+      }
+    },
+    "terminal": {
+      "type": "object", "additionalProperties": false,
+      "required": ["family", "exact_kind", "target_id", "owner_suffix", "terminal"],
+      "properties": {
+        "family": {"enum": ["annotation.member", "annotation.value"]},
+        "exact_kind": {"$ref": "#/$defs/non_empty"}, "target_id": {"$ref": "#/$defs/id"},
+        "owner_suffix": {"type": "string"}, "span": {"$ref": "#/$defs/span"},
+        "exact_source_slice": {"type": "string"}, "synthetic_kind": {"type": "string"},
+        "synthetic_anchor": {"type": "string"}, "terminal": {"const": "EMITTED"}
+      },
+      "oneOf": [
+        {"required": ["span", "exact_source_slice"], "not": {"anyOf": [{"required": ["synthetic_kind"]}, {"required": ["synthetic_anchor"]}]}},
+        {"required": ["synthetic_kind", "synthetic_anchor"], "not": {"anyOf": [{"required": ["span"]}, {"required": ["exact_source_slice"]}]}}
+      ]
+    },
+    "assurance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["contract_version", "census_occurrences", "terminal_occurrences", "missing_occurrences",
+        "extra_occurrences", "duplicate_terminals", "span_mismatches", "owner_mismatches", "kind_mismatches"],
+      "properties": {
+        "contract_version": {"const": "independent-java-occurrence-census-v1"},
+        "census_occurrences": {"type": "integer", "minimum": 0},
+        "terminal_occurrences": {"type": "integer", "minimum": 0},
+        "missing_occurrences": {"const": 0}, "extra_occurrences": {"const": 0},
+        "duplicate_terminals": {"const": 0}, "span_mismatches": {"const": 0},
+        "owner_mismatches": {"const": 0}, "kind_mismatches": {"const": 0}
+      }
+    }
+  }
+}

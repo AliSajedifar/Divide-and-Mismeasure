@@ -1,0 +1,40 @@
+"""Versioned owner-adopted field/exposure contract, written before features."""
+from .common import CONDITION, METHODS
+
+
+def contract():
+    return {
+        'condition': CONDITION, 'version': 1, 'default': 'DENY',
+        'authority': 'Current owner request plus 01_EXECUTE_PETCLINIC_ADAPTER_AND_INPUTS_EN.md section 4',
+        'cohort_only': True, 'stricter_bound_rule_wins': True,
+        'carrier_selection': 'Exact bound CARRIER_FILE paths; native production/application role is retained separately and never a substitute',
+        'unit_policy': {'java': 'All native INCLUDED TYPE declarations in carrier files, including unnamed types; no context types',
+                        'js': 'One physical admitted source file per carrier, with view identity; context-specific operations are separate MAGNET units',
+                        'python': 'One native AVAILABLE MODULE per carrier; context-only declarations in the mixed models file do not create independent rows',
+                        'go': 'One native parsed FILE per carrier; all actual authored METHOD/FUNCTION/CLOSURE operations for MAGNET'},
+        'operation_policy': 'Only actual authored native executable declarations in carrier files; parent/container is metadata, not an invented operation; retain isolates',
+        'text': {'java_numeric': 'Native lexical facts owned transitively by a selected TYPE; current Java tokenizer/stopwords',
+                 'js_numeric': 'Admitted original carrier text with current JS study tokens and English stopwords',
+                 'python_numeric': 'Approved original source segments using Python314 keyword mask and English stopwords; explicit mixed-file context spans withheld',
+                 'go_numeric': 'Native IDENTIFIER excluding PACKAGE/LABEL/_ and COMMENT occurrences, current no-stopword recipe; comments marked source-text-only are withheld',
+                 'documents': 'Exact approved original segments joined with explicit LF boundaries; no metadata/name/path injection',
+                 'python_stricter_mixed_context': ['BaseEntity', 'NamedEntity', 'Person', 'vet_specialties'],
+                 'python_mixed_context_basis': 'Exact scope_rows models.py boundary, not evaluator correspondence',
+                 'go_stricter_comments': 'Withhold COMMENT spans where bound content_boundary says comments as source text only or no semantic feature export',
+                 'synthetic': 'DENY all JS SYNTHETIC separators/closing braces; inserted document LF is only a declared separator'},
+        'structural': {'java': 'METHOD_CALL local declared targets for C; C plus existing RLDEC_STRUCTURAL_KINDS for R; references never calls; MAGNET includes actual METHOD_CALL/CONSTRUCTOR_CALL executable edges',
+                       'js': 'CALL/NEW/TAGGED_TEMPLATE only RESOLVED_LOCAL COMPLETE native target; collapse repeated context witnesses per authored site conservatively; no module-target substitution',
+                       'python': 'RESOLVED_LOCAL COMPLETE_WITHIN_CONTEXT with unknown_remainder=false and supported runtime guard; C=CALLABLE_DECLARATION; R=C+BASE_DECLARATION+eligible IMPORT_TARGET',
+                       'go': 'Existing BOUND LOCAL callable with direct static/interface-unknown declared dispatch for C; R=C+known local TYPE_USE+distinct IMPLEMENTS declaration pairs'},
+        'dcp': 'Only explicit source schema syntax in admitted views or exact scope-locked original Java assets; separate Adapter producer; no executed SQL, framework default guessing or UNKNOWN candidate promotion',
+        'methods': {m: {'treatment': 'PETCLINIC_C0_'+m.upper().replace('-', '_')+'_ADAPTED_V1',
+                         'mandatory': {'rldec': ['axis', 'R', 'T', 'S'], 'msextractor': ['axis', 'C', 'T'],
+                                       'hierdec': ['axis', 'C', 'T'], 'mo2om': ['axis', 'exact source', 'faithful consumer extractor'],
+                                       'magnet': ['operation axis', 'A', 'operation documents'],
+                                       'monoembed': ['unit axis', 'approved documents', 'real no-model load'],
+                                       'data-centric': ['nonempty explicit schema', 'typed endpoints', 'provenance', 'declared ownership states']}[m]} for m in METHODS},
+        'forbidden': ['evaluator mappings', 'expected architecture/counts/partitions', 'test expected values/data seeds', 'other-language source', 'excluded source', 'candidate annotations', 'synthetic Parser closures'],
+        'limits': ['Static declared evidence is not runtime behavior or recall', 'Context joins never create call paths through context',
+                   'File/MODULE many-to-one units are not declaration equivalence', 'Mapping comparison unestablished',
+                   'MAGNET graph/document ablation has no learned features and is not native-run ready', 'RLDec pause remains',
+                   'No model, selector, decomposition, metric or Parser execution is authorized']}

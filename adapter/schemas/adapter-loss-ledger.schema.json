@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/adapter-loss-ledger.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "entries"],
+  "properties": {
+    "schema_version": {"const": "m2m-adapter-loss-ledger-v1"},
+    "entries": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["loss_id", "adapter_id", "treatment_id", "subject_id", "native_requirement_id", "scientific_mandatoryity", "operational_mandatoryity", "parser_source_family", "parser_fact_ids", "native_target", "mapping_status", "loss_type", "severity", "evidence_basis", "affected_count", "denominator", "null_reason", "information_preserved", "information_missing", "method_consequence", "study_consequence", "terminal_decision"],
+      "properties": {
+        "loss_id": {"type": "string"}, "adapter_id": {"type": "string"}, "treatment_id": {"type": "string"}, "subject_id": {"type": "string"},
+        "native_requirement_id": {"type": "string"}, "scientific_mandatoryity": {"enum": ["MANDATORY", "OPTIONAL", "NOT_APPLICABLE"]},
+        "operational_mandatoryity": {"enum": ["MANDATORY", "OPTIONAL", "NOT_APPLICABLE"]}, "parser_source_family": {"type": "string"},
+        "parser_fact_ids": {"type": "array", "items": {"type": "string"}}, "native_target": {"type": "string"}, "mapping_status": {"type": "string"},
+        "loss_type": {"type": "string"}, "severity": {"enum": ["S0_NONE", "S1_LOW", "S2_MEDIUM", "S3_HIGH", "S4_CRITICAL"]},
+        "evidence_basis": {"enum": ["MEASURED", "STRUCTURALLY_IMPLIED", "NATIVE_PARITY_UNVERIFIED", "SAMPLE_NOT_EXERCISED", "UNKNOWN"]},
+        "affected_count": {"type": ["integer", "null"], "minimum": 0}, "denominator": {"type": ["integer", "null"], "minimum": 0},
+        "null_reason": {"type": ["string", "null"]}, "information_preserved": {"type": "string"}, "information_missing": {"type": "string"},
+        "method_consequence": {"type": "string"}, "study_consequence": {"type": "string"},
+        "terminal_decision": {"enum": ["EMITTED_VALIDATED_INPUT", "EMITTED_EXPLICIT_ADAPTED_INPUT", "UNSUPPORTED_MANDATORY_EVIDENCE", "INVALID_PARSER_PACKAGE", "NON_BIJECTIVE_ENTITY_MAPPING", "INVALID_NATIVE_SHAPE", "LOSS_POLICY_VIOLATION"]}
+      }}}
+  }
+}
+

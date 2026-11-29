@@ -1,0 +1,127 @@
+{
+  "upstream_repository": "Yamina-Romani/Data_CentricProcess",
+  "upstream_revision": "f603fe0d2615c47f344c1abe35b3b0d39653cd24",
+  "scope": "Exact qualified benchmark adaptations; POM provenance only",
+  "files": [
+    {
+      "path": "Bert/bert.py",
+      "bytes": 963,
+      "sha256": "cd7efb0faf248a4cc81e23ac4dfd9be1bd9b8de9bb91bca5737fe4bdf40c54c3"
+    },
+    {
+      "path": "ClassLabel.py",
+      "bytes": 2945,
+      "sha256": "9ab0be672491b4356c64eec14cf173a416b11f708c756f6936f82b47a1a4721b"
+    },
+    {
+      "path": "ClusteringDatabase.py",
+      "bytes": 16132,
+      "sha256": "e0833a37907a519f45abf0b299dfd529a9af46b8ad537c18c317455e22f7e51a"
+    },
+    {
+      "path": "ClusteringSourceCode.py",
+      "bytes": 6545,
+      "sha256": "0c51a41d008b028a027124b7867e7595698d0ad16f4d51c1c21f612ed615720a"
+    },
+    {
+      "path": "comparaison.py",
+      "bytes": 4735,
+      "sha256": "281a070a9106a78d45b4c200a72655ef45596364f472db6229aededcca9700ef"
+    },
+    {
+      "path": "Louvain.py",
+      "bytes": 7929,
+      "sha256": "76cda0f0eec77af2b32dab2b80c0d574518eee71eccd4ecf55d2788df1ed64ad"
+    },
+    {
+      "path": "methodCalls.py",
+      "bytes": 2622,
+      "sha256": "18ff51bfc257d84eeea0cc9f528313ea95ee02cf106d2791b8012c64ba19810b"
+    },
+    {
+      "path": "serialization.py",
+      "bytes": 570,
+      "sha256": "8eb09ba76e37c21760780e98b7f92bfb7d654d914993993d3d4b6b43b74ad4c8"
+    },
+    {
+      "path": "sourceCodeParser/pom.xml",
+      "bytes": 3159,
+      "sha256": "0026501b0de8858acf6c6f42eed265875fd502f908b72c3c2ff187dedab0fd8a"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/ClassMethods.java",
+      "bytes": 981,
+      "sha256": "f55b3675d9106b9de71bb8f92ffe165971933b2a726771c2dd3c0c576d0ed34f"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/DirExplorer.java",
+      "bytes": 1003,
+      "sha256": "b03c705d22426f34b8737b18d1029bc5a6fd53ee29e3d44a267bed806de11763"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/ExistTable.java",
+      "bytes": 2098,
+      "sha256": "245737ceca401f01fe3b7959bc8a9e959e9045780b12365b266d8e9102a24ef8"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/Extraction.java",
+      "bytes": 15099,
+      "sha256": "1a485f88f87ef4e013f8f06b60f0c46edc6d7b593a578a662d64f107c8bfb02d"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/Javamain.java",
+      "bytes": 8477,
+      "sha256": "ae07b9700136e5777acb93816fdc126b5f4aa29ac0615b3c3ce866f16dabba83"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/MethodCallExprVisitor.java",
+      "bytes": 776,
+      "sha256": "7793346a5bff86b25e0679382575ac1fd9b54abd16d05ca6eba829294d09044b"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/MethodCalls.java",
+      "bytes": 11510,
+      "sha256": "635650e52cd93116ee2d4cceb002075cafc0ceef2419740403f44d9d80826d30"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/MethodDeclaringClass.java",
+      "bytes": 2777,
+      "sha256": "23fce02a46df05612bdb8903293e0565e4328745fbfecba61d61a5f3c7303505"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/ObjectCreation.java",
+      "bytes": 2764,
+      "sha256": "9e6c9e0d8d77fbaa4d2f7b2f66bddd683d34f097f9b6c5c49ac1c7192baf5530"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/ObtainLayer.java",
+      "bytes": 2504,
+      "sha256": "c6bc28d6e2dd88c7c2aaebea67556dc97edc976d2f1fc0d977880e3a914fdda9"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/SaveExtractedClasses.java",
+      "bytes": 1418,
+      "sha256": "073ea12fe1f834c3693e7efe48be7f9bbfa606a67326f15a8b86152127696ea4"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/SetOfClasses.java",
+      "bytes": 1991,
+      "sha256": "56854b0d06354773dbae3d6bf41d2c6401201f0ec3e829308a321aa71603ff99"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/TableDetector.java",
+      "bytes": 5684,
+      "sha256": "b386fe1eaa7b9f636b40e55cb633da0e36dde0b67c0199a19c14c18fb694c65f"
+    },
+    {
+      "path": "sourceCodeParser/src/main/java/Variables.java",
+      "bytes": 2706,
+      "sha256": "49830f5688b3382472eaf93f0e619b902510d00bc6b1ea71513f3bebe3f15b68"
+    },
+    {
+      "path": "sourceCodeParser/vide",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+**
+!NOTICES.md
+!data-centric/config/external-implementation.json
+!data-centric/config/java-dependencies.json
+!data-centric/config/resource-binding.json
+!data-centric/docker/requirements.txt
+!data-centric/docker/source-inventory.json
+!data-centric/scripts/external_implementation.py
+!data-centric/scripts/run_java.py
+!notices/Apache-2.0.txt
+!scripts/adapter_package.py
+!scripts/source_inventory.py

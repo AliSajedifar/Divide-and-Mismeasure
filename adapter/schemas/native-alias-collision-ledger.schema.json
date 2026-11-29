@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/native-alias-collision-ledger.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "subject_id", "source_order", "collisions", "affected_entity_count", "potentially_dropped_entity_count"],
+  "properties": {
+    "schema_version": {"const": "m2m-native-alias-collision-ledger-v1"}, "subject_id": {"type": "string"},
+    "source_order": {"type": "array", "items": {"type": "string"}}, "affected_entity_count": {"type": "integer", "minimum": 0}, "potentially_dropped_entity_count": {"type": "integer", "minimum": 0},
+    "collisions": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["native_alias", "canonical_ids", "source_paths", "expected_exposure"], "properties": {"native_alias": {"type": "string"}, "canonical_ids": {"type": "array", "minItems": 2, "items": {"type": "string"}}, "source_paths": {"type": "array", "items": {"type": "string"}}, "expected_exposure": {"const": "NATIVE_SIMPLE_NAME_OVERWRITE_OR_AMBIGUITY"}}}}
+  }
+}
+

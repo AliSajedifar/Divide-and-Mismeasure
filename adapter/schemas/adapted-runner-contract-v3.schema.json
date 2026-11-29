@@ -1,0 +1,253 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/adapted-runner-contract-v3.schema.json",
+  "title": "MAGNET Parser FRDG adapted input boundary v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scientific_profile_id",
+    "treatment_id",
+    "node_identity",
+    "artifacts",
+    "adjacency_contract",
+    "document_contract",
+    "runner_responsibilities",
+    "prohibited_adapter_outputs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "magnet-parser-frdg-runner-contract-v3"
+    },
+    "scientific_profile_id": {
+      "const": "M2M_ADAPTER_PREINTEGRATION_V3"
+    },
+    "treatment_id": {
+      "const": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1"
+    },
+    "node_identity": {
+      "const": "canonical executable ID"
+    },
+    "artifacts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nodes",
+        "occurrences",
+        "documents",
+        "adjacency"
+      ],
+      "properties": {
+        "nodes": {
+          "const": "nodes.csv"
+        },
+        "occurrences": {
+          "const": "occurrences.csv"
+        },
+        "documents": {
+          "const": "method-documents.jsonl"
+        },
+        "adjacency": {
+          "const": "adjacency.npz"
+        }
+      }
+    },
+    "adjacency_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shape",
+        "dtype",
+        "values",
+        "symmetric",
+        "self_occurrence_diagonal_retained",
+        "diagonal_policy",
+        "npz_members",
+        "accepted_occurrence_count",
+        "unique_directed_pair_count",
+        "unique_undirected_nonself_pair_count",
+        "repeated_occurrence_count",
+        "self_occurrence_count",
+        "unique_self_pair_count",
+        "removed_diagonal_pair_count",
+        "reciprocal_undirected_pair_count",
+        "direction_collapse_count",
+        "multiplicity_collapse_count",
+        "axis_alias_collision_groups",
+        "dotted_alias_policy",
+        "dotted_alias_absent_canonical_ids"
+      ],
+      "properties": {
+        "shape": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "dtype": {
+          "const": "little-endian float64"
+        },
+        "values": {
+          "const": [
+            0,
+            1
+          ]
+        },
+        "symmetric": {
+          "const": true
+        },
+        "self_occurrence_diagonal_retained": {
+          "const": false
+        },
+        "diagonal_policy": {
+          "const": "ZERO_DIAGONAL_SELF_OCCURRENCES_RETAINED_ONLY_IN_OCCURRENCE_LEDGER"
+        },
+        "npz_members": {
+          "const": [
+            "adjacency.npy"
+          ]
+        },
+        "accepted_occurrence_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unique_directed_pair_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unique_undirected_nonself_pair_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "repeated_occurrence_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "self_occurrence_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unique_self_pair_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "removed_diagonal_pair_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reciprocal_undirected_pair_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "direction_collapse_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "multiplicity_collapse_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "axis_alias_collision_groups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "dotted_alias",
+              "canonical_ids",
+              "native_axis_ordinals"
+            ],
+            "properties": {
+              "dotted_alias": {
+                "type": "string",
+                "minLength": 1
+              },
+              "canonical_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true,
+                "minItems": 2
+              },
+              "native_axis_ordinals": {
+                "type": "array",
+                "minItems": 2,
+                "uniqueItems": true,
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          }
+        },
+        "dotted_alias_policy": {
+          "const": "OWNER_QUALIFIED_NAME_DOT_EXECUTABLE_SIMPLE_NAME_NO_SIGNATURE_DISPLAY_ONLY"
+        },
+        "dotted_alias_absent_canonical_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "document_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ordering",
+        "sources",
+        "hash",
+        "document_count",
+        "empty_document_count"
+      ],
+      "properties": {
+        "ordering": {
+          "const": "nodes.csv canonical executable order"
+        },
+        "sources": {
+          "const": [
+            "explicit executable source slice",
+            "linked lexical facts",
+            "linked comment facts"
+          ]
+        },
+        "hash": {
+          "const": "sha256 of UTF-8 LF-joined component text"
+        },
+        "document_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "empty_document_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "runner_responsibilities": {
+      "const": [
+        "tokenizer/model execution",
+        "Word2Vec or other feature construction",
+        "N-by-100 feature matrix and graph_data.npz assembly",
+        "DMoN training, K candidates, selection, decomposition output, and metrics"
+      ]
+    },
+    "prohibited_adapter_outputs": {
+      "const": [
+        "KDM/XMI",
+        "fabricated feature matrix",
+        "graph_data.npz",
+        "trained model"
+      ]
+    }
+  }
+}

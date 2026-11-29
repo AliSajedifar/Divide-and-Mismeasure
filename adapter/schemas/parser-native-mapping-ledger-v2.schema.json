@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/parser-native-mapping-ledger-v2.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "adapter_id", "treatment_id", "subject_id", "entries"],
+  "properties": {
+    "schema_version": {"const": "m2m-parser-native-mapping-ledger-v2"},
+    "adapter_id": {"type": "string", "minLength": 1},
+    "treatment_id": {"type": "string", "minLength": 1},
+    "subject_id": {"type": "string", "minLength": 1},
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["mapping_id", "canonical_ids", "parser_fact_ids", "native_artifact", "native_location", "mapping_status", "evidence_refs", "source_spans"],
+        "properties": {
+          "mapping_id": {"type": "string", "minLength": 1},
+          "canonical_ids": {"type": "array", "items": {"type": "string", "minLength": 1}},
+          "canonical_kinds": {"type": "array", "items": {"enum": ["TYPE", "EXECUTABLE", "FIELD", "FILE", "FACT"]}},
+          "parser_fact_ids": {"type": "array", "items": {"type": "string", "minLength": 1}},
+          "native_artifact": {"type": "string", "minLength": 1},
+          "native_location": {"type": "string"},
+          "native_pointer": {"type": "string"},
+          "mapping_status": {"enum": ["FULL", "PARTIAL", "OMITTED", "UNSUPPORTED", "COLLISION"]},
+          "evidence_refs": {"type": "array", "items": {"type": "string"}},
+          "source_spans": {"type": "array", "items": {"type": "object"}},
+          "roles": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+          "transformation_ids": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+          "contributors": {"type": "array", "items": {"type": "object"}},
+          "composite_identity": {"type": "string", "minLength": 1},
+          "source_pointer": {"type": "string"},
+          "content_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "content_utf8_byte_count": {"type": "integer", "minimum": 0}
+        },
+        "allOf": [
+          {
+            "if": {"required": ["canonical_kinds"]},
+            "then": {
+              "properties": {
+                "canonical_kinds": {"minItems": 1}
+              }
+            }
+          },
+          {
+            "if": {"required": ["content_sha256"]},
+            "then": {"required": ["content_utf8_byte_count"]}
+          }
+        ]
+      }
+    }
+  }
+}

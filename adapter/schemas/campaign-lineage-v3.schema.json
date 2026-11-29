@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/campaign-lineage-v3.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "campaign_id", "parent_campaign_id", "ancestor_campaign_id",
+    "parent_version", "current_adapter_version", "parent_readiness_status",
+    "scientific_profile_id", "scientific_profile_sha256", "authority_status",
+    "reason_for_rerun", "historical_verification", "parser_export"
+  ],
+  "properties": {
+    "schema_version": {"const": "m2m-adapter-campaign-lineage-v3"},
+    "campaign_id": {"$ref": "#/$defs/sha"},
+    "parent_campaign_id": {"const": "cce40276370624f525c6148d045a8e2959a8dff13a76b77536b77296527e1be3"},
+    "ancestor_campaign_id": {"const": "4521789f00726404387819c6aa268fe5149d26d1ddda2bb653702a8b335d2d23"},
+    "parent_version": {"const": "v1.1.0"},
+    "current_adapter_version": {"const": "1.2.0"},
+    "parent_readiness_status": {"const": "FAILED_INDEPENDENT_ADAPTER_READINESS_AUDIT"},
+    "scientific_profile_id": {"const": "M2M_ADAPTER_PREINTEGRATION_V3"},
+    "scientific_profile_sha256": {"$ref": "#/$defs/sha"},
+    "authority_status": {"const": "NON_AUTHORITATIVE_PARSER_V1_PREINTEGRATION"},
+    "reason_for_rerun": {"type": "string", "minLength": 1},
+    "historical_verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verification_mode", "ancestor_campaign_id", "ancestor_status",
+        "parent_campaign_id", "parent_status", "parent_readiness_status"
+      ],
+      "properties": {
+        "verification_mode": {"const": "ARCHIVAL_INTEGRITY"},
+        "ancestor_campaign_id": {"const": "4521789f00726404387819c6aa268fe5149d26d1ddda2bb653702a8b335d2d23"},
+        "ancestor_status": {"const": "ARCHIVAL_INTEGRITY_VERIFIED"},
+        "parent_campaign_id": {"const": "cce40276370624f525c6148d045a8e2959a8dff13a76b77536b77296527e1be3"},
+        "parent_status": {"const": "ARCHIVAL_INTEGRITY_VERIFIED"},
+        "parent_readiness_status": {"const": "FAILED_INDEPENDENT_ADAPTER_READINESS_AUDIT"}
+      }
+    },
+    "parser_export": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "export_id", "profile_id", "parser_gate", "export_gate",
+        "historical_sha256", "current_sha256", "unchanged"
+      ],
+      "properties": {
+        "export_id": {"const": "java-ten-subject-validated-parser-v1"},
+        "profile_id": {"const": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1"},
+        "parser_gate": {"const": "JAVA_TEN_SUBJECT_VALIDATED_PARSER_COMPLETE"},
+        "export_gate": {"const": "JAVA_TEN_SUBJECT_ADAPTER_INPUT_EXPORT_COMPLETE"},
+        "historical_sha256": {"$ref": "#/$defs/sha"},
+        "current_sha256": {"$ref": "#/$defs/sha"},
+        "unchanged": {"const": true}
+      }
+    }
+  },
+  "$defs": {"sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}
+}

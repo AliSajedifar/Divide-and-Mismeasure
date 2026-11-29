@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/method-document.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["canonical_id", "qualified_type", "signature", "owner_id", "path", "span", "implicit", "origin", "source_slice", "document", "document_hash", "parser_fact_ids", "components"],
+  "properties": {
+    "canonical_id": {"type": "string"}, "qualified_type": {"type": "string"}, "signature": {"type": "string"}, "owner_id": {"type": "string"}, "path": {"type": "string"},
+    "span": {"type": "object"}, "implicit": {"type": "boolean"}, "origin": {"type": "string"}, "source_slice": {"type": "string"}, "document": {"type": "string"},
+    "document_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "parser_fact_ids": {"type": "array", "items": {"type": "string"}},
+    "components": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["kind", "fact_id", "text", "span"], "properties": {"kind": {"enum": ["EXECUTABLE_SLICE", "LEXICAL", "COMMENT"]}, "fact_id": {"type": "string"}, "text": {"type": "string"}, "span": {"type": "object"}}}}
+  }
+}
+

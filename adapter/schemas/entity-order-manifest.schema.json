@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/entity-order-manifest.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "subject_id", "entity_kind", "ordering_rule", "entries"],
+  "properties": {
+    "schema_version": {"const": "m2m-entity-order-manifest-v1"}, "subject_id": {"type": "string"},
+    "entity_kind": {"enum": ["TYPE", "EXECUTABLE", "NONE"]}, "ordering_rule": {"type": "array", "items": {"type": "string"}},
+    "entries": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["ordinal", "canonical_id", "native_alias", "path", "start_utf8_byte", "semantic_key", "isolated", "collision_affected"],
+      "properties": {"ordinal": {"type": "integer", "minimum": 0}, "canonical_id": {"type": "string"}, "native_alias": {"type": "string"},
+        "path": {"type": "string"}, "start_utf8_byte": {"type": "integer", "minimum": 0}, "semantic_key": {"type": "string"},
+        "isolated": {"type": "boolean"}, "collision_affected": {"type": "boolean"}}}}
+  }
+}
+

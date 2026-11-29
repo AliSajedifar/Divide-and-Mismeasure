@@ -1,0 +1,14 @@
+{
+  "schema_version": "mono2micro_project_evidence_v1",
+  "source_snapshot_id": "fixture:orchard-17",
+  "inventory_complete": true,
+  "unit_policies": {"TYPE": {"policy_id": "synthetic_java_class_fixture_v1", "semantics": "JAVA_CLASS"}},
+  "populations": {"TYPE": ["tree:A", "tree:B", "tree:C", "tree:D"], "EXECUTABLE": ["op:a", "op:b", "op:c", "op:d"]},
+  "operations": [
+    {"id":"op:a","owner_id":"tree:A","name":"getFruit","inventory_known":true,"signature_known":true,"input_atoms":[],"output_atoms":["Fruit"]},
+    {"id":"op:b","owner_id":"tree:B","name":"getFruit","inventory_known":true,"signature_known":true,"input_atoms":[],"output_atoms":["Fruit"]},
+    {"id":"op:c","owner_id":"tree:C","name":"setWater","inventory_known":true,"signature_known":true,"input_atoms":["volume","int"],"output_atoms":[]},
+    {"id":"op:d","owner_id":"tree:D","name":"setWater","inventory_known":true,"signature_known":true,"input_atoms":["volume","int"],"output_atoms":[]}
+  ],
+  "graphs": {"TYPE": {"available":true,"count_mode":"CALLSITE_TARGET_ENTITY","positive_pairs":[["tree:A","tree:B",3],["tree:B","tree:C",2],["tree:C","tree:D",1]]}}
+}

@@ -1,0 +1,4 @@
+/tests/fixtures/** -text
+/configs/** -text
+/schemas/** -text
+/src/m2m_adapters/assets/** -text

@@ -1,0 +1,178 @@
+{
+  "hierdec/docker/requirements.txt": {
+    "bytes": 311,
+    "sha256": "b483245e9c004dcc8e9c622b74af3bfd1d13bc743a042eaf9ccfbb2f6549ae17"
+  },
+  "hierdec/hydec/__init__.py": {
+    "bytes": 55,
+    "sha256": "d119e8861ddff82cb441567b038b05ad4f21c52740f41e5c5aedf3a5c645b2ba"
+  },
+  "hierdec/hydec/_version.py": {
+    "bytes": 22,
+    "sha256": "53a13e1d1b2b8adee48121a021e4c8d9e3147b25029f2e431fc2c3578235a348"
+  },
+  "hierdec/hydec/analysis/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "hierdec/hydec/analysis/abstractAnalysis.py": {
+    "bytes": 5401,
+    "sha256": "3bad0d4dd32e6dfabc9714d574dd57d92f5f3d9b0abce72540c65280a4755d50"
+  },
+  "hierdec/hydec/analysis/dependencyAnalysis.py": {
+    "bytes": 1667,
+    "sha256": "65879fc17453b55992ab004a3aff38d5ee7261b0a3a1ad774e99a0f586af00b5"
+  },
+  "hierdec/hydec/analysis/similarity.py": {
+    "bytes": 1372,
+    "sha256": "90e9349ab7ad613db0b391bd0215ec85ccbc983e288581b40b2951a3b3b33e7d"
+  },
+  "hierdec/hydec/analysis/sumAnalysis.py": {
+    "bytes": 1842,
+    "sha256": "ef2ef8e102e6f6dad5f0558b347928304f2273af2615244c48412aaabe3b2373"
+  },
+  "hierdec/hydec/analysis/tfidfAnalysis.py": {
+    "bytes": 1748,
+    "sha256": "af63d050ac6e3be97367384c7f15378131e70bf32a9d2f08405005ea84f8b380"
+  },
+  "hierdec/hydec/clients/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "hierdec/hydec/clients/decParsingClient.py": {
+    "bytes": 1762,
+    "sha256": "49e44214b1b5cf38e69935b7e197d4802698a26839bec9dbdac4b4fa5ac0c526"
+  },
+  "hierdec/hydec/clients/parsingClient.py": {
+    "bytes": 3800,
+    "sha256": "6be4f3ced38456ee5c4b38f139daa60bdea47c92044db514df3a4579058ff5bc"
+  },
+  "hierdec/hydec/dataHandler.py": {
+    "bytes": 9920,
+    "sha256": "bf474556f291683574fcafa7d05c5f4fbf664fea6eeb032c67292fe43b82ec38"
+  },
+  "hierdec/hydec/experiment.py": {
+    "bytes": 9353,
+    "sha256": "65323c8f1cce1bba7c82bbbbf107ff695e81d952c3a3bcf3b08cc834bd63aa2e"
+  },
+  "hierdec/hydec/hybridDecomp.py": {
+    "bytes": 7330,
+    "sha256": "e6370a79f47be8185042ac508a43574a6b913288693b6338c20d722a76c2f317"
+  },
+  "hierdec/hydec/hydec.py": {
+    "bytes": 3557,
+    "sha256": "5f08c1bd17486b60c879020e31a9f60fcf0c20d86f05d99882e0027d6bf259a7"
+  },
+  "hierdec/hydec/models/__init__.py": {
+    "bytes": 42,
+    "sha256": "7f13294a787a210903ccf2717579b5e03b196bb6507dffa7cc1574f9d955f026"
+  },
+  "hierdec/hydec/models/hydec/__init__.py": {
+    "bytes": 18,
+    "sha256": "5a3b59133e6ee38234c8f4a7ea50f321bb0a3ef899f028f7c5367519f97920d2"
+  },
+  "hierdec/hydec/models/hydec/v1/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "hierdec/hydec/models/hydec/v1/hydec_pb2.py": {
+    "bytes": 32418,
+    "sha256": "a262d3cb777bd8898314edcc44067cba33678c7eadf5d6b0170bf600b82aa989"
+  },
+  "hierdec/hydec/models/hydec/v1/hydec_pb2_grpc.py": {
+    "bytes": 7056,
+    "sha256": "b2ee6a95f284aa8a2a2feaaa329cfd89bbc0490ca4f9509313258e5c5a402c28"
+  },
+  "hierdec/hydec/models/hydec/v2/__init__.py": {
+    "bytes": 55,
+    "sha256": "b85f75f23c99b9c4e0a961bddf8e5fe096f9b649441cc76a46d41104bb69def1"
+  },
+  "hierdec/hydec/models/hydec/v2/hydec_pb2.py": {
+    "bytes": 33003,
+    "sha256": "fa71fdb8c8c33c4ddbd53582d1a7bd3cef384bbf683cb44d31fe690f8a7ef49c"
+  },
+  "hierdec/hydec/models/hydec/v2/hydec_pb2_grpc.py": {
+    "bytes": 7481,
+    "sha256": "e8718bcb3e80bfd7656b48327bcc8cefde985c7dd8774519a1cc6a523356b66a"
+  },
+  "hierdec/hydec/models/hydec/v3/__init__.py": {
+    "bytes": 55,
+    "sha256": "b85f75f23c99b9c4e0a961bddf8e5fe096f9b649441cc76a46d41104bb69def1"
+  },
+  "hierdec/hydec/models/hydec/v3/hydec_pb2.py": {
+    "bytes": 34255,
+    "sha256": "70784ee80a935651848fd7f2098d82a191f27498db6ea27e785b16df90362a8d"
+  },
+  "hierdec/hydec/models/hydec/v3/hydec_pb2_grpc.py": {
+    "bytes": 7481,
+    "sha256": "28892c16d70a2520c978e2e1dda528b7b1e51de057ae19cc378d5b7a2d338901"
+  },
+  "hierdec/hydec/models/parse/__init__.py": {
+    "bytes": 18,
+    "sha256": "9dc6abb452839dec1d269ffa8d6ccb1d3f12fc8d1cc9bd3cf1ff5d0d4dad7a40"
+  },
+  "hierdec/hydec/models/parse/v1/__init__.py": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "hierdec/hydec/models/parse/v1/parse_pb2.py": {
+    "bytes": 24116,
+    "sha256": "c0add681ff0ba1f6addd7ef2c08449a74fb6f395a964586c5fcb9a2c322e9f5b"
+  },
+  "hierdec/hydec/models/parse/v1/parse_pb2_grpc.py": {
+    "bytes": 9734,
+    "sha256": "12bb7aa1e99da5e95adb603da8395418f9a5dfaf354bb6f81a350b6a48845612"
+  },
+  "hierdec/hydec/models/parse/v2/__init__.py": {
+    "bytes": 55,
+    "sha256": "842f547ecbd4ddf2ef820654f4f94d5f9636c7eadec10739242a52e79d28d47e"
+  },
+  "hierdec/hydec/models/parse/v2/parse_pb2.py": {
+    "bytes": 27062,
+    "sha256": "594f3906ac45ba97df1c82938f6d01ad98020312fc57578f0d6ac48b0cf4eacd"
+  },
+  "hierdec/hydec/models/parse/v2/parse_pb2_grpc.py": {
+    "bytes": 10363,
+    "sha256": "1c1039ae1742302edee49ccd0f4c33a458eb6dc2753c967336fff44591c02534"
+  },
+  "hierdec/hydec/utils/__init__.py": {
+    "bytes": 20,
+    "sha256": "a46f983d51b4809209eace31700cfd4bf0a7531a54733df7c25f5e3544a0c469"
+  },
+  "hierdec/hydec/utils/default_hyperparams.py": {
+    "bytes": 1669,
+    "sha256": "5891d21a686d301e5e037f9ab7a104fdc3843f91cbf142082f694b7aa7c87b38"
+  },
+  "hierdec/hydec/utils/logging.conf": {
+    "bytes": 510,
+    "sha256": "985501b35bccebffbdb1030a1f52568447aac5f1391d0078d0a43e0407a835d9"
+  },
+  "hierdec/hydec/utils/utils.py": {
+    "bytes": 480,
+    "sha256": "02c5766734fc4b7f1700e5a739c3c133002b18c536f67ff928d96f602f5e07b3"
+  },
+  "hierdec/NOTICE.md": {
+    "bytes": 546,
+    "sha256": "4ed0dc02b9e681812dc17e152c935f5a56352567873e425c41f970f2ec92e781"
+  },
+  "hierdec/scripts/run_static.py": {
+    "bytes": 2982,
+    "sha256": "5f8840b17c511f64378cf92f64cc0b6a7cf51ea7415c830ce546aeccec41032f"
+  },
+  "notices/Apache-2.0.txt": {
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "NOTICES.md": {
+    "bytes": 9641,
+    "sha256": "2ef70919e55138c159cde8d0c44050b70f52430f155bdd03b26b6441b2a82f09"
+  },
+  "scripts/adapter_package.py": {
+    "bytes": 5093,
+    "sha256": "ee1e5d0dee37b00d8efcbbd52690305a07e4b68900ef4d0b87a6090545fcaa57"
+  },
+  "scripts/source_inventory.py": {
+    "bytes": 2377,
+    "sha256": "bfd4dcec2947a8ad7b513ef3f9d55446063bc0958bac8240879f1d85223e4b3c"
+  }
+}

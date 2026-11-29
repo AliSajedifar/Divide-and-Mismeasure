@@ -1,0 +1,274 @@
+{
+  "format": "JAVASCRIPT_ADAPTER_REGISTRY_V1",
+  "version": "1.0.0",
+  "subjects": [
+    {
+      "short_name": "mern",
+      "subject_id": "js-02-mern-ecommerce",
+      "producer_group": {
+        "subject_id": "js-02-mern-ecommerce",
+        "short_name": "mern",
+        "repository": "mohamedsamara/mern-ecommerce",
+        "source_commit": "7f73dfbd68a27b6945fe7fbf654067004816d09e",
+        "source_tree": "da863c677c40f85527804b6020df7a6731643d4c",
+        "analysis_id": "analysis:d64f8456b2012956331c0c3def8628791d5f7b25745593c868ede3a968fd7be2",
+        "attempt_id": "ce1d4937-12dc-4014-a637-68a4b7e94f69",
+        "package_index_sha256": "0a777e52640c6188f45d438d8e11ac41d7b37ca27fcbc9ed05df7078f6811606",
+        "publication_receipt_sha256": "f08f8d5ddfab539beaabbdd794cd02f2c0ad9bad5fe4b15f60a4e942e9a64cc8",
+        "input_binding_sha256": "0a705690bde90532d1eef3e2737b9edad6c7275addbde73723108fea93fbd2f6",
+        "package_format": "javascript-semantic-package-r2",
+        "bundle_schema_version": "javascript-bundle-0.1.0-rc1",
+        "identity_version": "javascript-id-v1-rc1",
+        "profile_id": "JAVASCRIPT_NATIVE_MONOLITH_V1_RC1",
+        "producer_binding_group": "A_FOUR_PRESERVED",
+        "publication_status": "PUBLISHED",
+        "achieved_mode": "DEGRADED"
+      }
+    },
+    {
+      "short_name": "vue",
+      "subject_id": "js-05-vue-invoice-app",
+      "producer_group": {
+        "subject_id": "js-05-vue-invoice-app",
+        "short_name": "vue",
+        "repository": "Andrei0872/vue-invoice-app",
+        "source_commit": "a54b35feebe03f1ae4933a8ac4104b6e928455b7",
+        "source_tree": "3af13ec92f79d8496d9bf9f776ca49d9edfb4d84",
+        "analysis_id": "analysis:98602b6480ec1fd45d7ba7218ebdc568485ceca07a09b7dd5ac3cd426983cce3",
+        "attempt_id": "15e62337-51d9-401f-b9d9-bb163f3c905e",
+        "package_index_sha256": "ddb7f0827437bc6d6323e64d630276d5e6daf64f16fa1b3dd549070760eb8319",
+        "publication_receipt_sha256": "82d71c3b6ec2f5540a095bbe201e67c44aa2103acbbe1d67d2198335546fe29f",
+        "input_binding_sha256": "7d360ce71c5f764f9ee42897d63706b39a74d35a574dd688004630109477f082",
+        "package_format": "javascript-semantic-package-r2",
+        "bundle_schema_version": "javascript-bundle-0.1.0-rc1",
+        "identity_version": "javascript-id-v1-rc1",
+        "profile_id": "JAVASCRIPT_NATIVE_MONOLITH_V1_RC1",
+        "producer_binding_group": "A_FOUR_PRESERVED",
+        "publication_status": "PUBLISHED",
+        "achieved_mode": "DEGRADED"
+      }
+    },
+    {
+      "short_name": "idurar",
+      "subject_id": "js-03-idurar-erp-crm",
+      "producer_group": {
+        "subject_id": "js-03-idurar-erp-crm",
+        "short_name": "idurar",
+        "repository": "idurar/idurar-erp-crm",
+        "source_commit": "e935dec13cf8b6082a7e7fc4736669e5151a80a3",
+        "source_tree": "9d6e416c285220139620c68cb6674616a184fab9",
+        "analysis_id": "analysis:0f3da5ccaf7b7b4e1cac647542941ad4359a550826d51ea561fadefac41eba2b",
+        "attempt_id": "1cf81b95-c4f4-4daf-9629-7cd438f8dc9c",
+        "package_index_sha256": "1021448799ccd430fcf9e97ff340003eab0d19a45fd5249fefc828d03a5a37f5",
+        "publication_receipt_sha256": "902fe29f79fbd5834f14ab240d1823a2115c42bfb7bb99669359270e4f290a3f",
+        "input_binding_sha256": "0c0c64e15f0341b7cb0e5a11ececdf2ee570d0a83bac2262982e8f3eb68bce8c",
+        "package_format": "javascript-semantic-package-r2",
+        "bundle_schema_version": "javascript-bundle-0.1.0-rc1",
+        "identity_version": "javascript-id-v1-rc1",
+        "profile_id": "JAVASCRIPT_NATIVE_MONOLITH_V1_RC1",
+        "producer_binding_group": "A_FOUR_PRESERVED",
+        "publication_status": "PUBLISHED",
+        "achieved_mode": "DEGRADED"
+      }
+    },
+    {
+      "short_name": "decent",
+      "subject_id": "js-04-decentcms",
+      "producer_group": {
+        "subject_id": "js-04-decentcms",
+        "short_name": "decent",
+        "repository": "DecentCMS/DecentCMS",
+        "source_commit": "e12a810b2af9d084e325c2d8a8541a79cd001f10",
+        "source_tree": "57f7471ec178938398f6473979462f1f8f321d83",
+        "analysis_id": "analysis:34687eb06b676b92339f855f538475d6dd78df49a9d8fa65347a1a2ca95bf605",
+        "attempt_id": "29566b70-f286-4537-b631-2bbfbe80d890",
+        "package_index_sha256": "cf4e898fc3c6008eea53bfb5f6bee1a14d24b386e02003827927c8847ac9a5df",
+        "publication_receipt_sha256": "8d20d5c44cb7dcdd800737613a04c6a160ad4a47cf99b5a8f26ef50f195d166e",
+        "input_binding_sha256": "f2f62527a03fbef6c9548e9c2e83f20aa5b03bf65832e64c6bc9af3493fdfc12",
+        "package_format": "javascript-semantic-package-r2",
+        "bundle_schema_version": "javascript-bundle-0.1.0-rc1",
+        "identity_version": "javascript-id-v1-rc1",
+        "profile_id": "JAVASCRIPT_NATIVE_MONOLITH_V1_RC1",
+        "producer_binding_group": "A_FOUR_PRESERVED",
+        "publication_status": "PUBLISHED",
+        "achieved_mode": "DEGRADED"
+      }
+    },
+    {
+      "short_name": "obojobo",
+      "subject_id": "js-01-obojobo",
+      "producer_group": {
+        "subject_id": "js-01-obojobo",
+        "short_name": "obojobo",
+        "repository": "ucfopen/Obojobo",
+        "source_commit": "70ab37a19521ebf41acf9327fedf2ada1576582f",
+        "source_tree": "719e42434a27f19e981cac5513495ec844b20519",
+        "analysis_id": "analysis:2af8f9ce26fc3e62b5bde0a492125cc88fb7edd2be67ff7c9ee97f88b5b1900d",
+        "attempt_id": "ff4f6577-7b7b-404c-9848-6a0505657691",
+        "package_index_sha256": "aec9812e8b57ae6d339adcc7afe6d4b2d5c6329352741b58f7574fe8c173b8b1",
+        "publication_receipt_sha256": "f37d4d5ac66b3cc703079220a04fec9765aa88ee5caf832b214efaa5588b90f5",
+        "input_binding_sha256": "cc8ac90ec7587dae77dda70c6404c629f4378053070ba808b0d3ec8c640cba9d",
+        "package_format": "javascript-semantic-package-r2",
+        "bundle_schema_version": "javascript-bundle-0.1.0-rc1",
+        "identity_version": "javascript-id-v1-rc1",
+        "profile_id": "JAVASCRIPT_NATIVE_MONOLITH_V1_RC1",
+        "producer_binding_group": "B_TWO_BATCH_OBOJOBO",
+        "publication_status": "PUBLISHED",
+        "achieved_mode": "DEGRADED"
+      }
+    }
+  ],
+  "methods": [
+    "rldec",
+    "mo2om",
+    "msextractor",
+    "hierdec",
+    "magnet",
+    "data-centric",
+    "monoembed"
+  ],
+  "slots": [
+    {
+      "method": "rldec",
+      "subject": "js-02-mern-ecommerce"
+    },
+    {
+      "method": "mo2om",
+      "subject": "js-02-mern-ecommerce"
+    },
+    {
+      "method": "msextractor",
+      "subject": "js-02-mern-ecommerce"
+    },
+    {
+      "method": "hierdec",
+      "subject": "js-02-mern-ecommerce"
+    },
+    {
+      "method": "magnet",
+      "subject": "js-02-mern-ecommerce"
+    },
+    {
+      "method": "data-centric",
+      "subject": "js-02-mern-ecommerce"
+    },
+    {
+      "method": "monoembed",
+      "subject": "js-02-mern-ecommerce"
+    },
+    {
+      "method": "rldec",
+      "subject": "js-05-vue-invoice-app"
+    },
+    {
+      "method": "mo2om",
+      "subject": "js-05-vue-invoice-app"
+    },
+    {
+      "method": "msextractor",
+      "subject": "js-05-vue-invoice-app"
+    },
+    {
+      "method": "hierdec",
+      "subject": "js-05-vue-invoice-app"
+    },
+    {
+      "method": "magnet",
+      "subject": "js-05-vue-invoice-app"
+    },
+    {
+      "method": "data-centric",
+      "subject": "js-05-vue-invoice-app"
+    },
+    {
+      "method": "monoembed",
+      "subject": "js-05-vue-invoice-app"
+    },
+    {
+      "method": "rldec",
+      "subject": "js-03-idurar-erp-crm"
+    },
+    {
+      "method": "mo2om",
+      "subject": "js-03-idurar-erp-crm"
+    },
+    {
+      "method": "msextractor",
+      "subject": "js-03-idurar-erp-crm"
+    },
+    {
+      "method": "hierdec",
+      "subject": "js-03-idurar-erp-crm"
+    },
+    {
+      "method": "magnet",
+      "subject": "js-03-idurar-erp-crm"
+    },
+    {
+      "method": "data-centric",
+      "subject": "js-03-idurar-erp-crm"
+    },
+    {
+      "method": "monoembed",
+      "subject": "js-03-idurar-erp-crm"
+    },
+    {
+      "method": "rldec",
+      "subject": "js-04-decentcms"
+    },
+    {
+      "method": "mo2om",
+      "subject": "js-04-decentcms"
+    },
+    {
+      "method": "msextractor",
+      "subject": "js-04-decentcms"
+    },
+    {
+      "method": "hierdec",
+      "subject": "js-04-decentcms"
+    },
+    {
+      "method": "magnet",
+      "subject": "js-04-decentcms"
+    },
+    {
+      "method": "data-centric",
+      "subject": "js-04-decentcms"
+    },
+    {
+      "method": "monoembed",
+      "subject": "js-04-decentcms"
+    },
+    {
+      "method": "rldec",
+      "subject": "js-01-obojobo"
+    },
+    {
+      "method": "mo2om",
+      "subject": "js-01-obojobo"
+    },
+    {
+      "method": "msextractor",
+      "subject": "js-01-obojobo"
+    },
+    {
+      "method": "hierdec",
+      "subject": "js-01-obojobo"
+    },
+    {
+      "method": "magnet",
+      "subject": "js-01-obojobo"
+    },
+    {
+      "method": "data-centric",
+      "subject": "js-01-obojobo"
+    },
+    {
+      "method": "monoembed",
+      "subject": "js-01-obojobo"
+    }
+  ],
+  "legacy_registry": "configs/method-registry.json",
+  "entrypoint": "m2m_adapters.javascript_adapter"
+}

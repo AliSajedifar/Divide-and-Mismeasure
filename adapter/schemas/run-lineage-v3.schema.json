@@ -1,0 +1,411 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/run-lineage-v3.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "campaign_id",
+    "parent_campaign_id",
+    "ancestor_campaign_id",
+    "scientific_profile_id",
+    "scientific_profile_sha256",
+    "authority_status",
+    "classification_counts",
+    "cells",
+    "lineage_policy_id",
+    "lineage_policy_sha256",
+    "historical_anchor_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "m2m-adapter-run-lineage-v3"
+    },
+    "campaign_id": {
+      "$ref": "#/$defs/sha"
+    },
+    "parent_campaign_id": {
+      "const": "cce40276370624f525c6148d045a8e2959a8dff13a76b77536b77296527e1be3"
+    },
+    "ancestor_campaign_id": {
+      "const": "4521789f00726404387819c6aa268fe5149d26d1ddda2bb653702a8b335d2d23"
+    },
+    "scientific_profile_id": {
+      "const": "M2M_ADAPTER_PREINTEGRATION_V3"
+    },
+    "scientific_profile_sha256": {
+      "$ref": "#/$defs/sha"
+    },
+    "authority_status": {
+      "const": "NON_AUTHORITATIVE_PARSER_V1_PREINTEGRATION"
+    },
+    "classification_counts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "EXPECTED_REPAIR_CHANGE",
+        "GOVERNANCE_ONLY_CHANGE",
+        "NATIVE_ARTIFACT_CORRECTION",
+        "PARSER_V1_FAIL_CLOSED",
+        "UNEXPECTED_DIFFERENCE"
+      ],
+      "properties": {
+        "EXPECTED_REPAIR_CHANGE": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 35
+        },
+        "GOVERNANCE_ONLY_CHANGE": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 35
+        },
+        "NATIVE_ARTIFACT_CORRECTION": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 35
+        },
+        "PARSER_V1_FAIL_CLOSED": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 35
+        },
+        "UNEXPECTED_DIFFERENCE": {
+          "const": 0
+        }
+      }
+    },
+    "cells": {
+      "type": "array",
+      "minItems": 35,
+      "maxItems": 35,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "method",
+          "subject_id",
+          "parent_run_id",
+          "current_run_id",
+          "parent_terminal",
+          "current_terminal",
+          "parent_scientific_checksum",
+          "current_scientific_checksum",
+          "difference_classification",
+          "reason",
+          "artifacts",
+          "current_package_checksum",
+          "semantic_evidence_sha256",
+          "verification_level"
+        ],
+        "properties": {
+          "method": {
+            "$ref": "#/$defs/method"
+          },
+          "subject_id": {
+            "$ref": "#/$defs/subject"
+          },
+          "parent_run_id": {
+            "$ref": "#/$defs/sha"
+          },
+          "current_run_id": {
+            "$ref": "#/$defs/sha"
+          },
+          "parent_terminal": {
+            "$ref": "#/$defs/terminal"
+          },
+          "current_terminal": {
+            "$ref": "#/$defs/terminal"
+          },
+          "parent_scientific_checksum": {
+            "$ref": "#/$defs/sha"
+          },
+          "current_scientific_checksum": {
+            "$ref": "#/$defs/sha"
+          },
+          "difference_classification": {
+            "$ref": "#/$defs/difference"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "artifacts": {
+            "type": "array",
+            "minItems": 0,
+            "uniqueItems": true,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "parent_sha256",
+                "current_sha256",
+                "comparison",
+                "rule_id",
+                "predicate_evidence"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "parent_sha256": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/sha"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "current_sha256": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/sha"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "comparison": {
+                  "enum": [
+                    "BYTE_IDENTICAL",
+                    "LOGICALLY_IDENTICAL",
+                    "EXPECTED_REPAIR_CHANGE"
+                  ]
+                },
+                "rule_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "predicate_evidence": {
+                  "anyOf": [
+                    {
+                      "type": "null"
+                    },
+                    {
+                      "$ref": "#/$defs/predicate_evidence"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "current_package_checksum": {
+            "$ref": "#/$defs/sha"
+          },
+          "semantic_evidence_sha256": {
+            "$ref": "#/$defs/sha"
+          },
+          "verification_level": {
+            "const": "FULL_SEMANTIC_VERIFICATION_PASSED"
+          }
+        }
+      }
+    },
+    "lineage_policy_id": {
+      "const": "PARSER_V1_FAILED_V11_TO_ADAPTER_V3_REPAIRS_V1"
+    },
+    "lineage_policy_sha256": {
+      "$ref": "#/$defs/sha"
+    },
+    "historical_anchor_sha256": {
+      "$ref": "#/$defs/sha"
+    }
+  },
+  "$defs": {
+    "sha": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "method": {
+      "enum": [
+        "rldec",
+        "mo2om",
+        "msextractor",
+        "hierdec",
+        "magnet",
+        "data-centric",
+        "monoembed"
+      ]
+    },
+    "subject": {
+      "enum": [
+        "foodfrenzy",
+        "personal-finance",
+        "ticket-monster",
+        "sismics-docs",
+        "apache-roller"
+      ]
+    },
+    "terminal": {
+      "enum": [
+        "EMITTED_VALIDATED_INPUT",
+        "EMITTED_EXPLICIT_ADAPTED_INPUT",
+        "UNSUPPORTED_MANDATORY_EVIDENCE",
+        "INVALID_PARSER_PACKAGE",
+        "NON_BIJECTIVE_ENTITY_MAPPING",
+        "INVALID_NATIVE_SHAPE",
+        "LOSS_POLICY_VIOLATION"
+      ]
+    },
+    "difference": {
+      "enum": [
+        "EXPECTED_REPAIR_CHANGE",
+        "GOVERNANCE_ONLY_CHANGE",
+        "NATIVE_ARTIFACT_CORRECTION",
+        "PARSER_V1_FAIL_CLOSED",
+        "UNEXPECTED_DIFFERENCE"
+      ]
+    },
+    "predicate_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "predicate_id",
+        "evidence_sha256",
+        "parent_item_count",
+        "current_item_count",
+        "removed_item_count",
+        "added_item_count",
+        "changed_item_count",
+        "parent_shape",
+        "current_shape",
+        "parent_logical_sha256",
+        "current_logical_sha256",
+        "parent_axis_sha256",
+        "current_axis_sha256"
+      ],
+      "properties": {
+        "predicate_id": {
+          "enum": [
+            "DCP_EXACT_EXPLICIT_ORM_DOCUMENT_RECONSTRUCTION",
+            "MAGNET_BINARY_SYMMETRIC_ZERO_DIAGONAL_TOPOLOGY",
+            "MAGNET_CANONICAL_NODE_SUBSET_AND_ORDER",
+            "MAGNET_RAW_FACT_OCCURRENCE_RECONCILIATION",
+            "MAGNET_RETAINED_DOCUMENT_CONTENT_AND_ORDER",
+            "MAGNET_V3_RUNNER_CONTRACT_EXACT_DELTA",
+            "METHOD_CALL_ONLY_OWNER_COUNT_MATRIX",
+            "RLDEC_EXACT_CONSUMED_REFERENCE_FAILURE"
+          ]
+        },
+        "evidence_sha256": {
+          "$ref": "#/$defs/sha"
+        },
+        "parent_item_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "current_item_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "removed_item_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "added_item_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "changed_item_count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "parent_shape": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          ]
+        },
+        "current_shape": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          ]
+        },
+        "parent_logical_sha256": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/sha"
+            }
+          ]
+        },
+        "current_logical_sha256": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/sha"
+            }
+          ]
+        },
+        "parent_axis_sha256": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/sha"
+            }
+          ]
+        },
+        "current_axis_sha256": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/sha"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "mo2om/config/implementation.json": {
+    "bytes": 3907,
+    "sha256": "36e918302b7f10229e0147b1d9d6af24a9e4307206d0c8e7c0058a5236212117"
+  },
+  "mo2om/config/model.json": {
+    "bytes": 1145,
+    "sha256": "329005d6e4963a338cc291233c1a89ca466a4c222eeb2038b8cdb86d31ecea6a"
+  },
+  "mo2om/docker/requirements.txt": {
+    "bytes": 523,
+    "sha256": "a170fbdf7ced96862c5c34c369a5015804e128ba12fd178aa926c18a2dc4af3e"
+  },
+  "mo2om/notices/JSON-java.txt": {
+    "bytes": 16,
+    "sha256": "86cc84f1773e3318ba26fd61b3ae508a167df38b361695e105f6e499e7a2736f"
+  },
+  "mo2om/notices/NOCD.txt": {
+    "bytes": 1073,
+    "sha256": "00993270d80aadc3ae704f42d37a6365fe990050a098d5125403a7ff255fd950"
+  },
+  "mo2om/notices/UniXcoder.txt": {
+    "bytes": 1074,
+    "sha256": "7c77a44a8acd9b41fdc209864a8016b3d430b5d0e09309818d5b7444336df744"
+  },
+  "mo2om/scripts/run_java.py": {
+    "bytes": 3367,
+    "sha256": "086cb682f16faa36dec2b4c7af3440451010cd0bac501ffe214c3d1cde9fdb12"
+  },
+  "mo2om/scripts/verify_implementation.py": {
+    "bytes": 2553,
+    "sha256": "109e360e0bfd43064f36e2cbbb6b93dff668f758f28f4c06a953603f02f9eb34"
+  },
+  "notices/Apache-2.0.txt": {
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "NOTICES.md": {
+    "bytes": 9641,
+    "sha256": "2ef70919e55138c159cde8d0c44050b70f52430f155bdd03b26b6441b2a82f09"
+  },
+  "scripts/adapter_package.py": {
+    "bytes": 5093,
+    "sha256": "ee1e5d0dee37b00d8efcbbd52690305a07e4b68900ef4d0b87a6090545fcaa57"
+  },
+  "scripts/source_inventory.py": {
+    "bytes": 2377,
+    "sha256": "bfd4dcec2947a8ad7b513ef3f9d55446063bc0958bac8240879f1d85223e4b3c"
+  }
+}

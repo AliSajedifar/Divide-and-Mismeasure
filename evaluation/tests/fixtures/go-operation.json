@@ -1,0 +1,19 @@
+{
+  "id": "go-decl:dc8422d38637314fb1c4b2a30d1b2ebb6228e0a2ccabe46e662167e002a6f7d1",
+  "owner_id": "go-file:7f84dea05d8ec6072132e679a1a896c00d3d34d470d66f383440cb0056e48ca7",
+  "name": "AddPet",
+  "inventory_known": true,
+  "signature_known": false,
+  "name_evidence": "native/native.json#entity:go-decl:dc8422d38637314fb1c4b2a30d1b2ebb6228e0a2ccabe46e662167e002a6f7d1",
+  "signature_evidence": {
+    "parameters": [
+      {
+        "name": "p",
+        "type": "*Pet"
+      }
+    ],
+    "returns": [],
+    "explicit_input_atoms": [],
+    "explicit_output_atoms": []
+  }
+}

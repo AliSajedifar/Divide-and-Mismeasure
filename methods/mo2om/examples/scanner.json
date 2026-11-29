@@ -1,0 +1,39 @@
+{
+  "schema": "mo2om-docker-native-profile-v1",
+  "condition_label": "ILLUSTRATIVE_K3_FULL_NATIVE_TRAINING",
+  "input_file": "OneFileSource.java",
+  "n_clusters": 3,
+  "threshold": 0.4,
+  "alpha": 0.5,
+  "use_tf_idf": false,
+  "hard_clustering": false,
+  "evaluation_measures": [],
+  "device": "cpu",
+  "threads": 4,
+  "native_sampler_workers": 2,
+  "semantic_encoder": {
+    "model_id": "microsoft/unixcoder-base",
+    "revision": "5604afdc964f6c53782a6813140ade5216b99006",
+    "token_window": 512,
+    "offline_runtime": true
+  },
+  "nocd": {
+    "hidden_size": 128,
+    "dropout": 0.5,
+    "batch_norm": true,
+    "learning_rate": 0.001,
+    "l2": 0.01,
+    "balanced_loss": true,
+    "stochastic_loss": true,
+    "positive_batch_size": 20000,
+    "negative_batch_size": 20000,
+    "max_epochs": 500,
+    "inclusive_epoch_loop": true,
+    "validation_every_epochs": 25,
+    "early_stopping_patience": 10,
+    "native_seed": 42,
+    "branches": ["semantic", "structural"],
+    "restore_best_checkpoint_before_final_forward": false
+  },
+  "scope": "engineering Docker smoke only; not the final benchmark parameter protocol"
+}

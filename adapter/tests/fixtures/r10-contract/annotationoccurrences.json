@@ -1,0 +1,127 @@
+{
+  "input_path": "ticket-monster/343e998d193e09d7a9366a10d4332ea80f6c66a5/execution_ticket-monster-final-r10-1/canonical-bundle.json",
+  "input_sha256": "fe773654e2b824230fb1fff2d74e508e5bb7303a9dcf2b84dca4b336ddee1c5f",
+  "pointer": "/extensions/8",
+  "wrapper": {
+    "id": "extension:2c0f670ad00510b68b560c98aa28aa174ddefdf2cb0d0e53d6d95112fce7b2b8",
+    "namespace": "org.mono2micro.java.annotationoccurrences",
+    "payload": {
+      "application_values": [],
+      "assurance": {
+        "census_occurrences": 34,
+        "contract_version": "independent-java-occurrence-census-v1",
+        "duplicate_terminals": 0,
+        "extra_occurrences": 0,
+        "kind_mismatches": 0,
+        "missing_occurrences": 0,
+        "owner_mismatches": 0,
+        "span_mismatches": 0,
+        "terminal_occurrences": 34
+      },
+      "base_analysis_id": "analysis:bd23ea640191225b47c90d9a2ac313f1daec57b0b4541ca9d84e06b0cdb4b7d2",
+      "default_values": [],
+      "occurrence_terminals": [
+        {
+          "exact_kind": "EXPLICIT",
+          "exact_source_slice": "rollback",
+          "family": "annotation.member",
+          "owner_suffix": "",
+          "span": {
+            "end_original_byte": 464,
+            "end_position": {
+              "column": 30,
+              "line": 17
+            },
+            "end_utf8_byte": 464,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 456,
+            "start_position": {
+              "column": 22,
+              "line": 17
+            },
+            "start_utf8_byte": 456
+          },
+          "target_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "terminal": "EMITTED"
+        },
+        {
+          "exact_kind": "EXPLICIT",
+          "family": "annotation.member",
+          "owner_suffix": "",
+          "synthetic_anchor": "405:432|value",
+          "synthetic_kind": "MEMBER",
+          "target_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "terminal": "EMITTED"
+        },
+        {
+          "exact_kind": "LITERAL",
+          "exact_source_slice": "true",
+          "family": "annotation.value",
+          "owner_suffix": "|rollback",
+          "span": {
+            "end_original_byte": 471,
+            "end_position": {
+              "column": 37,
+              "line": 17
+            },
+            "end_utf8_byte": 471,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 467,
+            "start_position": {
+              "column": 33,
+              "line": 17
+            },
+            "start_utf8_byte": 467
+          },
+          "target_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "terminal": "EMITTED"
+        },
+        {
+          "exact_kind": "LITERAL",
+          "exact_source_slice": "\"serial\"",
+          "family": "annotation.value",
+          "owner_suffix": "|value",
+          "span": {
+            "end_original_byte": 431,
+            "end_position": {
+              "column": 26,
+              "line": 16
+            },
+            "end_utf8_byte": 431,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 423,
+            "start_position": {
+              "column": 18,
+              "line": 16
+            },
+            "start_utf8_byte": 423
+          },
+          "target_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "terminal": "EMITTED"
+        }
+      ],
+      "profile_id": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1",
+      "requirement_refs": [
+        "JPR-ANN-001",
+        "JPR-COV-001",
+        "JPR-LEX-001",
+        "JPR-REP-001",
+        "JPR-REP-002",
+        "JPR-RES-001"
+      ],
+      "schema_version": "java-annotation-occurrence-extension-v1",
+      "source_file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1"
+    },
+    "profile_id": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1",
+    "provenance": "INDEPENDENT_JDT_SOURCE_OCCURRENCE_ASSURANCE",
+    "required_semantics": true,
+    "requirement_refs": [
+      "JPR-REP-001",
+      "JPR-REP-002"
+    ],
+    "subjects": [
+      "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1"
+    ],
+    "version": "1.0.0"
+  }
+}

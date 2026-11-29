@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/vocabulary-manifest.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "tokenizer_version", "tf_scheme", "idf_scheme", "normalization", "entity_count", "vocabulary", "document_frequency", "source_fact_count", "stopwords_sha256"],
+  "properties": {
+    "schema_version": {"const": "m2m-vocabulary-manifest-v1"}, "tokenizer_version": {"type": "string"}, "tf_scheme": {"type": "string"}, "idf_scheme": {"type": "string"},
+    "normalization": {"type": "string"}, "entity_count": {"type": "integer", "minimum": 0}, "vocabulary": {"type": "array", "items": {"type": "string"}},
+    "document_frequency": {"type": "array", "items": {"type": "integer", "minimum": 0}}, "source_fact_count": {"type": "integer", "minimum": 0},
+    "stopwords_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}
+

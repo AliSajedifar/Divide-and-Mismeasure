@@ -1,0 +1,15 @@
+layer number,com.example.demo.Exceptions,com.example.demo.FoodFrenzyApplication,com.example.demo.config.SecurityConfig,com.example.demo.controllers.AdminController,com.example.demo.controllers.HomeController,com.example.demo.controllers.OrderController,com.example.demo.controllers.ProductController,com.example.demo.controllers.UserController,com.example.demo.count.Logic,com.example.demo.entities.Admin,com.example.demo.entities.Orders,com.example.demo.entities.Product,com.example.demo.entities.User,com.example.demo.loginCredentials.AdminLogin,com.example.demo.loginCredentials.UserLogin,com.example.demo.repositories.AdminRepository,com.example.demo.repositories.OrderRepository,com.example.demo.repositories.ProductRepository,com.example.demo.repositories.UserRepository,com.example.demo.services.AdminServices,com.example.demo.services.OrderServices,com.example.demo.services.ProductServices,com.example.demo.services.UserServices
+layer 0,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22
+layer 1,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22
+layer 2,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22
+layer 3,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22
+layer 4,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22
+layer 5,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22
+layer 6,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22
+layer 7,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22
+layer 8,1,2,3,0,4,5,6,7,8,0,9,10,11,12,13,14,15,16,17,0,0,18,19
+layer 9,1,2,3,0,4,5,6,7,8,0,9,10,11,12,13,14,15,16,17,0,0,18,19
+layer 10,2,3,4,1,5,6,7,0,8,1,9,10,11,12,13,14,15,16,0,1,1,17,0
+layer 11,3,4,5,0,6,7,1,2,8,0,9,10,11,12,13,0,14,15,2,0,0,1,2
+layer 12,3,4,5,0,6,7,1,2,8,0,9,10,11,0,12,0,13,1,2,0,0,1,2
+layer 13,3,4,5,0,6,7,1,2,8,0,9,10,11,0,0,0,12,1,2,0,0,1,2

@@ -1,0 +1,42 @@
+[
+  {
+    "canonical_id": "exec:55728127f9fb8102ba2d0153111fad9bb63e7a97fe74d8316c07355570762e0f",
+    "semantic_member": "execute",
+    "qualified_type": "com.sismics.docs.core.util.action.Action"
+  },
+  {
+    "canonical_id": "exec:d6fc7091b6fa946750e9cc63caefca028eb1120561329d2318dff92730b28fcc",
+    "semantic_member": "ActionType",
+    "qualified_type": "com.sismics.docs.core.constant.ActionType"
+  },
+  {
+    "canonical_id": "exec:051dd1afeb2147a8df05ed68e42711508c9a9082b7f1b1b3a4778aa28812aa67",
+    "semantic_member": "action",
+    "qualified_type": "org.apache.roller.weblogger.ui.rendering.model.URLModel"
+  },
+  {
+    "canonical_id": "exec:3c70f843a1b21be958b2c3bd23d3ee5a961139ec83c155f6634ecbe279816dc2",
+    "semantic_member": "collection",
+    "qualified_type": "org.apache.roller.weblogger.ui.rendering.model.URLModel"
+  },
+  {
+    "canonical_id": "exec:70271bd543f65c2d88171c05dfa18838c01f1b76733ba08629048186488e01a1",
+    "semantic_member": "collection",
+    "qualified_type": "org.apache.roller.weblogger.ui.rendering.model.URLModel"
+  },
+  {
+    "canonical_id": "exec:8a2b77c6c23e5af1570e859521f7d5e287f8439798d0f9a3bf5fb05bf89374b7",
+    "semantic_member": "init",
+    "qualified_type": "org.apache.roller.weblogger.ui.rendering.model.URLModel"
+  },
+  {
+    "canonical_id": "exec:ed1ea08f0d00dbaf138b713386802a5a7180f8f543767dab22c02843cf702715",
+    "semantic_member": "URLModel",
+    "qualified_type": "org.apache.roller.weblogger.ui.rendering.model.URLModel"
+  },
+  {
+    "canonical_id": "exec:efb8181fdf2ef89b1a77b5027636afb66b7626572aa8e3d577100a1900e1fef0",
+    "semantic_member": "init",
+    "qualified_type": "org.apache.roller.weblogger.ui.rendering.model.Model"
+  }
+]

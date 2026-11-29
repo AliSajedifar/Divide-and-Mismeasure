@@ -1,0 +1,20 @@
+{
+  "policy_id": "mono2micro_source_entity_dual_condition_v1",
+  "source_units": {"java": "CLASS_TYPE", "js": "PHYSICAL_SOURCE", "go": "FILE", "python": "MODULE"},
+  "source_population": "source_entity_full_v1 iff all declared sources own an eligible callable; otherwise source_entity_with_eligible_callable_v1; verify all native MAGNET votes before scoring; same fixed panel for all seven source conditions",
+  "source_graph": "Exact owner aggregation of frozen observed callable counts before logarithm; exclude same-source pairs; retain count mode CALLSITE_TARGET_ENTITY and all exclusions",
+  "structural_metrics": ["SM_density_ordered_v1", "ICP_static_logplus1_zero_observed_v1", "IFN_source_provider_v1"],
+  "size_metrics": ["NED_5_20_entity_mass_v2", "NED_relative_entity_mass_v1"],
+  "size_policy": "Inclusive 5-20 and inclusive [0.5 M/K,1.5 M/K], entity-weighted; M is source membership mass for covers, assigned declared units for hard partitions; unit included in each result ID",
+  "cohesion_metrics": ["CHD_service_v1", "CHM_evidence_nonmatching_unknown_v1"],
+  "cohesion_scope": "Frozen source_named_declared_v1 evidence; same source partition via exact owner, or direct native membership for MAGNET-Method; all active declared-unit services retained including known zero named-operation services",
+  "cover_profile": "mono2micro_native_source_colocation_cover_v1",
+  "cover_policy": "Native selected threshold memberships; full source membership sizes; intersecting endpoints allocate unit binary mass over shared diagonal blocks; disjoint endpoints over ordered cross blocks; ICP full weight local iff any intersection; IFN distinct disjoint-caller target/service incidences; one replica of each named operation per service",
+  "magnet_projection": "mono2micro_magnet_source_affinity_projection_v2",
+  "magnet_projection_policy": "Equal admitted callable plurality; maximum bidirectional positive static callable-pair affinity excluding within-owner; equal-affinity fallback to recorded service order; reverse fallback order sensitivity",
+  "affinity_weight_mode": "LOGPLUS1_CALLABLE_PAIR",
+  "magnet_method": "common_callable_native_v1; native membership, callable structural graph and size units; named-operation cohesion evidence with full callable-active service macro",
+  "finite_policy": "Only complete valid present graphs permit zero-observed-weight ICP zero; no other invented values",
+  "eligibility": {"projects":20,"rows":160,"finite_values":1120,"metrics":["SM","Static_ICP","IFN","NED_5_20","NED_R","CHD","CHM_E"]},
+  "comparison": "Within-project source-view comparisons only; MAGNET-Method separate; cover coverage explicit; no unqualified cross-language raw-value pooling"
+}

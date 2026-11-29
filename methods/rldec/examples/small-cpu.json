@@ -1,0 +1,7 @@
+{
+  "num_gpus": 0,
+  "min_sample_timesteps_per_iteration": 64,
+  "min_time_s_per_iteration": 0,
+  "num_steps_sampled_before_learning_starts": 64,
+  "train_batch_size": 32
+}

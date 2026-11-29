@@ -1,0 +1,36 @@
+{
+  "schema_version": "mono2micro_eval_request_v1",
+  "profile_id": "mono2micro_static_candidate_v1.3",
+  "campaign_id": "synthetic-contract-example-only",
+  "projects": [
+    {
+      "subject_id": "orchard",
+      "source_snapshot_id": "fixture:orchard-17",
+      "evidence_format": "mono2micro_project_evidence_v1",
+      "evidence": {
+        "path": "../tests/fixtures/ordinary-evidence.json"
+      },
+      "reference": {
+        "path": "../tests/fixtures/ordinary-reference.json"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "orchard-saved-example-42",
+      "subject_id": "orchard",
+      "method_id": "msextractor",
+      "native_format_id": "msextractor-v1",
+      "runtime": "FIXTURE",
+      "condition": "Synthetic contract test; no experiment",
+      "artifacts": {
+        "assignment": {
+          "path": "../tests/fixtures/ordinary-assignment.json"
+        }
+      },
+      "binding": {
+        "kind": "direct_ids"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"max_n_clusters": 5, "ngen": 20, "pop_size": 100, "cx_pb": 0.3, "mut_pb": 0.5, "att_mut_pb": 0.09, "seed": 0}

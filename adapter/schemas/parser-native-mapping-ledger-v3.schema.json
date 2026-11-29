@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/parser-native-mapping-ledger-v3.schema.json",
+  "title": "Parser-to-native mapping ledger v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "scientific_profile_id", "adapter_id", "treatment_id", "subject_id", "entries"],
+  "properties": {
+    "schema_version": {"const": "m2m-parser-native-mapping-ledger-v3"},
+    "scientific_profile_id": {"const": "M2M_ADAPTER_PREINTEGRATION_V3"},
+    "adapter_id": {"type": "string", "minLength": 1},
+    "treatment_id": {"type": "string", "minLength": 1},
+    "subject_id": {"type": "string", "minLength": 1},
+    "entries": {"type": "array", "items": {"$ref": "#/$defs/entry"}}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mapping_id", "canonical_ids", "parser_fact_ids", "native_artifact", "native_location", "mapping_status", "evidence_refs", "source_spans"],
+      "properties": {
+        "mapping_id": {"type": "string", "pattern": "^mapping:[0-9a-f]{64}$"},
+        "canonical_ids": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "canonical_kinds": {"type": "array", "items": {"enum": ["TYPE", "EXECUTABLE", "FIELD", "FILE", "FACT"]}},
+        "semantic_keys": {"type": "array", "items": {"type": "string"}},
+        "parser_fact_ids": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "parser_family": {"type": ["string", "null"]},
+        "native_artifact": {"type": ["string", "null"]},
+        "native_location": {"type": ["string", "null"]},
+        "native_pointer": {"type": ["string", "null"]},
+        "output_ordinal": {"type": ["integer", "null"], "minimum": 0},
+        "output_identity": {"type": ["string", "null"]},
+        "mapping_status": {"enum": ["FULL", "PARTIAL", "OMITTED", "UNSUPPORTED", "COLLISION", "UNVERIFIED"]},
+        "evidence_refs": {"type": "array", "items": {"type": "string"}},
+        "source_spans": {"type": "array", "items": {"type": "object"}},
+        "source_files": {"type": "array", "items": {"type": "string"}},
+        "roles": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "transformation_ids": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+        "contributors": {"type": "array", "items": {"type": "object"}},
+        "composite_identity": {"type": "string", "minLength": 1},
+        "source_pointer": {"type": ["string", "null"]},
+        "source_selector": {"type": ["object", "null"]},
+        "content_sha256": {"$ref": "#/$defs/sha256"},
+        "source_slice_sha256": {"$ref": "#/$defs/sha256"},
+        "content_utf8_byte_count": {"type": "integer", "minimum": 0},
+        "candidate_denominator": {"type": ["integer", "null"], "minimum": 0},
+        "omission_reason": {"type": ["string", "null"]},
+        "omission_severity": {"enum": ["S0_NONE", "S1_LOW", "S2_MEDIUM", "S3_HIGH", "S4_CRITICAL", null]}
+      }
+    }
+  }
+}

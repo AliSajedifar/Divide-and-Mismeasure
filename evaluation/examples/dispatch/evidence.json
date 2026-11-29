@@ -1,0 +1,20 @@
+{
+  "schema_version": "mono2micro_project_evidence_v1",
+  "source_snapshot_id": "synthetic:dispatch-1",
+  "inventory_complete": true,
+  "populations": {
+    "TYPE": ["type:desk", "type:order", "type:stock"],
+    "EXECUTABLE": ["op:read", "op:write", "op:count"]
+  },
+  "unit_policies": {"TYPE": {"policy_id": "synthetic-dispatch-java-classes", "semantics": "JAVA_CLASS"}},
+  "operations": [
+    {"id": "op:read", "owner_id": "type:desk", "name": "getOrder", "inventory_known": true, "signature_known": true, "input_atoms": ["id", "Key"], "output_atoms": ["Order"]},
+    {"id": "op:write", "owner_id": "type:order", "name": "setOrder", "inventory_known": true, "signature_known": true, "input_atoms": ["id", "Key"], "output_atoms": []},
+    {"id": "op:count", "owner_id": "type:stock", "name": "countStock", "inventory_known": true, "signature_known": true, "input_atoms": [], "output_atoms": ["Count"]}
+  ],
+  "graphs": {"TYPE": {"available": true, "count_mode": "CALLSITE_TARGET_ENTITY", "positive_pairs": [
+    ["type:desk", "type:order", 3],
+    ["type:desk", "type:stock", 2],
+    ["type:order", "type:stock", 1]
+  ]}}
+}

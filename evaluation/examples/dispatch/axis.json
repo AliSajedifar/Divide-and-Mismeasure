@@ -1,0 +1,9 @@
+{
+  "schema_version": "mono2micro_native_axis_v1",
+  "source_snapshot_id": "synthetic:dispatch-1",
+  "rows": [
+    {"ordinal": 0, "native_key": "Desk", "canonical_id": "type:desk"},
+    {"ordinal": 1, "native_key": "Stock", "canonical_id": "type:stock"},
+    {"ordinal": 2, "native_key": "Order", "canonical_id": "type:order"}
+  ]
+}

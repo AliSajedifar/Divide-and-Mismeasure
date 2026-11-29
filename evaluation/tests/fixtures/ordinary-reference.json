@@ -1,0 +1,1 @@
+{"schema_version":"mono2micro_fixed_reference_v1","policy_id":"synthetic-test-only-fixed-population","source_snapshot_id":"fixture:orchard-17","unit":"TYPE","population":["tree:A","tree:B","tree:C","tree:D"],"labels":{"tree:A":"ref-X","tree:B":"ref-X","tree:C":"ref-Y","tree:D":"ref-Y"}}

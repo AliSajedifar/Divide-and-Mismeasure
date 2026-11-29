@@ -1,0 +1,349 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/coverage-summary-v3.schema.json",
+  "title": "Atomic-derived Adapter coverage summary v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scientific_profile_id",
+    "subject_id",
+    "terminal",
+    "parser_candidate_entities",
+    "adapter_admitted_entities",
+    "adapter_excluded_entities",
+    "collision_affected_entities",
+    "native_row_expectations",
+    "native_row_expectations_null_reason",
+    "isolated_entities",
+    "resolution_terminal_counts",
+    "requirement_summary",
+    "claim_level",
+    "claim_evidence_basis",
+    "claim_reason",
+    "projection_loss_max",
+    "projection_loss_evidence_basis",
+    "projection_loss_reason",
+    "native_condition_gap_max",
+    "native_condition_gap_evidence_basis",
+    "native_condition_gap_reason",
+    "native_parity_status",
+    "native_parity_evidence_basis",
+    "native_parity_reason",
+    "adapter_entity_coverage",
+    "adapter_entity_coverage_numerator",
+    "adapter_entity_coverage_denominator",
+    "adapter_entity_coverage_evidence_basis",
+    "adapter_entity_coverage_reason",
+    "adapter_entity_coverage_null_reason",
+    "native_entity_parity",
+    "native_entity_parity_evidence_basis",
+    "native_entity_parity_reason",
+    "upstream_scope"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "m2m-adapter-coverage-summary-v3"
+    },
+    "scientific_profile_id": {
+      "const": "M2M_ADAPTER_PREINTEGRATION_V3"
+    },
+    "subject_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "terminal": {
+      "enum": [
+        "EMITTED_EXPLICIT_ADAPTED_INPUT",
+        "UNSUPPORTED_MANDATORY_EVIDENCE",
+        "INVALID_PARSER_PACKAGE",
+        "NON_BIJECTIVE_ENTITY_MAPPING",
+        "INVALID_NATIVE_SHAPE",
+        "LOSS_POLICY_VIOLATION"
+      ]
+    },
+    "parser_candidate_entities": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "adapter_admitted_entities": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "adapter_excluded_entities": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "collision_affected_entities": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "native_row_expectations": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "native_row_expectations_null_reason": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "isolated_entities": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "resolution_terminal_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "requirement_summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mandatory_satisfied",
+        "mandatory_partial",
+        "mandatory_absent",
+        "mandatory_unsupported",
+        "mandatory_unknown_or_not_evaluated",
+        "mandatory_not_applicable",
+        "coverage_numerator",
+        "coverage_denominator",
+        "projection_loss_max",
+        "native_condition_gap_max",
+        "terminal"
+      ],
+      "properties": {
+        "mandatory_satisfied": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mandatory_partial": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mandatory_absent": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mandatory_unsupported": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mandatory_unknown_or_not_evaluated": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mandatory_not_applicable": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "coverage_numerator": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "coverage_denominator": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "projection_loss_max": {
+          "$ref": "#/$defs/severity"
+        },
+        "native_condition_gap_max": {
+          "$ref": "#/$defs/severity"
+        },
+        "terminal": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "claim_level": {
+      "type": "string"
+    },
+    "claim_evidence_basis": {
+      "$ref": "#/$defs/basis"
+    },
+    "claim_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "projection_loss_max": {
+      "$ref": "#/$defs/severity"
+    },
+    "projection_loss_evidence_basis": {
+      "$ref": "#/$defs/basis"
+    },
+    "projection_loss_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "native_condition_gap_max": {
+      "$ref": "#/$defs/severity"
+    },
+    "native_condition_gap_evidence_basis": {
+      "$ref": "#/$defs/basis"
+    },
+    "native_condition_gap_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "native_parity_status": {
+      "type": "string"
+    },
+    "native_parity_evidence_basis": {
+      "$ref": "#/$defs/basis"
+    },
+    "native_parity_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "adapter_entity_coverage": {
+      "enum": [
+        "FULL",
+        "PARTIAL",
+        "ABSENT"
+      ]
+    },
+    "adapter_entity_coverage_numerator": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "adapter_entity_coverage_denominator": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "adapter_entity_coverage_evidence_basis": {
+      "$ref": "#/$defs/basis"
+    },
+    "adapter_entity_coverage_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "adapter_entity_coverage_null_reason": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "native_entity_parity": {
+      "type": "string"
+    },
+    "native_entity_parity_evidence_basis": {
+      "$ref": "#/$defs/basis"
+    },
+    "native_entity_parity_reason": {
+      "type": "string",
+      "minLength": 1
+    },
+    "upstream_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "declared_path",
+        "sha256",
+        "discovered_java_paths",
+        "terminal_counts",
+        "admitted_production_paths",
+        "excluded_paths",
+        "reason"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "MEASURED",
+            "NOT_EVALUATED"
+          ]
+        },
+        "declared_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "discovered_java_paths": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "terminal_counts": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "admitted_production_paths": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "excluded_paths": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "$defs": {
+    "severity": {
+      "enum": [
+        "S0_NONE",
+        "S1_LOW",
+        "S2_MEDIUM",
+        "S3_HIGH",
+        "S4_CRITICAL",
+        null
+      ]
+    },
+    "basis": {
+      "enum": [
+        "MEASURED",
+        "STRUCTURALLY_IMPLIED",
+        "NATIVE_PARITY_UNVERIFIED",
+        "SAMPLE_NOT_EXERCISED",
+        "UNKNOWN"
+      ]
+    }
+  }
+}

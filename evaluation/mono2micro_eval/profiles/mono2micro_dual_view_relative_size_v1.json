@@ -1,0 +1,14 @@
+{
+  "policy_id": "mono2micro_dual_view_relative_size_v1",
+  "base_profile_id": "mono2micro_static_candidate_v1.3",
+  "source_metrics": ["SM", "ICP", "IFN", "NED-R", "CHD", "CHM"],
+  "operation_metrics": ["SM_method", "ICP_method"],
+  "reference": {"requested": false, "reason": "CAMPAIGN_REFERENCE_PANEL_DISABLED"},
+  "relative_size_metric_id": "NED_relative_entity_mass_eps0p5_v1",
+  "relative_size_epsilon": 0.5,
+  "magnet_projection": "magnet_source_plurality_v1",
+  "typed_scope": "explicit_fixed_typed_v1",
+  "operation_scope": "source_named_declared_v1",
+  "mo2om_hard_rule": "FIRST_ARGMAX_IN_RECORDED_COLUMN_ORDER",
+  "classic_size": "JAVA_ONLY_ENTITY_WEIGHTED_INCLUSIVE_5_20"
+}

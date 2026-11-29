@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/coverage-summary-v2.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": [
+    "schema_version", "subject_id", "parser_candidate_entities", "adapter_admitted_entities", "adapter_excluded_entities", "collision_affected_entities", "native_row_expectations", "native_row_expectations_null_reason", "isolated_entities", "resolution_terminal_counts", "mandatory_requirements",
+    "claim_level", "claim_evidence_basis", "claim_reason",
+    "projection_loss_max", "projection_loss_evidence_basis", "projection_loss_reason",
+    "native_condition_gap_max", "native_condition_gap_evidence_basis", "native_condition_gap_reason",
+    "native_parity_status", "native_parity_evidence_basis", "native_parity_reason",
+    "adapter_entity_coverage", "adapter_entity_coverage_numerator", "adapter_entity_coverage_denominator", "adapter_entity_coverage_evidence_basis", "adapter_entity_coverage_reason", "adapter_entity_coverage_null_reason",
+    "native_entity_parity", "native_entity_parity_evidence_basis", "native_entity_parity_reason"
+  ],
+  "properties": {
+    "schema_version": {"const": "m2m-coverage-summary-v2"}, "subject_id": {"type": "string", "minLength": 1},
+    "parser_candidate_entities": {"type": "integer", "minimum": 0}, "adapter_admitted_entities": {"type": "integer", "minimum": 0},
+    "adapter_excluded_entities": {"type": "integer", "minimum": 0}, "collision_affected_entities": {"type": "integer", "minimum": 0},
+    "native_row_expectations": {"type": ["integer", "null"], "minimum": 0},
+    "native_row_expectations_null_reason": {"type": ["string", "null"], "minLength": 1},
+    "isolated_entities": {"type": "integer", "minimum": 0},
+    "resolution_terminal_counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "mandatory_requirements": {"type": "object", "additionalProperties": false, "required": ["full", "partial", "absent"], "properties": {"full": {"type": "integer", "minimum": 0}, "partial": {"type": "integer", "minimum": 0}, "absent": {"type": "integer", "minimum": 0}}},
+    "claim_level": {"$ref": "#/$defs/claim_level"}, "claim_evidence_basis": {"$ref": "#/$defs/evidence_basis"}, "claim_reason": {"$ref": "#/$defs/reason"},
+    "projection_loss_max": {"$ref": "#/$defs/severity"}, "projection_loss_evidence_basis": {"$ref": "#/$defs/evidence_basis"}, "projection_loss_reason": {"$ref": "#/$defs/reason"},
+    "native_condition_gap_max": {"$ref": "#/$defs/severity"}, "native_condition_gap_evidence_basis": {"$ref": "#/$defs/evidence_basis"}, "native_condition_gap_reason": {"$ref": "#/$defs/reason"},
+    "native_parity_status": {"$ref": "#/$defs/native_parity_status"}, "native_parity_evidence_basis": {"$ref": "#/$defs/evidence_basis"}, "native_parity_reason": {"$ref": "#/$defs/reason"},
+    "adapter_entity_coverage": {"$ref": "#/$defs/adapter_entity_coverage"},
+    "adapter_entity_coverage_numerator": {"type": ["integer", "null"], "minimum": 0}, "adapter_entity_coverage_denominator": {"type": ["integer", "null"], "minimum": 0},
+    "adapter_entity_coverage_evidence_basis": {"$ref": "#/$defs/evidence_basis"}, "adapter_entity_coverage_reason": {"$ref": "#/$defs/reason"}, "adapter_entity_coverage_null_reason": {"type": ["string", "null"], "minLength": 1},
+    "native_entity_parity": {"$ref": "#/$defs/native_entity_parity"}, "native_entity_parity_evidence_basis": {"$ref": "#/$defs/evidence_basis"}, "native_entity_parity_reason": {"$ref": "#/$defs/reason"}
+  },
+  "allOf": [{
+    "if": {"properties": {"adapter_entity_coverage_denominator": {"type": "null"}}},
+    "then": {"properties": {"adapter_entity_coverage_null_reason": {"type": "string", "minLength": 1}}},
+    "else": {"properties": {"adapter_entity_coverage_null_reason": {"type": "null"}}}
+  }, {
+    "if": {"properties": {"claim_level": {"const": "NATIVE_EQUIVALENT"}}},
+    "then": {"properties": {
+      "native_parity_status": {"const": "DEMONSTRATED"},
+      "native_entity_parity": {"const": "DEMONSTRATED"}
+    }}
+  }, {
+    "if": {"properties": {"adapter_entity_coverage": {"const": "FULL"}}},
+    "then": {"properties": {
+      "adapter_entity_coverage_numerator": {"type": "integer", "minimum": 1},
+      "adapter_entity_coverage_denominator": {"type": "integer", "minimum": 1},
+      "adapter_entity_coverage_null_reason": {"type": "null"}
+    }}
+  }, {
+    "if": {"properties": {"adapter_entity_coverage": {"const": "PARTIAL"}}},
+    "then": {"properties": {
+      "adapter_entity_coverage_numerator": {"type": "integer", "minimum": 1},
+      "adapter_entity_coverage_denominator": {"type": "integer", "minimum": 1},
+      "adapter_entity_coverage_null_reason": {"type": "null"}
+    }}
+  }, {
+    "if": {"properties": {"adapter_entity_coverage": {"const": "ABSENT"}}},
+    "then": {"properties": {
+      "adapter_entity_coverage_numerator": {"enum": [0, null]}
+    }}
+  }, {
+    "if": {"properties": {"native_row_expectations": {"type": "null"}}},
+    "then": {"properties": {"native_row_expectations_null_reason": {"type": "string", "minLength": 1}}},
+    "else": {"properties": {"native_row_expectations_null_reason": {"type": "null"}}}
+  }],
+  "$defs": {
+    "reason": {"type": "string", "minLength": 1},
+    "severity": {"enum": ["S0_NONE", "S1_LOW", "S2_MEDIUM", "S3_HIGH", "S4_CRITICAL"]},
+    "evidence_basis": {"enum": ["MEASURED", "STRUCTURALLY_IMPLIED", "NATIVE_PARITY_UNVERIFIED", "SAMPLE_NOT_EXERCISED", "UNKNOWN"]},
+    "claim_level": {"enum": ["NATIVE_EQUIVALENT", "PARSER_ADAPTED", "PARSER_ADAPTED_ABLATION", "PARSER_ADAPTED_FEASIBILITY", "UNSUPPORTED_BY_FROZEN_PROFILE"]},
+    "native_parity_status": {"enum": ["DEMONSTRATED", "PARTIAL", "REJECTED", "UNVERIFIED", "NOT_APPLICABLE", "UNSUPPORTED_MANDATORY_EVIDENCE"]},
+    "adapter_entity_coverage": {"enum": ["FULL", "PARTIAL", "ABSENT"]},
+    "native_entity_parity": {"enum": ["DEMONSTRATED", "PARTIAL", "REJECTED", "UNVERIFIED", "NOT_APPLICABLE"]}
+  }
+}

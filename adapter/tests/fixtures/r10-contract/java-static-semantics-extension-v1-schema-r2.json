@@ -1,0 +1,297 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:mono2micro:java-static-semantics-extension:v1:schema-r2",
+  "title": "Mono2Micro Java static-semantics extension v1 payload — schema contract r2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "profile_id", "base_analysis_id", "source_file_id",
+    "declarations", "structural_relations", "annotation_targets",
+    "invocation_details", "native_candidate_universe", "generated_source_provenance",
+    "coverage_families", "requirement_refs"
+  ],
+  "properties": {
+    "schema_version": {"const": "java-static-semantics-extension-v1"},
+    "profile_id": {"const": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1"},
+    "base_analysis_id": {"$ref": "#/$defs/non_empty"},
+    "source_file_id": {"$ref": "#/$defs/non_empty"},
+    "declarations": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/declaration"}
+    },
+    "structural_relations": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/relation"}
+    },
+    "annotation_targets": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/annotation_target"}
+    },
+    "invocation_details": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/invocation_detail"}
+    },
+    "native_candidate_universe": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/native_candidate"}
+    },
+    "generated_source_provenance": {"$ref": "#/$defs/generated_source_provenance"},
+    "coverage_families": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/coverage_family"}
+    },
+    "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+  },
+  "$defs": {
+    "non_empty": {"type": "string", "minLength": 1},
+    "nullable_non_empty": {"type": ["string", "null"], "minLength": 1},
+    "requirement_refs": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^JPR-[A-Z]+-[0-9]{3}$"},
+      "uniqueItems": true
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["line", "column"],
+      "properties": {
+        "line": {"type": "integer", "minimum": 1},
+        "column": {"type": "integer", "minimum": 0}
+      }
+    },
+    "span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "file_id", "start_utf8_byte", "end_utf8_byte", "start_original_byte",
+        "end_original_byte", "start_position", "end_position"
+      ],
+      "properties": {
+        "file_id": {"$ref": "#/$defs/non_empty"},
+        "start_utf8_byte": {"type": "integer", "minimum": 0},
+        "end_utf8_byte": {"type": "integer", "minimum": 0},
+        "start_original_byte": {"type": "integer", "minimum": 0},
+        "end_original_byte": {"type": "integer", "minimum": 0},
+        "start_position": {"$ref": "#/$defs/position"},
+        "end_position": {"$ref": "#/$defs/position"}
+      }
+    },
+    "declaration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "semantic_key", "kind", "name", "visibility", "modifiers",
+        "implicit", "source_order_ordinal", "requirement_refs"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/non_empty"},
+        "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "kind": {
+          "enum": [
+            "TYPE_DETAIL", "EXECUTABLE_DETAIL", "FIELD_DETAIL", "PARAMETER",
+            "INITIALIZER", "RECORD_COMPONENT", "LOCAL", "TYPE_USE", "PACKAGE"
+          ]
+        },
+        "base_entity_id": {"$ref": "#/$defs/nullable_non_empty"},
+        "owner_id": {"$ref": "#/$defs/nullable_non_empty"},
+        "name": {"$ref": "#/$defs/non_empty"},
+        "declared_type_syntax": {"$ref": "#/$defs/nullable_non_empty"},
+        "return_type_syntax": {"$ref": "#/$defs/nullable_non_empty"},
+        "visibility": {
+          "enum": ["PUBLIC", "PROTECTED", "PRIVATE", "PACKAGE_PRIVATE", "LOCAL", "NOT_APPLICABLE"]
+        },
+        "modifiers": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[A-Z_]+$"},
+          "uniqueItems": true
+        },
+        "declaration_span": {"oneOf": [{"$ref": "#/$defs/span"}, {"type": "null"}]},
+        "name_span": {"oneOf": [{"$ref": "#/$defs/span"}, {"type": "null"}]},
+        "return_type_span": {"oneOf": [{"$ref": "#/$defs/span"}, {"type": "null"}]},
+        "exact_source_slice": {"$ref": "#/$defs/nullable_non_empty"},
+        "exact_name_slice": {"$ref": "#/$defs/nullable_non_empty"},
+        "implicit": {"type": "boolean"},
+        "source_order_ordinal": {"type": "integer", "minimum": 0},
+        "lexical_role": {"type": ["string", "null"], "enum": ["TYPE", "METHOD", "FIELD", "PARAMETER", "LOCAL", null]},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      },
+      "allOf": [
+        {
+          "if": {"required": ["return_type_syntax"]},
+          "then": {"required": ["return_type_span"]}
+        },
+        {
+          "if": {"required": ["return_type_span"]},
+          "then": {"required": ["return_type_syntax"]}
+        }
+      ]
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "semantic_key", "kind", "source_declaration_id", "requested_target",
+        "resolution_status", "span", "exact_source_slice", "terminal", "diagnostic_ids",
+        "requirement_refs"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/non_empty"},
+        "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "kind": {
+          "enum": [
+            "EXTENDS", "IMPLEMENTS", "FIELD_TYPE", "PARAMETER_TYPE", "RETURN_TYPE",
+            "GENERAL_TYPE_REFERENCE", "CONSTRUCTS_TYPE", "REFERENCES_EXECUTABLE", "NESTED_TYPE"
+          ]
+        },
+        "source_declaration_id": {"$ref": "#/$defs/non_empty"},
+        "requested_target": {"$ref": "#/$defs/non_empty"},
+        "resolution_status": {
+          "enum": ["RESOLVED_LOCAL", "RESOLVED_PROJECT_EXCLUDED", "RESOLVED_EXTERNAL", "RECOVERED_PARTIAL", "AMBIGUOUS", "UNRESOLVED", "NOT_ATTEMPTED", "NOT_APPLICABLE", "EXCLUDED", "FAILED"]
+        },
+        "resolved_target": {"$ref": "#/$defs/nullable_non_empty"},
+        "span": {"$ref": "#/$defs/span"},
+        "exact_source_slice": {"$ref": "#/$defs/non_empty"},
+        "terminal": {"$ref": "#/$defs/terminal"},
+        "diagnostic_ids": {
+          "type": "array", "uniqueItems": true,
+          "items": {"$ref": "#/$defs/non_empty"}
+        },
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "annotation_target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "semantic_key", "target_id", "target_kind", "annotation_type",
+        "resolution_status", "span", "exact_source_slice", "terminal", "requirement_refs"
+      ],
+      "properties": {
+        "id": {"$ref": "#/$defs/non_empty"},
+        "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "target_id": {"$ref": "#/$defs/non_empty"},
+        "target_kind": {"enum": ["PARAMETER", "LOCAL", "PACKAGE", "TYPE_USE", "RECORD_COMPONENT"]},
+        "annotation_type": {"$ref": "#/$defs/non_empty"},
+        "resolution_status": {
+          "enum": ["RESOLVED_LOCAL", "RESOLVED_PROJECT_EXCLUDED", "RESOLVED_EXTERNAL", "RECOVERED_PARTIAL", "AMBIGUOUS", "UNRESOLVED", "NOT_ATTEMPTED", "NOT_APPLICABLE", "EXCLUDED", "FAILED"]
+        },
+        "resolved_target": {"$ref": "#/$defs/nullable_non_empty"},
+        "span": {"$ref": "#/$defs/span"},
+        "exact_source_slice": {"$ref": "#/$defs/non_empty"},
+        "terminal": {"$ref": "#/$defs/terminal"},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "invocation_detail": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "semantic_key", "base_invocation_site_id", "exact_kind", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/non_empty"},
+        "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "base_invocation_site_id": {"$ref": "#/$defs/non_empty"},
+        "exact_kind": {
+          "enum": [
+            "METHOD_INVOCATION", "CONSTRUCTOR_INVOCATION", "EXPLICIT_CONSTRUCTOR_INVOCATION",
+            "METHOD_REFERENCE", "CONSTRUCTOR_REFERENCE", "ENUM_CONSTANT_CONSTRUCTION"
+          ]
+        },
+        "constructed_type_syntax": {"$ref": "#/$defs/nullable_non_empty"},
+        "constructed_type_span": {"oneOf": [{"$ref": "#/$defs/span"}, {"type": "null"}]},
+        "exact_type_slice": {"$ref": "#/$defs/nullable_non_empty"},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "processor_artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["artifact_origin", "processor_classes"],
+      "properties": {
+        "artifact_origin": {"type": "string", "pattern": "^.+@sha256:[0-9a-f]{64}$"},
+        "processor_classes": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": {"$ref": "#/$defs/non_empty"}
+        }
+      }
+    },
+    "native_candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["family", "candidate_sha256"],
+      "properties": {
+        "family": {"$ref": "#/$defs/non_empty"},
+        "candidate_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "generated_source_provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract_version", "generated_java_admission_policy", "annotation_processor_execution",
+        "processor_artifacts", "generated_source_roots", "observed_generated_java_paths",
+        "observed_generated_java_count", "expected_unmaterialized_targets",
+        "expected_unmaterialized_generated_member_count", "completeness_state",
+        "provenance_sha256"
+      ],
+      "properties": {
+        "contract_version": {"const": "java-generated-source-provenance-v1"},
+        "generated_java_admission_policy": {"const": "NO_GENERATED_JAVA_ADMITTED"},
+        "annotation_processor_execution": {"const": false},
+        "processor_artifacts": {
+          "type": "array", "uniqueItems": true,
+          "items": {"$ref": "#/$defs/processor_artifact"}
+        },
+        "generated_source_roots": {
+          "type": "array", "uniqueItems": true,
+          "items": {"$ref": "#/$defs/non_empty"}
+        },
+        "observed_generated_java_paths": {
+          "type": "array", "uniqueItems": true,
+          "items": {"$ref": "#/$defs/non_empty"}
+        },
+        "observed_generated_java_count": {"type": "integer", "minimum": 0},
+        "expected_unmaterialized_targets": {
+          "type": "array", "uniqueItems": true,
+          "items": {"$ref": "#/$defs/non_empty"}
+        },
+        "expected_unmaterialized_generated_member_count": {
+          "type": "integer", "minimum": 0
+        },
+        "completeness_state": {
+          "enum": ["COMPLETE_NO_PROCESSORS_DECLARED", "INCOMPLETE_PROCESSORS_DECLARED_NOT_EXECUTED"]
+        },
+        "diagnostic_code": {"type": ["string", "null"], "enum": ["M2M-GENERATED-SOURCE-GAP", null]},
+        "provenance_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "terminal": {
+      "enum": [
+        "EMITTED", "DROPPED_EXPLICIT", "SKIPPED_BY_POLICY", "UNRESOLVED_TERMINAL",
+        "AMBIGUOUS_TERMINAL", "EXTERNAL_TERMINAL", "UNSUPPORTED_TERMINAL", "UNOBSERVABLE"
+      ]
+    },
+    "coverage_family": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "family", "observed_native", "emitted", "dropped_explicit", "skipped_by_policy",
+        "unresolved_terminal", "ambiguous_terminal", "external_terminal", "unsupported_terminal",
+        "unobservable", "terminal_count", "silent_loss"
+      ],
+      "properties": {
+        "family": {"$ref": "#/$defs/non_empty"},
+        "observed_native": {"type": "integer", "minimum": 0},
+        "emitted": {"type": "integer", "minimum": 0},
+        "dropped_explicit": {"type": "integer", "minimum": 0},
+        "skipped_by_policy": {"type": "integer", "minimum": 0},
+        "unresolved_terminal": {"type": "integer", "minimum": 0},
+        "ambiguous_terminal": {"type": "integer", "minimum": 0},
+        "external_terminal": {"type": "integer", "minimum": 0},
+        "unsupported_terminal": {"type": "integer", "minimum": 0},
+        "unobservable": {"type": "integer", "minimum": 0},
+        "terminal_count": {"type": "integer", "minimum": 0},
+        "silent_loss": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}

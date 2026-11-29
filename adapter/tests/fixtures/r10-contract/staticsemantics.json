@@ -1,0 +1,1065 @@
+{
+  "input_path": "ticket-monster/343e998d193e09d7a9366a10d4332ea80f6c66a5/execution_ticket-monster-final-r10-1/canonical-bundle.json",
+  "input_sha256": "fe773654e2b824230fb1fff2d74e508e5bb7303a9dcf2b84dca4b336ddee1c5f",
+  "pointer": "/extensions/91",
+  "wrapper": {
+    "id": "extension:8f8e1215b86392910211dab43403f7d3f592b3e305419af6354ed45c16321e5b",
+    "namespace": "org.mono2micro.java.staticsemantics",
+    "payload": {
+      "annotation_targets": [],
+      "base_analysis_id": "analysis:bd23ea640191225b47c90d9a2ac313f1daec57b0b4541ca9d84e06b0cdb4b7d2",
+      "coverage_families": [
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 0,
+          "family": "annotation.target",
+          "observed_native": 0,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 0,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 4,
+          "external_terminal": 0,
+          "family": "declaration.EXECUTABLE_DETAIL",
+          "observed_native": 4,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 4,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 1,
+          "external_terminal": 0,
+          "family": "declaration.PACKAGE",
+          "observed_native": 1,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 1,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 4,
+          "external_terminal": 0,
+          "family": "declaration.PARAMETER",
+          "observed_native": 4,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 4,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 1,
+          "external_terminal": 0,
+          "family": "declaration.TYPE_DETAIL",
+          "observed_native": 1,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 1,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 3,
+          "external_terminal": 0,
+          "family": "invocation.detail",
+          "observed_native": 3,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 3,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 0,
+          "family": "relation.CONSTRUCTS_TYPE",
+          "observed_native": 0,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 0,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 1,
+          "family": "relation.EXTENDS",
+          "observed_native": 1,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 1,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 0,
+          "family": "relation.FIELD_TYPE",
+          "observed_native": 0,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 0,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 0,
+          "family": "relation.GENERAL_TYPE_REFERENCE",
+          "observed_native": 0,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 0,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 0,
+          "family": "relation.IMPLEMENTS",
+          "observed_native": 0,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 0,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 0,
+          "family": "relation.NESTED_TYPE",
+          "observed_native": 0,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 0,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 4,
+          "family": "relation.PARAMETER_TYPE",
+          "observed_native": 4,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 4,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 0,
+          "family": "relation.REFERENCES_EXECUTABLE",
+          "observed_native": 0,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 0,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        },
+        {
+          "ambiguous_terminal": 0,
+          "dropped_explicit": 0,
+          "emitted": 0,
+          "external_terminal": 0,
+          "family": "relation.RETURN_TYPE",
+          "observed_native": 0,
+          "silent_loss": 0,
+          "skipped_by_policy": 0,
+          "terminal_count": 0,
+          "unobservable": 0,
+          "unresolved_terminal": 0,
+          "unsupported_terminal": 0
+        }
+      ],
+      "declarations": [
+        {
+          "base_entity_id": "exec:ad97c5fdd6360090073f26d87fd240de7df9ecc61651e5da7a1bb5a48118bb25",
+          "declaration_span": {
+            "end_original_byte": 770,
+            "end_position": {
+              "column": 5,
+              "line": 29
+            },
+            "end_utf8_byte": 770,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 670,
+            "start_position": {
+              "column": 4,
+              "line": 27
+            },
+            "start_utf8_byte": 670
+          },
+          "exact_name_slice": "SeatAllocationException",
+          "exact_source_slice": "public SeatAllocationException(String s, Throwable throwable) {\r\n        super(s, throwable);\r\n    }",
+          "id": "extension:5fb66f6810979ff5c57b3bf3968710093bd45e3bd64a18768d30abea16e461a8",
+          "implicit": false,
+          "kind": "EXECUTABLE_DETAIL",
+          "lexical_role": "METHOD",
+          "modifiers": [
+            "PUBLIC"
+          ],
+          "name": "SeatAllocationException",
+          "name_span": {
+            "end_original_byte": 700,
+            "end_position": {
+              "column": 34,
+              "line": 27
+            },
+            "end_utf8_byte": 700,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 677,
+            "start_position": {
+              "column": 11,
+              "line": 27
+            },
+            "start_utf8_byte": 677
+          },
+          "owner_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:extension|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=17:EXECUTABLE_DETAIL|name=23:SeatAllocationException|ordinal=1:0|owner=69:type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c|span=7:670:770",
+          "source_order_ordinal": 0,
+          "visibility": "PUBLIC"
+        },
+        {
+          "base_entity_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "declaration_span": {
+            "end_original_byte": 868,
+            "end_position": {
+              "column": 1,
+              "line": 34
+            },
+            "end_utf8_byte": 868,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 93,
+            "start_position": {
+              "column": 0,
+              "line": 5
+            },
+            "start_utf8_byte": 93
+          },
+          "exact_name_slice": "SeatAllocationException",
+          "exact_source_slice": "/**\r\n * <p>\r\n * The exception thrown if an error occurs in seat allocation.\r\n * </p>\r\n * <p>\r\n * We mark it as {@link ApplicationException} because it is part of the application logic. Also,\r\n * we want the container to roll back automatically when it is thrown.\r\n * </p>\r\n * \r\n * @author Marius Bogoevici\r\n */\r\n@SuppressWarnings(\"serial\")\r\n@ApplicationException(rollback = true)\r\npublic class SeatAllocationException extends RuntimeException {\r\n\r\n    public SeatAllocationException() {\r\n    }\r\n\r\n    public SeatAllocationException(String s) {\r\n        super(s);\r\n    }\r\n\r\n    public SeatAllocationException(String s, Throwable throwable) {\r\n        super(s, throwable);\r\n    }\r\n\r\n    public SeatAllocationException(Throwable throwable) {\r\n        super(throwable);\r\n    }\r\n}",
+          "id": "extension:c0ded15656e36c36173e1da66522b83fcd9b63f72025969ec1176396ddba87be",
+          "implicit": false,
+          "kind": "TYPE_DETAIL",
+          "lexical_role": "TYPE",
+          "modifiers": [
+            "PUBLIC"
+          ],
+          "name": "SeatAllocationException",
+          "name_span": {
+            "end_original_byte": 510,
+            "end_position": {
+              "column": 36,
+              "line": 18
+            },
+            "end_utf8_byte": 510,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 487,
+            "start_position": {
+              "column": 13,
+              "line": 18
+            },
+            "start_utf8_byte": 487
+          },
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:extension|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=11:TYPE_DETAIL|name=23:SeatAllocationException|ordinal=1:0|owner=6:<file>|span=6:93:868",
+          "source_order_ordinal": 0,
+          "visibility": "PUBLIC"
+        },
+        {
+          "base_entity_id": "exec:61973ed1c77e8cf2d56275840c5864c3fdab8ccd0761b32186bf5fc0404c7c53",
+          "declaration_span": {
+            "end_original_byte": 586,
+            "end_position": {
+              "column": 5,
+              "line": 21
+            },
+            "end_utf8_byte": 586,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 545,
+            "start_position": {
+              "column": 4,
+              "line": 20
+            },
+            "start_utf8_byte": 545
+          },
+          "exact_name_slice": "SeatAllocationException",
+          "exact_source_slice": "public SeatAllocationException() {\r\n    }",
+          "id": "extension:d68aab1b8dbf5e9acd1e81b20e684d02e94886272583fa80e7d1560cdf9a7cc6",
+          "implicit": false,
+          "kind": "EXECUTABLE_DETAIL",
+          "lexical_role": "METHOD",
+          "modifiers": [
+            "PUBLIC"
+          ],
+          "name": "SeatAllocationException",
+          "name_span": {
+            "end_original_byte": 575,
+            "end_position": {
+              "column": 34,
+              "line": 20
+            },
+            "end_utf8_byte": 575,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 552,
+            "start_position": {
+              "column": 11,
+              "line": 20
+            },
+            "start_utf8_byte": 552
+          },
+          "owner_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:extension|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=17:EXECUTABLE_DETAIL|name=23:SeatAllocationException|ordinal=1:0|owner=69:type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c|span=7:545:586",
+          "source_order_ordinal": 0,
+          "visibility": "PUBLIC"
+        },
+        {
+          "base_entity_id": "exec:4e157f222365bab57d1c59f9f3be1f988d8beafb9e53872ff78f328063b90761",
+          "declaration_span": {
+            "end_original_byte": 662,
+            "end_position": {
+              "column": 5,
+              "line": 25
+            },
+            "end_utf8_byte": 662,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 594,
+            "start_position": {
+              "column": 4,
+              "line": 23
+            },
+            "start_utf8_byte": 594
+          },
+          "exact_name_slice": "SeatAllocationException",
+          "exact_source_slice": "public SeatAllocationException(String s) {\r\n        super(s);\r\n    }",
+          "id": "extension:d6db13a9e5f0064ab5f7d2b31240f2106dd4e73b019fc52c4194e7f02a047a5a",
+          "implicit": false,
+          "kind": "EXECUTABLE_DETAIL",
+          "lexical_role": "METHOD",
+          "modifiers": [
+            "PUBLIC"
+          ],
+          "name": "SeatAllocationException",
+          "name_span": {
+            "end_original_byte": 624,
+            "end_position": {
+              "column": 34,
+              "line": 23
+            },
+            "end_utf8_byte": 624,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 601,
+            "start_position": {
+              "column": 11,
+              "line": 23
+            },
+            "start_utf8_byte": 601
+          },
+          "owner_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:extension|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=17:EXECUTABLE_DETAIL|name=23:SeatAllocationException|ordinal=1:0|owner=69:type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c|span=7:594:662",
+          "source_order_ordinal": 0,
+          "visibility": "PUBLIC"
+        },
+        {
+          "base_entity_id": "exec:28c948ef492c1fdfafea7ccc844121e6e67eaabe4848ee7162166bc56ecb8b54",
+          "declaration_span": {
+            "end_original_byte": 865,
+            "end_position": {
+              "column": 5,
+              "line": 33
+            },
+            "end_utf8_byte": 865,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 778,
+            "start_position": {
+              "column": 4,
+              "line": 31
+            },
+            "start_utf8_byte": 778
+          },
+          "exact_name_slice": "SeatAllocationException",
+          "exact_source_slice": "public SeatAllocationException(Throwable throwable) {\r\n        super(throwable);\r\n    }",
+          "id": "extension:e8e3d22a0ce0a630ca55d0c8dca8b93fb5b0fdc53f8db4fae3e7cf1dd3faec8a",
+          "implicit": false,
+          "kind": "EXECUTABLE_DETAIL",
+          "lexical_role": "METHOD",
+          "modifiers": [
+            "PUBLIC"
+          ],
+          "name": "SeatAllocationException",
+          "name_span": {
+            "end_original_byte": 808,
+            "end_position": {
+              "column": 34,
+              "line": 31
+            },
+            "end_utf8_byte": 808,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 785,
+            "start_position": {
+              "column": 11,
+              "line": 31
+            },
+            "start_utf8_byte": 785
+          },
+          "owner_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:extension|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=17:EXECUTABLE_DETAIL|name=23:SeatAllocationException|ordinal=1:0|owner=69:type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c|span=7:778:865",
+          "source_order_ordinal": 0,
+          "visibility": "PUBLIC"
+        },
+        {
+          "declaration_span": {
+            "end_original_byte": 47,
+            "end_position": {
+              "column": 47,
+              "line": 1
+            },
+            "end_utf8_byte": 47,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 0,
+            "start_position": {
+              "column": 0,
+              "line": 1
+            },
+            "start_utf8_byte": 0
+          },
+          "exact_name_slice": "org.jboss.examples.ticketmonster.model",
+          "exact_source_slice": "package org.jboss.examples.ticketmonster.model;",
+          "id": "package:b788837f47e51e24ced32e339d390a263a659c96a65dbda204200c6d23114823",
+          "implicit": false,
+          "kind": "PACKAGE",
+          "modifiers": [],
+          "name": "org.jboss.examples.ticketmonster.model",
+          "name_span": {
+            "end_original_byte": 46,
+            "end_position": {
+              "column": 46,
+              "line": 1
+            },
+            "end_utf8_byte": 46,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 8,
+            "start_position": {
+              "column": 8,
+              "line": 1
+            },
+            "start_utf8_byte": 8
+          },
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=7:package|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=7:PACKAGE|name=38:org.jboss.examples.ticketmonster.model|ordinal=1:0|owner=6:<file>|span=4:0:47",
+          "source_order_ordinal": 0,
+          "visibility": "NOT_APPLICABLE"
+        },
+        {
+          "declaration_span": {
+            "end_original_byte": 828,
+            "end_position": {
+              "column": 54,
+              "line": 31
+            },
+            "end_utf8_byte": 828,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 809,
+            "start_position": {
+              "column": 35,
+              "line": 31
+            },
+            "start_utf8_byte": 809
+          },
+          "declared_type_syntax": "Throwable",
+          "exact_name_slice": "throwable",
+          "exact_source_slice": "Throwable throwable",
+          "id": "parameter:7ce65b2b803721f64cc793bacfa243cc0bafc6f2deedfe6fe0122316c342c63e",
+          "implicit": false,
+          "kind": "PARAMETER",
+          "lexical_role": "PARAMETER",
+          "modifiers": [],
+          "name": "throwable",
+          "name_span": {
+            "end_original_byte": 828,
+            "end_position": {
+              "column": 54,
+              "line": 31
+            },
+            "end_utf8_byte": 828,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 819,
+            "start_position": {
+              "column": 45,
+              "line": 31
+            },
+            "start_utf8_byte": 819
+          },
+          "owner_id": "exec:28c948ef492c1fdfafea7ccc844121e6e67eaabe4848ee7162166bc56ecb8b54",
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:parameter|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=9:PARAMETER|name=9:throwable|ordinal=1:0|owner=69:exec:28c948ef492c1fdfafea7ccc844121e6e67eaabe4848ee7162166bc56ecb8b54|span=7:809:828",
+          "source_order_ordinal": 0,
+          "visibility": "PACKAGE_PRIVATE"
+        },
+        {
+          "declaration_span": {
+            "end_original_byte": 633,
+            "end_position": {
+              "column": 43,
+              "line": 23
+            },
+            "end_utf8_byte": 633,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 625,
+            "start_position": {
+              "column": 35,
+              "line": 23
+            },
+            "start_utf8_byte": 625
+          },
+          "declared_type_syntax": "String",
+          "exact_name_slice": "s",
+          "exact_source_slice": "String s",
+          "id": "parameter:aca7a147d0ca3cb13976c1e4c71141b3aa6d78fe36a6615a5edaa178b934021a",
+          "implicit": false,
+          "kind": "PARAMETER",
+          "lexical_role": "PARAMETER",
+          "modifiers": [],
+          "name": "s",
+          "name_span": {
+            "end_original_byte": 633,
+            "end_position": {
+              "column": 43,
+              "line": 23
+            },
+            "end_utf8_byte": 633,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 632,
+            "start_position": {
+              "column": 42,
+              "line": 23
+            },
+            "start_utf8_byte": 632
+          },
+          "owner_id": "exec:4e157f222365bab57d1c59f9f3be1f988d8beafb9e53872ff78f328063b90761",
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:parameter|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=9:PARAMETER|name=1:s|ordinal=1:0|owner=69:exec:4e157f222365bab57d1c59f9f3be1f988d8beafb9e53872ff78f328063b90761|span=7:625:633",
+          "source_order_ordinal": 0,
+          "visibility": "PACKAGE_PRIVATE"
+        },
+        {
+          "declaration_span": {
+            "end_original_byte": 709,
+            "end_position": {
+              "column": 43,
+              "line": 27
+            },
+            "end_utf8_byte": 709,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 701,
+            "start_position": {
+              "column": 35,
+              "line": 27
+            },
+            "start_utf8_byte": 701
+          },
+          "declared_type_syntax": "String",
+          "exact_name_slice": "s",
+          "exact_source_slice": "String s",
+          "id": "parameter:f2044ca55ae43caa24e6bb699b994d342058b09d262f08d3911dd0806001860e",
+          "implicit": false,
+          "kind": "PARAMETER",
+          "lexical_role": "PARAMETER",
+          "modifiers": [],
+          "name": "s",
+          "name_span": {
+            "end_original_byte": 709,
+            "end_position": {
+              "column": 43,
+              "line": 27
+            },
+            "end_utf8_byte": 709,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 708,
+            "start_position": {
+              "column": 42,
+              "line": 27
+            },
+            "start_utf8_byte": 708
+          },
+          "owner_id": "exec:ad97c5fdd6360090073f26d87fd240de7df9ecc61651e5da7a1bb5a48118bb25",
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:parameter|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=9:PARAMETER|name=1:s|ordinal=1:0|owner=69:exec:ad97c5fdd6360090073f26d87fd240de7df9ecc61651e5da7a1bb5a48118bb25|span=7:701:709",
+          "source_order_ordinal": 0,
+          "visibility": "PACKAGE_PRIVATE"
+        },
+        {
+          "declaration_span": {
+            "end_original_byte": 730,
+            "end_position": {
+              "column": 64,
+              "line": 27
+            },
+            "end_utf8_byte": 730,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 711,
+            "start_position": {
+              "column": 45,
+              "line": 27
+            },
+            "start_utf8_byte": 711
+          },
+          "declared_type_syntax": "Throwable",
+          "exact_name_slice": "throwable",
+          "exact_source_slice": "Throwable throwable",
+          "id": "parameter:fba5659be9a9a12be3718f6d2f8935b716fb8e7acad3f69e9c4ca026a590d070",
+          "implicit": false,
+          "kind": "PARAMETER",
+          "lexical_role": "PARAMETER",
+          "modifiers": [],
+          "name": "throwable",
+          "name_span": {
+            "end_original_byte": 730,
+            "end_position": {
+              "column": 64,
+              "line": 27
+            },
+            "end_utf8_byte": 730,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 721,
+            "start_position": {
+              "column": 55,
+              "line": 27
+            },
+            "start_utf8_byte": 721
+          },
+          "owner_id": "exec:ad97c5fdd6360090073f26d87fd240de7df9ecc61651e5da7a1bb5a48118bb25",
+          "requirement_refs": [
+            "JPR-ENT-002",
+            "JPR-ENT-003",
+            "JPR-LEX-001",
+            "JPR-LEX-002"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:parameter|file=198:m2m-id-v1|kind=4:file|path=90:monolith/src/main/java/org/jboss/examples/ticketmonster/model/SeatAllocationException.java|root=69:root:ea384d28f8c2fc765a79c616ea05169830f282d8c7b9d11259244fad7651f393|kind=9:PARAMETER|name=9:throwable|ordinal=1:1|owner=69:exec:ad97c5fdd6360090073f26d87fd240de7df9ecc61651e5da7a1bb5a48118bb25|span=7:711:730",
+          "source_order_ordinal": 1,
+          "visibility": "PACKAGE_PRIVATE"
+        }
+      ],
+      "generated_source_provenance": {
+        "annotation_processor_execution": false,
+        "completeness_state": "INCOMPLETE_PROCESSORS_DECLARED_NOT_EXECUTED",
+        "contract_version": "java-generated-source-provenance-v1",
+        "diagnostic_code": "M2M-GENERATED-SOURCE-GAP",
+        "expected_unmaterialized_generated_member_count": 0,
+        "expected_unmaterialized_targets": [],
+        "generated_java_admission_policy": "NO_GENERATED_JAVA_ADMITTED",
+        "generated_source_roots": [
+          "target/generated-sources/annotations"
+        ],
+        "observed_generated_java_count": 0,
+        "observed_generated_java_paths": [],
+        "processor_artifacts": [
+          {
+            "artifact_origin": "org.hibernate:hibernate-jpamodelgen:jar:5.0.14.Final-redhat-1@sha256:f2480d69cbd42976825cadb8d8df1b0c1fe414c1cff561171a595d3da340282b",
+            "processor_classes": [
+              "org.hibernate.jpamodelgen.JPAMetaModelEntityProcessor"
+            ]
+          }
+        ],
+        "provenance_sha256": "8de69a25b8c4268554289146d41fe38567ce69f44436fd7d33af93b7f7d03747"
+      },
+      "invocation_details": [
+        {
+          "base_invocation_site_id": "site:70b98a6bf8e45f28ad03d738f3dedd9e866a36ecc4b53969fbe91df970913e50",
+          "exact_kind": "EXPLICIT_CONSTRUCTOR_INVOCATION",
+          "id": "extension:2d79de2ac82ce735fb365d44d6ac97eaec54aef7ef5befe6bde197ed862f9116",
+          "requirement_refs": [
+            "JPR-LEX-001",
+            "JPR-REL-002",
+            "JPR-REL-004"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:extension|base-site=69:site:70b98a6bf8e45f28ad03d738f3dedd9e866a36ecc4b53969fbe91df970913e50|exact-kind=31:EXPLICIT_CONSTRUCTOR_INVOCATION|extension=34:java-static-semantics-extension-v1"
+        },
+        {
+          "base_invocation_site_id": "site:d971dc8c260ffb6610ec8f362373c6d213ad905c78042e4e7a57a2a46cb9c18a",
+          "exact_kind": "EXPLICIT_CONSTRUCTOR_INVOCATION",
+          "id": "extension:35bb112cbcd922f30d9ae022aae0b7eb2fc32f9b465c79746e86c3f88d04fad7",
+          "requirement_refs": [
+            "JPR-LEX-001",
+            "JPR-REL-002",
+            "JPR-REL-004"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:extension|base-site=69:site:d971dc8c260ffb6610ec8f362373c6d213ad905c78042e4e7a57a2a46cb9c18a|exact-kind=31:EXPLICIT_CONSTRUCTOR_INVOCATION|extension=34:java-static-semantics-extension-v1"
+        },
+        {
+          "base_invocation_site_id": "site:4ec57100901ecd02a87041e9432ae97f3baf2f1c30a33207236594d79db9c17d",
+          "exact_kind": "EXPLICIT_CONSTRUCTOR_INVOCATION",
+          "id": "extension:8ff9236cca32ff60322a75e4eda94a048f1f7d6d1770c530049fc483c1387e24",
+          "requirement_refs": [
+            "JPR-LEX-001",
+            "JPR-REL-002",
+            "JPR-REL-004"
+          ],
+          "semantic_key": "m2m-id-v1|kind=9:extension|base-site=69:site:4ec57100901ecd02a87041e9432ae97f3baf2f1c30a33207236594d79db9c17d|exact-kind=31:EXPLICIT_CONSTRUCTOR_INVOCATION|extension=34:java-static-semantics-extension-v1"
+        }
+      ],
+      "native_candidate_universe": [
+        {
+          "candidate_sha256": "3623fe7c9273f2287d5830622895dcc8317e33f20ff12d5ea4638b9864640389",
+          "family": "declaration.EXECUTABLE_DETAIL"
+        },
+        {
+          "candidate_sha256": "59d485df4fc9524d28768e04b7d5fafbb03e67c89ee600fdab6f1d1c0a5c628b",
+          "family": "declaration.EXECUTABLE_DETAIL"
+        },
+        {
+          "candidate_sha256": "a6da4b0337d43232c1babbd5d89d9a3ef924f2d82582465de2aa421f572a5b4a",
+          "family": "declaration.EXECUTABLE_DETAIL"
+        },
+        {
+          "candidate_sha256": "b46efb708ea1da10c1392fcec9c51a510dbffd017f29c50530794b7683313eaa",
+          "family": "declaration.EXECUTABLE_DETAIL"
+        },
+        {
+          "candidate_sha256": "e468dd0cde4c5ace22174ac996081ed387f4e70224132b400c15709822894b77",
+          "family": "declaration.PACKAGE"
+        },
+        {
+          "candidate_sha256": "2729f4e80c9ed5b4d2c804e1db749883472c9d547744a441a55ae20a7990b0b8",
+          "family": "declaration.PARAMETER"
+        },
+        {
+          "candidate_sha256": "520f78c114e5a5fe1ab6537b00069e1b447e39d76068e694401099b2c2dc4fac",
+          "family": "declaration.PARAMETER"
+        },
+        {
+          "candidate_sha256": "886084c07fcf22556543f27a3368f36ed19a29bfd27d30ddc10c9e99b92417dc",
+          "family": "declaration.PARAMETER"
+        },
+        {
+          "candidate_sha256": "c012c3cd73472a88eb7c3e97c5d384744dc143dd1f209e3071bf4a53c7928af9",
+          "family": "declaration.PARAMETER"
+        },
+        {
+          "candidate_sha256": "2d7fca114a5435cf2a9a1c338dad825d75aed393a04d060c05257e8fb1a09f59",
+          "family": "declaration.TYPE_DETAIL"
+        },
+        {
+          "candidate_sha256": "2e880f1c5b4cf7d4300fb8496c788751d77000c4a89d3760f82d838ff2b77ab1",
+          "family": "invocation.detail"
+        },
+        {
+          "candidate_sha256": "31370d801b269ae2d980c161d2ca0c1852130b1c8dc635bb2a97932cfcd4bb2d",
+          "family": "invocation.detail"
+        },
+        {
+          "candidate_sha256": "5f6797043ae14862fb23e0f63e3d437223e1065503004632dd8173d88013cea9",
+          "family": "invocation.detail"
+        },
+        {
+          "candidate_sha256": "40b7b806ce91faf0d78e754347d7edb0789a64f30c88fe9f5e6f5b61ee31f793",
+          "family": "relation.EXTENDS"
+        },
+        {
+          "candidate_sha256": "140fc7e56423865f7126b76aebac5bedc001513664c0c27d5dd5ee5dcb22f321",
+          "family": "relation.PARAMETER_TYPE"
+        },
+        {
+          "candidate_sha256": "3dc78ff46627d5c378337acaa8a45ce7046e128998f4a4d57573ce74a5d33ae5",
+          "family": "relation.PARAMETER_TYPE"
+        },
+        {
+          "candidate_sha256": "417139aa2f4505839c0ea6ab71677ddd31f482768c5d877c4011e9e0bcd93184",
+          "family": "relation.PARAMETER_TYPE"
+        },
+        {
+          "candidate_sha256": "b040bb010efc6ce3ba0c134b6b214a1240fbe2f85518633528beb06a676a5ea9",
+          "family": "relation.PARAMETER_TYPE"
+        }
+      ],
+      "profile_id": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1",
+      "requirement_refs": [
+        "JPR-ANN-001",
+        "JPR-COV-001",
+        "JPR-ENT-002",
+        "JPR-ENT-003",
+        "JPR-LEX-001",
+        "JPR-LEX-002",
+        "JPR-REL-002",
+        "JPR-REL-004",
+        "JPR-REP-001",
+        "JPR-REP-002",
+        "JPR-RES-001",
+        "JPR-RES-002"
+      ],
+      "schema_version": "java-static-semantics-extension-v1",
+      "source_file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+      "structural_relations": [
+        {
+          "diagnostic_ids": [],
+          "exact_source_slice": "String",
+          "id": "relation:0a9f7c3cee1bc4b687a0c765c60bc8abfccf7e3f2f6c1dbd5674f048d63331b1",
+          "kind": "PARAMETER_TYPE",
+          "requested_target": "String",
+          "requirement_refs": [
+            "JPR-REL-004",
+            "JPR-RES-001",
+            "JPR-RES-002"
+          ],
+          "resolution_status": "RESOLVED_EXTERNAL",
+          "resolved_target": "external:78f571a53c637dfb2cdecac90539021eb196defc0f4a74e7bd43efb2ae25a35f|java.lang.String|origin=java-se-api:8@sha256:c7340b776ac309104fbbded0e67eb2744ddc1a180a817818c1f0aa86bcf5fdc7",
+          "semantic_key": "m2m-id-v1|kind=8:relation|extension=34:java-static-semantics-extension-v1|kind=14:PARAMETER_TYPE|requested=6:String|source=74:parameter:f2044ca55ae43caa24e6bb699b994d342058b09d262f08d3911dd0806001860e|span=7:701:707",
+          "source_declaration_id": "parameter:f2044ca55ae43caa24e6bb699b994d342058b09d262f08d3911dd0806001860e",
+          "span": {
+            "end_original_byte": 707,
+            "end_position": {
+              "column": 41,
+              "line": 27
+            },
+            "end_utf8_byte": 707,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 701,
+            "start_position": {
+              "column": 35,
+              "line": 27
+            },
+            "start_utf8_byte": 701
+          },
+          "terminal": "EXTERNAL_TERMINAL"
+        },
+        {
+          "diagnostic_ids": [],
+          "exact_source_slice": "String",
+          "id": "relation:22e3dfe947baa32047a6f3ea7edbec22b6eacbf8a0542701043e9f33a3545d4a",
+          "kind": "PARAMETER_TYPE",
+          "requested_target": "String",
+          "requirement_refs": [
+            "JPR-REL-004",
+            "JPR-RES-001",
+            "JPR-RES-002"
+          ],
+          "resolution_status": "RESOLVED_EXTERNAL",
+          "resolved_target": "external:78f571a53c637dfb2cdecac90539021eb196defc0f4a74e7bd43efb2ae25a35f|java.lang.String|origin=java-se-api:8@sha256:c7340b776ac309104fbbded0e67eb2744ddc1a180a817818c1f0aa86bcf5fdc7",
+          "semantic_key": "m2m-id-v1|kind=8:relation|extension=34:java-static-semantics-extension-v1|kind=14:PARAMETER_TYPE|requested=6:String|source=74:parameter:aca7a147d0ca3cb13976c1e4c71141b3aa6d78fe36a6615a5edaa178b934021a|span=7:625:631",
+          "source_declaration_id": "parameter:aca7a147d0ca3cb13976c1e4c71141b3aa6d78fe36a6615a5edaa178b934021a",
+          "span": {
+            "end_original_byte": 631,
+            "end_position": {
+              "column": 41,
+              "line": 23
+            },
+            "end_utf8_byte": 631,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 625,
+            "start_position": {
+              "column": 35,
+              "line": 23
+            },
+            "start_utf8_byte": 625
+          },
+          "terminal": "EXTERNAL_TERMINAL"
+        },
+        {
+          "diagnostic_ids": [],
+          "exact_source_slice": "Throwable",
+          "id": "relation:3a4c9f6147c10218f4d50c886bbeee85fb78a4d168a89543934473be1cd9b07e",
+          "kind": "PARAMETER_TYPE",
+          "requested_target": "Throwable",
+          "requirement_refs": [
+            "JPR-REL-004",
+            "JPR-RES-001",
+            "JPR-RES-002"
+          ],
+          "resolution_status": "RESOLVED_EXTERNAL",
+          "resolved_target": "external:6f6a68ecf8a99ee755d902ba709e59dae37d7932d882109aeccd0254b738df9c|java.lang.Throwable|origin=java-se-api:8@sha256:c7340b776ac309104fbbded0e67eb2744ddc1a180a817818c1f0aa86bcf5fdc7",
+          "semantic_key": "m2m-id-v1|kind=8:relation|extension=34:java-static-semantics-extension-v1|kind=14:PARAMETER_TYPE|requested=9:Throwable|source=74:parameter:7ce65b2b803721f64cc793bacfa243cc0bafc6f2deedfe6fe0122316c342c63e|span=7:809:818",
+          "source_declaration_id": "parameter:7ce65b2b803721f64cc793bacfa243cc0bafc6f2deedfe6fe0122316c342c63e",
+          "span": {
+            "end_original_byte": 818,
+            "end_position": {
+              "column": 44,
+              "line": 31
+            },
+            "end_utf8_byte": 818,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 809,
+            "start_position": {
+              "column": 35,
+              "line": 31
+            },
+            "start_utf8_byte": 809
+          },
+          "terminal": "EXTERNAL_TERMINAL"
+        },
+        {
+          "diagnostic_ids": [],
+          "exact_source_slice": "RuntimeException",
+          "id": "relation:8823c92fcac02971c7c27cac677997e820bd5752c50297596a1d2624f92e9e43",
+          "kind": "EXTENDS",
+          "requested_target": "RuntimeException",
+          "requirement_refs": [
+            "JPR-REL-004",
+            "JPR-RES-001",
+            "JPR-RES-002"
+          ],
+          "resolution_status": "RESOLVED_EXTERNAL",
+          "resolved_target": "external:c196074c300bb68f2ef15dc5b7468f6fdeb5950c1b4fa28be1e29f32a01b3ee8|java.lang.RuntimeException|origin=java-se-api:8@sha256:c7340b776ac309104fbbded0e67eb2744ddc1a180a817818c1f0aa86bcf5fdc7",
+          "semantic_key": "m2m-id-v1|kind=8:relation|extension=34:java-static-semantics-extension-v1|kind=7:EXTENDS|requested=16:RuntimeException|source=69:type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c|span=7:519:535",
+          "source_declaration_id": "type:33d0a0fbd9596e55dbfaa7835af1f33eae2ed29fe57be1895cd08a8a89b5d17c",
+          "span": {
+            "end_original_byte": 535,
+            "end_position": {
+              "column": 61,
+              "line": 18
+            },
+            "end_utf8_byte": 535,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 519,
+            "start_position": {
+              "column": 45,
+              "line": 18
+            },
+            "start_utf8_byte": 519
+          },
+          "terminal": "EXTERNAL_TERMINAL"
+        },
+        {
+          "diagnostic_ids": [],
+          "exact_source_slice": "Throwable",
+          "id": "relation:a98e00f3d5a4ac95a05c87e77e6befe84bccb82b4cfb4b817c54982915894bad",
+          "kind": "PARAMETER_TYPE",
+          "requested_target": "Throwable",
+          "requirement_refs": [
+            "JPR-REL-004",
+            "JPR-RES-001",
+            "JPR-RES-002"
+          ],
+          "resolution_status": "RESOLVED_EXTERNAL",
+          "resolved_target": "external:6f6a68ecf8a99ee755d902ba709e59dae37d7932d882109aeccd0254b738df9c|java.lang.Throwable|origin=java-se-api:8@sha256:c7340b776ac309104fbbded0e67eb2744ddc1a180a817818c1f0aa86bcf5fdc7",
+          "semantic_key": "m2m-id-v1|kind=8:relation|extension=34:java-static-semantics-extension-v1|kind=14:PARAMETER_TYPE|requested=9:Throwable|source=74:parameter:fba5659be9a9a12be3718f6d2f8935b716fb8e7acad3f69e9c4ca026a590d070|span=7:711:720",
+          "source_declaration_id": "parameter:fba5659be9a9a12be3718f6d2f8935b716fb8e7acad3f69e9c4ca026a590d070",
+          "span": {
+            "end_original_byte": 720,
+            "end_position": {
+              "column": 54,
+              "line": 27
+            },
+            "end_utf8_byte": 720,
+            "file_id": "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1",
+            "start_original_byte": 711,
+            "start_position": {
+              "column": 45,
+              "line": 27
+            },
+            "start_utf8_byte": 711
+          },
+          "terminal": "EXTERNAL_TERMINAL"
+        }
+      ]
+    },
+    "profile_id": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1",
+    "provenance": "ECLIPSE_JDT_AST_BINDING",
+    "required_semantics": true,
+    "requirement_refs": [
+      "JPR-REP-001",
+      "JPR-REP-002"
+    ],
+    "subjects": [
+      "file:07e441d7a711ea12307846f3760c07f6c64a80142225f27067e443de3b6308e1"
+    ],
+    "version": "1.0.0"
+  }
+}

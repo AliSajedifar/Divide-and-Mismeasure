@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/transformation-manifest-v3.schema.json",
+  "title": "Adapter transformation manifest v3",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "scientific_profile_id", "adapter_id", "treatment_id", "subject_id", "semantic_reparse", "source_materialization", "method_native_preprocessing", "operations", "artifacts"],
+  "properties": {
+    "schema_version": {"const": "m2m-adapter-transformation-manifest-v3"},
+    "scientific_profile_id": {"const": "M2M_ADAPTER_PREINTEGRATION_V3"},
+    "adapter_id": {"type": "string"}, "treatment_id": {"type": "string"}, "subject_id": {"type": "string"},
+    "semantic_reparse": {"const": "PROHIBITED_NOT_PERFORMED"}, "source_materialization": {"enum": ["NOT_USED", "GOVERNED"]},
+    "method_native_preprocessing": {"enum": ["NOT_PERFORMED", "RUNNER_PERMITTED"]},
+    "operations": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["operation_id", "kind", "input_families", "rule", "output"], "properties": {"operation_id": {"type": "string"}, "kind": {"type": "string"}, "input_families": {"type": "array", "items": {"type": "string"}}, "rule": {"type": "string"}, "output": {"type": "string"}}}},
+    "artifacts": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["path", "role", "sha256", "bytes"], "properties": {"path": {"type": "string"}, "role": {"type": "string"}, "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "bytes": {"type": "integer", "minimum": 0}}}}
+  }
+}

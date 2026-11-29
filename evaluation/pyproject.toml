@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mono2micro-eval"
+version = "0.6.0+public.1"
+description = "External saved-output evaluation under explicit Mono2Micro hard and native-cover profiles"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = []
+
+[project.optional-dependencies]
+dual-view = ["numpy>=1.24"]
+
+[project.scripts]
+mono2micro-eval = "mono2micro_eval.cli:main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE.md", "licenses/*.txt"]
+
+[tool.setuptools.packages.find]
+include = ["mono2micro_eval*"]
+
+[tool.setuptools.package-data]
+mono2micro_eval = ["profiles/*.json"]

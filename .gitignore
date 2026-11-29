@@ -1,0 +1,35 @@
+# Local environments, builds, credentials and generated work.
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+*.whl
+.env
+.env.*
+*.pem
+*.key
+*.safetensors
+*.pt
+*.pth
+/runs/
+
+# Former bundled paths. Use the external bindings documented in the method guides.
+/adapter/src/m2m_adapters/assets/stopwords-en-nltk-3.9.1.txt
+/methods/mo2om/Mo2oM.py
+/methods/mo2om/EvaluationMeasures.py
+/methods/mo2om/Mo2oM/
+/methods/mo2om/HDBSCAN/
+/methods/data-centric/ClassLabel.py
+/methods/data-centric/ClusteringDatabase.py
+/methods/data-centric/ClusteringSourceCode.py
+/methods/data-centric/Louvain.py
+/methods/data-centric/comparaison.py
+/methods/data-centric/methodCalls.py
+/methods/data-centric/serialization.py
+/methods/data-centric/Bert/
+/methods/data-centric/sourceCodeParser/

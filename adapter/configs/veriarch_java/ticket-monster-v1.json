@@ -1,0 +1,33 @@
+{
+  "schema": "veriarch-java-subject-profile-v1",
+  "subject_id": "ticket-monster",
+  "repository": "https://github.com/ticket-monster-msa/monolith",
+  "commit": "343e998d193e09d7a9366a10d4332ea80f6c66a5",
+  "tree": "4f5800040eff848cf28f506e0f4f819638aa09d5",
+  "source_root": "monolith/src/main/java",
+  "execution_id": "execution:ticket-monster-final-r10-1",
+  "producer": {
+    "commit": "4237f8b8a9e66555856f71f6597d8d8da07df40a",
+    "tree": "22f5bebaadf8297b4e23ea429a23bc194e5bc212",
+    "runtime_artifact_set_sha256": "d8d71b34ff684971041980508cdd8e484353d0da31cdc9ae77f8332c8bd3e9ec"
+  },
+  "canonical_bundle_sha256": "fe773654e2b824230fb1fff2d74e508e5bb7303a9dcf2b84dca4b336ddee1c5f",
+  "java_extension_sha256": "c9166e400d48b811d4b41dd847bb2bd0aca825e226ba8113182a10285ac2ab13",
+  "universe_mode": "COMMON_IDENTITY_REFERENCE",
+  "expected_counts": {"files": 83, "types": 83, "atoms": 78},
+  "card_utf8_byte_limit": 512,
+  "technical_placeholder_service_ids": ["TECHNICAL_ONLY_1", "TECHNICAL_ONLY_2", "TECHNICAL_ONLY_3", "TECHNICAL_ONLY_4", "TECHNICAL_ONLY_5", "TECHNICAL_ONLY_6"],
+  "future_profile": {
+    "focus_components": 6,
+    "rounds": 15,
+    "generation_starts": 45,
+    "movements": 15,
+    "domain_rule": "max(220,41*(k-1))",
+    "domain_floor": 220,
+    "domain_per_destination": 41,
+    "minimum_service_mass": 1,
+    "maximum_mass_denominator": 2,
+    "native_fresh_campaign": "veriarch-six-uniform-fqn-p0-seed1730-r2-final-v1",
+    "status": "FUTURE_PROFILE_METADATA_ONLY_NO_EXECUTION"
+  }
+}

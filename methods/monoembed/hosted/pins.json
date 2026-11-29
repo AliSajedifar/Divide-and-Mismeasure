@@ -1,0 +1,127 @@
+{
+  "schema": "monoembed-executed-model-composition-v1",
+  "base": {
+    "id": "meta-llama/Meta-Llama-3-8B-Instruct",
+    "revision": "8afb486c1db24fe5011ec46dfbe5b5dccdb575c2",
+    "checkpoint_bytes": 16060556376,
+    "weight_files": [
+      {
+        "rfilename": "model-00001-of-00004.safetensors",
+        "blobId": "69e1a8787496ffc0b3818d23d11036ef12e9eb8d",
+        "size": 4976698672,
+        "lfs": {
+          "sha256": "d8cf9c4d0dd972e1a2131bfe656235ee98221679711a3beef6d46dadf0f20b5c",
+          "size": 4976698672,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "model-00002-of-00004.safetensors",
+        "blobId": "3a8b51f9a991e3118837b93445a3f4647125a085",
+        "size": 4999802720,
+        "lfs": {
+          "sha256": "8d4782b4a69ef03845159ce1a15e272aadaaf134dc138d68f616098e8531729c",
+          "size": 4999802720,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "model-00003-of-00004.safetensors",
+        "blobId": "706b3a174d9f0de9aec8b81231e32f349bfe4fe0",
+        "size": 4915916176,
+        "lfs": {
+          "sha256": "3acdd690e65c24f42a24581b8467af98bd3ca357444580f8012aacd2bd607921",
+          "size": 4915916176,
+          "pointerSize": 135
+        }
+      },
+      {
+        "rfilename": "model-00004-of-00004.safetensors",
+        "blobId": "280b9208b3412064a64594f4449cf89dfa014353",
+        "size": 1168138808,
+        "lfs": {
+          "sha256": "67e9ad31c8c32abf3a55ee7fc7217b3ecb35fd3c74d98a5bd233e0e4d6964f46",
+          "size": 1168138808,
+          "pointerSize": 135
+        }
+      }
+    ]
+  },
+  "mntp": {
+    "id": "McGill-NLP/LLM2Vec-Meta-Llama-3-8B-Instruct-mntp",
+    "revision": "31474e395ada192e8ed1586db6be79fb3b70c9c0",
+    "composition": "MNTP adapter plus referenced Llama base; this snapshot is not a full base checkpoint",
+    "adapter_weight": {
+      "rfilename": "adapter_model.safetensors",
+      "blobId": "db9637a24274d0eed0d6f272a178437c6d1cb943",
+      "size": 167829552,
+      "lfs": {
+        "sha256": "de9c8736618a13173c6a1623cdef1b75e86c69317f1073ae82cd516ac36a632d",
+        "size": 167829552,
+        "pointerSize": 134
+      }
+    }
+  },
+  "monoembed_340k": {
+    "relative_path": "data/models/ME-llm2vec/340K",
+    "file_identities": [
+      {
+        "path": "data/models/ME-llm2vec/340K/adapter_config.json",
+        "bytes": 831,
+        "sha256": "a286ede3776c07b0410a7f066338c50346e8ae90e23d7c989bd135c7cbe58efe"
+      },
+      {
+        "path": "data/models/ME-llm2vec/340K/adapter_model.safetensors",
+        "bytes": 83943504,
+        "sha256": "5c33f84175ee2cbafc4f0917f3c7fbecef7175d68772be8333e55ad60889ae14"
+      },
+      {
+        "path": "data/models/ME-llm2vec/340K/llm2vec_config.json",
+        "bytes": 110,
+        "sha256": "0411696359fdaca95d479c681273f1685e609f088bae576059f6b28fcede83fe"
+      },
+      {
+        "path": "data/models/ME-llm2vec/340K/model_args.json",
+        "bytes": 4527,
+        "sha256": "bd72d360d211079b76a5291d46dc732840813eba10728a6280b0b2b8a50693d5"
+      },
+      {
+        "path": "data/models/ME-llm2vec/340K/special_tokens_map.json",
+        "bytes": 325,
+        "sha256": "1b1835caa5b4d70acaa210fa222b0036f1882f9525c4660fd4810fb3e1e40ff8"
+      },
+      {
+        "path": "data/models/ME-llm2vec/340K/tokenizer.json",
+        "bytes": 9085960,
+        "sha256": "dbaf1875ce6a237bac89dea1da6873313ce61d83f726f2bdd6f7e9e8099b3e98"
+      },
+      {
+        "path": "data/models/ME-llm2vec/340K/tokenizer_config.json",
+        "bytes": 51006,
+        "sha256": "cdaab4a243135459480bf2f80139e65da594efe9486bf1171b457561856f44c1"
+      }
+    ]
+  },
+  "native_library": "llm2vec==0.1.8",
+  "inference": {
+    "batch_size": 1,
+    "model_dtype": "bfloat16",
+    "pooling": "mean",
+    "max_length": 512,
+    "doc_max_length": 400,
+    "skip_instruction": true,
+    "instruction": "Given the source code, retrieve the bounded contexts; ",
+    "bidirectional": true,
+    "quantization": false
+  },
+  "clustering": {
+    "algorithm": "AffinityPropagation",
+    "scaling": true,
+    "scaling_axis": 0,
+    "damping": 0.8,
+    "imposed_k": null,
+    "calls": 1,
+    "seed_search": false,
+    "random_state": "requested repeat_id in 0..4"
+  }
+}

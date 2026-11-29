@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/hierdec-input.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["approach", "granularity", "structural", "semantic", "clustering"],
+  "properties": {
+    "approach": {"const": "hierDec"}, "granularity": {"const": "class"},
+    "structural": {"type": "object", "additionalProperties": false, "required": ["features_path", "atoms_path", "similarity"], "properties": {"features_path": {"const": "structural/class_calls.npy"}, "atoms_path": {"const": "structural/class_names.json"}, "similarity": {"const": "call"}}},
+    "semantic": {"type": "object", "additionalProperties": false, "required": ["features_path", "atoms_path", "aggregation"], "properties": {"features_path": {"const": "semantic/class_tfidf.npy"}, "atoms_path": {"const": "semantic/class_names.json"}, "aggregation": {"type": "string"}}},
+    "clustering": {"type": "object", "additionalProperties": false, "required": ["atoms"], "properties": {"atoms": {"type": "array", "items": {"type": "string"}}}}
+  }
+}
+

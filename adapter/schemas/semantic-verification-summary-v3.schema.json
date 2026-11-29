@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/semantic-verification-summary-v3.schema.json",
+  "title": "Current campaign semantic verification summary",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "scientific_profile_id",
+    "campaign_id",
+    "verification_level",
+    "cell_count",
+    "passed_count",
+    "requires_input_root_count",
+    "failed_count",
+    "cells"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "m2m-adapter-semantic-verification-summary-v3"
+    },
+    "scientific_profile_id": {
+      "const": "M2M_ADAPTER_PREINTEGRATION_V3"
+    },
+    "campaign_id": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "verification_level": {
+      "enum": [
+        "FULL_SEMANTIC_VERIFICATION_PASSED",
+        "FULL_SEMANTIC_VERIFICATION_REQUIRES_INPUT_ROOT"
+      ]
+    },
+    "cell_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "passed_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "requires_input_root_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "failed_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "cells": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "method",
+          "subject_id",
+          "run_id",
+          "verification_level",
+          "scientific_checksum",
+          "package_checksum",
+          "semantic_evidence_sha256",
+          "requirement_status_sha256",
+          "requirement_inventory_count"
+        ],
+        "properties": {
+          "method": {
+            "type": "string"
+          },
+          "subject_id": {
+            "type": "string"
+          },
+          "run_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "verification_level": {
+            "enum": [
+              "FULL_SEMANTIC_VERIFICATION_PASSED",
+              "FULL_SEMANTIC_VERIFICATION_REQUIRES_INPUT_ROOT"
+            ]
+          },
+          "scientific_checksum": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "package_checksum": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "semantic_evidence_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "requirement_status_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "requirement_inventory_count": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    }
+  }
+}

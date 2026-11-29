@@ -1,0 +1,47 @@
+{
+  "54c8437659ed3924a7cdf80e2513a84f0b43a10870711a95e9b0f265cd97c0b1": {
+    "method": "data-centric",
+    "treatment": "PY046_DCP_DECLARED_SCHEMA_ENDPOINTS_V1",
+    "policy_sha256": "59f503fb466122ee47a29ff6e047b58ca6dc13348c97e282e45a97bb9d35a702"
+  },
+  "027efc321533cc0bdf4fec5e3b4539d63d9943b8e87a9fa4e788d8985a902ff1": {
+    "method": "data-centric",
+    "treatment": "PY046_DCP_DECLARED_SCHEMA_ENDPOINTS_V1",
+    "policy_sha256": "59f503fb466122ee47a29ff6e047b58ca6dc13348c97e282e45a97bb9d35a702"
+  },
+  "6bd4d17bf192f195da69093fd6e913e505fa18ed2ab3e2ae87b9ccb67390001b": {
+    "method": "data-centric",
+    "treatment": "PY046_DCP_DECLARED_SCHEMA_ENDPOINTS_V1",
+    "policy_sha256": "59f503fb466122ee47a29ff6e047b58ca6dc13348c97e282e45a97bb9d35a702"
+  },
+  "dcbcf002147689bc7776745e5fc3a2415a2a989325739ad61b76405913e9f62f": {
+    "method": "hierdec",
+    "treatment": "PY046_HIERDEC_MODULE_STATIC_V1",
+    "policy_sha256": "59f503fb466122ee47a29ff6e047b58ca6dc13348c97e282e45a97bb9d35a702"
+  },
+  "ffa08fcb6411fe3657ba2ab2a55dc95c98f7f192e6791fb9fa22eef40652b8f2": {
+    "method": "magnet",
+    "treatment": "PY046_MAGNET_EXECUTABLE_STATIC_ABLATION_V1",
+    "policy_sha256": "59f503fb466122ee47a29ff6e047b58ca6dc13348c97e282e45a97bb9d35a702"
+  },
+  "55382ae3d8ebdb9e4b94e39719d97851d98dab457cf30afdee5c7e63aeb06601": {
+    "method": "mo2om",
+    "treatment": "PY046_MO2OM_MODULE_DOCUMENT_CALL_BRIDGE_V1",
+    "policy_sha256": "59f503fb466122ee47a29ff6e047b58ca6dc13348c97e282e45a97bb9d35a702"
+  },
+  "2168df3a104b2f7a2eaa4f64dc37c896ad8ace7f89bd57d2d27303e78dde3385": {
+    "method": "monoembed",
+    "treatment": "PY046_MONOEMBED_MODULE_FULLSOURCE_V1",
+    "policy_sha256": "59f503fb466122ee47a29ff6e047b58ca6dc13348c97e282e45a97bb9d35a702"
+  },
+  "3d4a133a29076448a6dccacb0ce4cd1f6ca625fd44918bc9a29b69cc77c5a2b5": {
+    "method": "msextractor",
+    "treatment": "PY046_MSEX_MODULE_STATIC_V1",
+    "policy_sha256": "59f503fb466122ee47a29ff6e047b58ca6dc13348c97e282e45a97bb9d35a702"
+  },
+  "3b1c96fa53d3e7752d185be4b415368fd45f1db8b9b12e301537eededfa529c6": {
+    "method": "rldec",
+    "treatment": "PY046_RLDEC_MODULE_CBI_V1",
+    "policy_sha256": "59f503fb466122ee47a29ff6e047b58ca6dc13348c97e282e45a97bb9d35a702"
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "condition": "Final175 selected settings by method. Formulas apply to the bound subject population. Descriptive scientific profile.",
+  "methods": {
+    "data-centric": {
+      "database_K": 3,
+      "linkage": "ward",
+      "source_KMeans": {
+        "random_state": "77+repeat_id",
+        "n_init": 30,
+        "max_iter": 300
+      },
+      "louvain_seed": "repeat_id",
+      "resolution_start": 1.0,
+      "resolution_step": -0.1,
+      "expected_trials": 11,
+      "minimum_groups": 3,
+      "maximum_groups": "Actual native elbow; no fallback",
+      "unit_kind": "TYPE"
+    },
+    "hierdec": {
+      "epsilons": [
+        0.65
+      ],
+      "epsilon_step": 0.05,
+      "min_samples": 2,
+      "strategy": "alternating_epsilon",
+      "include_outliers": false,
+      "semantic_aggregation": "mean",
+      "weights": null,
+      "approach": "static hierDec",
+      "seed": null,
+      "ordered_run": true
+    },
+    "magnet": {
+      "epochs_per_candidate": 1000,
+      "architecture": [
+        64
+      ],
+      "collapse_regularization": 1,
+      "dropout_rate": 0,
+      "learning_rate": 0.001,
+      "selector": "MAGNET_SMQ_CMQ_SELECTOR_ABLATION_V18_1",
+      "candidate_seed": "1000*repeat_id+K",
+      "fixed_word2vec": {
+        "seed": 0,
+        "workers": 1,
+        "vector_size": 100,
+        "window": 5,
+        "min_count": 1,
+        "sg": 0,
+        "epochs": 5
+      },
+      "candidate_range": "range(2,min(21,distinct_admitted_owners//2))"
+    },
+    "mo2om": {
+      "master_seed": "repeat_id",
+      "training_seed_boundary": "After representation and all import resets, before semantic NOCD initialization",
+      "alpha": 0.8,
+      "tau": 0.2,
+      "branch_order": [
+        "semantic",
+        "structural"
+      ],
+      "max_epochs_inclusive": 500,
+      "hidden_sizes": [
+        128
+      ],
+      "dropout": 0.5,
+      "batch_normalization": true,
+      "learning_rate": 0.001,
+      "explicit_l2": 0.01,
+      "sample_size": 20000,
+      "mode_rule": "native_exit_dependent",
+      "sampling_workers": 2,
+      "K": "max(2,floor(sqrt(N)+0.5))",
+      "representation_seed": 42,
+      "sampler_seed": 42
+    },
+    "msextractor": {
+      "invocation": {
+        "max_n_clusters": "max(2,floor(sqrt(N)+0.5))",
+        "ngen": 2000,
+        "pop_size": 100,
+        "cx_pb": 0.3,
+        "mut_pb": 0.5,
+        "att_mut_pb": 0.09,
+        "seed": "repeat_id",
+        "verbose": true,
+        "calculate_stats": true,
+        "parser_type": "local"
+      },
+      "native_unit_kind": "TYPE",
+      "native_api_axis_label": "class",
+      "alpha": 0.5,
+      "fitness_version": 4,
+      "weights": [
+        1,
+        -1,
+        -1
+      ],
+      "min_class_per_cluster": 2,
+      "workers": 4,
+      "visibility": "Native all-ones default; not measured language visibility"
+    },
+    "rldec": {
+      "seed": "repeat_id",
+      "samples": 20000,
+      "optimizer_updates": 19000,
+      "final_greedy_episodes": 1,
+      "retention": "10k and final",
+      "trainer": {
+        "num_workers": 0,
+        "num_envs_per_worker": 1,
+        "rollout_fragment_length": 1,
+        "training_intensity": null,
+        "train_batch_size": 512,
+        "n_step": 1,
+        "double_q": true,
+        "dueling": true,
+        "gamma": 0.99,
+        "target_network_update_freq": 500,
+        "tau": 1.0,
+        "num_steps_sampled_before_learning_starts": 1000,
+        "lr": 0.0004370861069626262,
+        "adam_epsilon": 1e-08,
+        "grad_clip": 40.0,
+        "seed": "repeat_id",
+        "num_gpus": 1,
+        "store_buffer_in_checkpoints": true,
+        "_enable_new_api_stack": false,
+        "framework": "torch",
+        "num_atoms": 1,
+        "noisy": false,
+        "count_steps_by": "env_steps",
+        "batch_mode": "truncate_episodes",
+        "min_sample_timesteps_per_iteration": 1000,
+        "min_time_s_per_iteration": 0
+      },
+      "model": {
+        "fcnet_hiddens": [
+          256,
+          512,
+          1024,
+          1024,
+          512,
+          256
+        ],
+        "fcnet_activation": "tanh",
+        "hiddens": [
+          256
+        ]
+      }
+    },
+    "monoembed": {
+      "inference": {
+        "batch_size": 1,
+        "model_dtype": "bfloat16",
+        "pooling": "mean",
+        "max_length": 512,
+        "doc_max_length": 400,
+        "skip_instruction": true,
+        "instruction": "Given the source code, retrieve the bounded contexts; ",
+        "bidirectional": true,
+        "quantization": false
+      },
+      "ap": {
+        "affinity": "euclidean",
+        "convergence_iter": 15,
+        "copy": true,
+        "damping": 0.8,
+        "max_iter": 200,
+        "preference": null,
+        "verbose": false
+      },
+      "random_state": "repeat_id",
+      "representation": "fixed ordered raw for each repeat"
+    }
+  },
+  "Final1050_MAGNET": {
+    "Core20_Java_25": "SMQ + CMQ + CHD + CHM with bound label-0 correction",
+    "other_125": "SMQ + CMQ"
+  },
+  "Final1050_DCP": {
+    "V28_JavaScript": {
+      "eligible_saved_group_counts": [
+        3,
+        4
+      ],
+      "fits": 0
+    },
+    "V29_Go": {
+      "revision": "DCP_GO_2_TO_ELBOW_SAVED_CANDIDATE_V29",
+      "old_selection_lower": 3,
+      "new_selection_lower": 2,
+      "unchanged_selection_upper": 4,
+      "graph_construction_bounds_unchanged": [
+        3,
+        4
+      ],
+      "table_K_unchanged": 3,
+      "comparison": "First finite eligible score; replace on <=; last exact tie; no rounding or score floor",
+      "no_new_encoding_KMeans_Louvain_fits": true
+    }
+  }
+}

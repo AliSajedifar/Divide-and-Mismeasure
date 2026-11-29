@@ -1,0 +1,1637 @@
+{
+  "schema_version": "m2m-historical-campaign-anchors-v1",
+  "campaigns": [
+    {
+      "campaign_id": "4521789f00726404387819c6aa268fe5149d26d1ddda2bb653702a8b335d2d23",
+      "campaign_contract": "m2m-campaign-summary-v1",
+      "summary": {
+        "path": "campaigns/4521789f00726404387819c6aa268fe5149d26d1ddda2bb653702a8b335d2d23/campaign-summary.json",
+        "bytes": 50590,
+        "sha256": "be54eb8c595dff8b05611c7c013aab28739826308a5f22dfd69f6f5d0f7bf3f8"
+      },
+      "cells": [
+        {
+          "method": "rldec",
+          "subject_id": "foodfrenzy",
+          "run_id": "2fdcb4de3cd0acb92582c0daee68463c4ba3d624d4cfe4ecfef85030f32f07ff",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "0f644699652ec7799c58ee1ce18218dfd7ceef46bc2337cc782a429a8a014722",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/foodfrenzy/2fdcb4de3cd0acb92582c0daee68463c4ba3d624d4cfe4ecfef85030f32f07ff/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "520c7a9d37d9ec7116ea4946cdb9492f30cc36c82eca1454205683bb64763b4d",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/foodfrenzy/2fdcb4de3cd0acb92582c0daee68463c4ba3d624d4cfe4ecfef85030f32f07ff/checksums.sha256",
+            "bytes": 912,
+            "sha256": "0f644699652ec7799c58ee1ce18218dfd7ceef46bc2337cc782a429a8a014722",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "foodfrenzy",
+          "run_id": "5ea38973e3e9eaa23245bb51e123188ba5995c196b7ddaf6dc6e1ebdf617a5e0",
+          "terminal": "INVALID_NATIVE_SHAPE",
+          "scientific_checksum": "175fbfb6ac4a5bef7faf124717bb233c1ea44d268596330a3bd09472dca9fb60",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.0.2",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/foodfrenzy/5ea38973e3e9eaa23245bb51e123188ba5995c196b7ddaf6dc6e1ebdf617a5e0/package-checksums.sha256",
+            "bytes": 812,
+            "sha256": "e051423e4936f837edd9dcbef16e2d0b1b7eafd0406ea92c5bf90eab47472bd5",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/foodfrenzy/5ea38973e3e9eaa23245bb51e123188ba5995c196b7ddaf6dc6e1ebdf617a5e0/checksums.sha256",
+            "bytes": 641,
+            "sha256": "175fbfb6ac4a5bef7faf124717bb233c1ea44d268596330a3bd09472dca9fb60",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "foodfrenzy",
+          "run_id": "874c7a8b6179cbd482a59d390eec59a3c1b24cec3382243f1494f62328a48805",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "562e09ce2de0d40c8b01f0ff6462f2e4db36373c95a65265e0f9a52589e8ff90",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/foodfrenzy/874c7a8b6179cbd482a59d390eec59a3c1b24cec3382243f1494f62328a48805/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "b8228b736b45a1f53427aadfe932dae5aff74b28300891aa1519229a7ed6a01e",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/foodfrenzy/874c7a8b6179cbd482a59d390eec59a3c1b24cec3382243f1494f62328a48805/checksums.sha256",
+            "bytes": 814,
+            "sha256": "562e09ce2de0d40c8b01f0ff6462f2e4db36373c95a65265e0f9a52589e8ff90",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "foodfrenzy",
+          "run_id": "21dcb9c1488dc0b9dffe33435e605d174fd1394941dbae28cbbd3df66ae7306b",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "f6699041bef09e23a56d3cc83a6a225d34a489bf868599cdd536598e468e8e29",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/foodfrenzy/21dcb9c1488dc0b9dffe33435e605d174fd1394941dbae28cbbd3df66ae7306b/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "606db0ef83d1c1b42d1945969aa72058195ac18d6d4674e9bcc18eee3794d7e6",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/foodfrenzy/21dcb9c1488dc0b9dffe33435e605d174fd1394941dbae28cbbd3df66ae7306b/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "f6699041bef09e23a56d3cc83a6a225d34a489bf868599cdd536598e468e8e29",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "foodfrenzy",
+          "run_id": "f7f9eb9b3e71e5c7e360b33a6fd107c70586ced5f44c61f87caae5567b54647a",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "3a3b752006c754d3ceca1746d56bd735b9a008d88a2b58dbbce82bbc5121df11",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/foodfrenzy/f7f9eb9b3e71e5c7e360b33a6fd107c70586ced5f44c61f87caae5567b54647a/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "7e3171d5c4b8d90ba0ef9e15896676298810e4d8cabb2c65b84fc6fd50452a86",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/foodfrenzy/f7f9eb9b3e71e5c7e360b33a6fd107c70586ced5f44c61f87caae5567b54647a/checksums.sha256",
+            "bytes": 973,
+            "sha256": "3a3b752006c754d3ceca1746d56bd735b9a008d88a2b58dbbce82bbc5121df11",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "foodfrenzy",
+          "run_id": "145910e947e0afa3159beb1a1aba7fc19a337f8cb252c5560a7afe7eecdcf08d",
+          "terminal": "UNSUPPORTED_MANDATORY_EVIDENCE",
+          "scientific_checksum": "fab581e6aa016cc349e641b525db055dd812d3412f877b6e7e05a6c88c5ff4ac",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/foodfrenzy/145910e947e0afa3159beb1a1aba7fc19a337f8cb252c5560a7afe7eecdcf08d/package-checksums.sha256",
+            "bytes": 812,
+            "sha256": "c17692923f8b353e65f1907763649b99171038d15a2eb61e1761f4987f1445cc",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/foodfrenzy/145910e947e0afa3159beb1a1aba7fc19a337f8cb252c5560a7afe7eecdcf08d/checksums.sha256",
+            "bytes": 641,
+            "sha256": "fab581e6aa016cc349e641b525db055dd812d3412f877b6e7e05a6c88c5ff4ac",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "foodfrenzy",
+          "run_id": "047fbfbc7fcdeddf4395ffcd7477af24e64eaf9a69f9c2a5623b38cbe6d5049b",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "7fef42df28939164faf10023d61762f0c8fe77863945cc1c0c802e93525bdf3a",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/foodfrenzy/047fbfbc7fcdeddf4395ffcd7477af24e64eaf9a69f9c2a5623b38cbe6d5049b/package-checksums.sha256",
+            "bytes": 822,
+            "sha256": "1b10c154c2a61ab52fe8ee4bac6d07eaa69b22067629812385b994fb4fad369b",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/foodfrenzy/047fbfbc7fcdeddf4395ffcd7477af24e64eaf9a69f9c2a5623b38cbe6d5049b/checksums.sha256",
+            "bytes": 651,
+            "sha256": "7fef42df28939164faf10023d61762f0c8fe77863945cc1c0c802e93525bdf3a",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "rldec",
+          "subject_id": "personal-finance",
+          "run_id": "3398c2e6283ab342f5eccf253e1c681c52aece011793f223447273f31d5f44e6",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "a24501c4b2c30c538ff2d2ca0673fa5a5a858f307a51ca14545ab405b9061645",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/personal-finance/3398c2e6283ab342f5eccf253e1c681c52aece011793f223447273f31d5f44e6/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "c2098a5827f784e9b6b7420f587bd5d1e32c10b828fbcb63ce48cada35598c93",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/personal-finance/3398c2e6283ab342f5eccf253e1c681c52aece011793f223447273f31d5f44e6/checksums.sha256",
+            "bytes": 912,
+            "sha256": "a24501c4b2c30c538ff2d2ca0673fa5a5a858f307a51ca14545ab405b9061645",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "personal-finance",
+          "run_id": "1eaa682465adaedcef3f50c516d8209f4ffc3bb053dfd05b97aa58bb29e53215",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "9f0ac2ef0eff7c198a1eb2aecfa98c489ccf838764cd67836a5d5084de254205",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.0.2",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/personal-finance/1eaa682465adaedcef3f50c516d8209f4ffc3bb053dfd05b97aa58bb29e53215/package-checksums.sha256",
+            "bytes": 1010,
+            "sha256": "84ac84997e11e04853ea2ba4cd400a58df78fb18ce37392291abc40a669bc7e7",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/personal-finance/1eaa682465adaedcef3f50c516d8209f4ffc3bb053dfd05b97aa58bb29e53215/checksums.sha256",
+            "bytes": 839,
+            "sha256": "9f0ac2ef0eff7c198a1eb2aecfa98c489ccf838764cd67836a5d5084de254205",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "personal-finance",
+          "run_id": "bcd369fc92269692fabab4ccdeb89c93d0693abd297cdddd668e744f53ba404f",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "3c06bd8091a9375eb085b2a3ffe4decad0fb932387877d8d3f6e828c61fec1ae",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/personal-finance/bcd369fc92269692fabab4ccdeb89c93d0693abd297cdddd668e744f53ba404f/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "09b574147d2a82b965219939123b781c488b2d75e9350ca807f93596428a96b6",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/personal-finance/bcd369fc92269692fabab4ccdeb89c93d0693abd297cdddd668e744f53ba404f/checksums.sha256",
+            "bytes": 814,
+            "sha256": "3c06bd8091a9375eb085b2a3ffe4decad0fb932387877d8d3f6e828c61fec1ae",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "personal-finance",
+          "run_id": "6811ca2c1550238a8162c3e74eb3e2e6e05ac327772e77ecb3a7deadc7a7f5d4",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "b577c5e03480dd50de1d3c486620578e814d43115c2e7be812242d0786764ecf",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/personal-finance/6811ca2c1550238a8162c3e74eb3e2e6e05ac327772e77ecb3a7deadc7a7f5d4/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "9c44c38a4e209b7bbed49f3e48878b440f6d61cf3cdfd605ab157dc0f19b7e48",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/personal-finance/6811ca2c1550238a8162c3e74eb3e2e6e05ac327772e77ecb3a7deadc7a7f5d4/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "b577c5e03480dd50de1d3c486620578e814d43115c2e7be812242d0786764ecf",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "personal-finance",
+          "run_id": "7cc7a92e31617d75a592649511b116772a86d35a8dac72f2ebb1d220290b0704",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "0205a0b60cbeb86157836f72f00c8b1213c2cf6b77bf75496d8177faa18a232b",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/personal-finance/7cc7a92e31617d75a592649511b116772a86d35a8dac72f2ebb1d220290b0704/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "a4b6cee14271abcb369051343da13c65d411db77e529902e4ac49b80f788d7d3",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/personal-finance/7cc7a92e31617d75a592649511b116772a86d35a8dac72f2ebb1d220290b0704/checksums.sha256",
+            "bytes": 973,
+            "sha256": "0205a0b60cbeb86157836f72f00c8b1213c2cf6b77bf75496d8177faa18a232b",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "personal-finance",
+          "run_id": "847a5a9ae88809cbda08a65337feba9e8ee3173fd7263e585f820968b4ebc6af",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "011100fde35d6af1e0061fc44095bacc7ec4aaa323edf002d6de01f2225603be",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/personal-finance/847a5a9ae88809cbda08a65337feba9e8ee3173fd7263e585f820968b4ebc6af/package-checksums.sha256",
+            "bytes": 14143,
+            "sha256": "5e0a134f2200f68093aaa878682f3fc5905d901e3006fc8c0c2f4733aa00b157",
+            "listed_member_count": 93
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/personal-finance/847a5a9ae88809cbda08a65337feba9e8ee3173fd7263e585f820968b4ebc6af/checksums.sha256",
+            "bytes": 13972,
+            "sha256": "011100fde35d6af1e0061fc44095bacc7ec4aaa323edf002d6de01f2225603be",
+            "listed_member_count": 91
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "personal-finance",
+          "run_id": "63b3bc59bfa163aaeea0b44f45a1f8485ce76816404c2f9d55e78fbd0ee406e5",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "df25831c378ed69609cc7fb40fe6ad54054f816774bb0567eb07fa02b8a86b89",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/personal-finance/63b3bc59bfa163aaeea0b44f45a1f8485ce76816404c2f9d55e78fbd0ee406e5/package-checksums.sha256",
+            "bytes": 828,
+            "sha256": "9efff72ce8d4a8917ef83f4decc464bc26649ecba3b63b184aece28827c21ab1",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/personal-finance/63b3bc59bfa163aaeea0b44f45a1f8485ce76816404c2f9d55e78fbd0ee406e5/checksums.sha256",
+            "bytes": 657,
+            "sha256": "df25831c378ed69609cc7fb40fe6ad54054f816774bb0567eb07fa02b8a86b89",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "rldec",
+          "subject_id": "ticket-monster",
+          "run_id": "446be0c52b9b2c4edf671ae00f07ebff1323110ea12a89ded8e2d7735d302d7c",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "afa9ec7209f642a6af83e19085ed2a608ba88515fcf79a10485dd79c8e0ef00b",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/ticket-monster/446be0c52b9b2c4edf671ae00f07ebff1323110ea12a89ded8e2d7735d302d7c/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "2922eb944c5ae9ffc67ef9bb4c6ab48dd528b4c0d1d3bc774efb8c7dd2d8dd86",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/ticket-monster/446be0c52b9b2c4edf671ae00f07ebff1323110ea12a89ded8e2d7735d302d7c/checksums.sha256",
+            "bytes": 912,
+            "sha256": "afa9ec7209f642a6af83e19085ed2a608ba88515fcf79a10485dd79c8e0ef00b",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "ticket-monster",
+          "run_id": "1a1b20e286ce60c2ceb2556bd9c5e7921f5e3923f103813cbfc5b35ff5192643",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "24fa617ce1ea032ac727be4cfa5edbaebd699596694fc81bd8e9ea05bcf82e3d",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.0.2",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/ticket-monster/1a1b20e286ce60c2ceb2556bd9c5e7921f5e3923f103813cbfc5b35ff5192643/package-checksums.sha256",
+            "bytes": 1010,
+            "sha256": "5880322d3457bd2441eb176b80988d4a18b7faadee8f74aa7068c83840eeb6f7",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/ticket-monster/1a1b20e286ce60c2ceb2556bd9c5e7921f5e3923f103813cbfc5b35ff5192643/checksums.sha256",
+            "bytes": 839,
+            "sha256": "24fa617ce1ea032ac727be4cfa5edbaebd699596694fc81bd8e9ea05bcf82e3d",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "ticket-monster",
+          "run_id": "f8b032238bb1521727b9d9af78571656c9bb172468279bd1465b4d0c148f9db0",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "85db8af40f6669dc0ffd13c53641397880f6a79bc66361f74b3ba6ec7a0cf860",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/ticket-monster/f8b032238bb1521727b9d9af78571656c9bb172468279bd1465b4d0c148f9db0/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "850d1123424eb6616c2a3cbea22cf567c499ede07cbe472ae19239aa2b8a27fd",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/ticket-monster/f8b032238bb1521727b9d9af78571656c9bb172468279bd1465b4d0c148f9db0/checksums.sha256",
+            "bytes": 814,
+            "sha256": "85db8af40f6669dc0ffd13c53641397880f6a79bc66361f74b3ba6ec7a0cf860",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "ticket-monster",
+          "run_id": "929b7aa0267da7184a78a10193eac541417b4ba66731c077b58779be25f0de80",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "ca259a27ea72fdfd3d4a6ca218f26ac158a37f60ad820d2ceb1637ed6cdcacba",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/ticket-monster/929b7aa0267da7184a78a10193eac541417b4ba66731c077b58779be25f0de80/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "1d6ff79ff4195f9a1e5467381d843ac3382fec75f2781484231a1c50c1e3131d",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/ticket-monster/929b7aa0267da7184a78a10193eac541417b4ba66731c077b58779be25f0de80/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "ca259a27ea72fdfd3d4a6ca218f26ac158a37f60ad820d2ceb1637ed6cdcacba",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "ticket-monster",
+          "run_id": "3633abdf4071213102bb16495a476629d0170e26471aa23cc41acee1e609c168",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "e7a66ccabefe7d1bcaf729da11c03d83bc4687153d611abffc1d0987ba6126f4",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/ticket-monster/3633abdf4071213102bb16495a476629d0170e26471aa23cc41acee1e609c168/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "c9934decd9e5b09d726c351bd2e3d1c37d6632a3ffa83d123e2a26f803f0ac6b",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/ticket-monster/3633abdf4071213102bb16495a476629d0170e26471aa23cc41acee1e609c168/checksums.sha256",
+            "bytes": 973,
+            "sha256": "e7a66ccabefe7d1bcaf729da11c03d83bc4687153d611abffc1d0987ba6126f4",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "ticket-monster",
+          "run_id": "469928725d8acbac50cfdf0f8891a76e4fe047cf83a5dc1268c0a33799323a83",
+          "terminal": "UNSUPPORTED_MANDATORY_EVIDENCE",
+          "scientific_checksum": "d23279e6ed7b42c0b227131a4ffa3ef608edac9895cdf048445fd7917e068808",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/ticket-monster/469928725d8acbac50cfdf0f8891a76e4fe047cf83a5dc1268c0a33799323a83/package-checksums.sha256",
+            "bytes": 812,
+            "sha256": "635c2bfb2c02973d582369db53047fa56dc36722baf7d3d9c8f1cc0916cf360c",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/ticket-monster/469928725d8acbac50cfdf0f8891a76e4fe047cf83a5dc1268c0a33799323a83/checksums.sha256",
+            "bytes": 641,
+            "sha256": "d23279e6ed7b42c0b227131a4ffa3ef608edac9895cdf048445fd7917e068808",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "ticket-monster",
+          "run_id": "017a7a62617e73f6d18fa7b57fc3a761724a8996e920bfaa22c89cfcda12d258",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "00c9f438ce8ef01e4975ddaec9605ab6ccf92c99420c0cb58f1f497300323fe0",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/ticket-monster/017a7a62617e73f6d18fa7b57fc3a761724a8996e920bfaa22c89cfcda12d258/package-checksums.sha256",
+            "bytes": 826,
+            "sha256": "09a739013e81af4d9aaf48318ef9c0a8f3efd78351d32d95914bd65af946c2c2",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/ticket-monster/017a7a62617e73f6d18fa7b57fc3a761724a8996e920bfaa22c89cfcda12d258/checksums.sha256",
+            "bytes": 655,
+            "sha256": "00c9f438ce8ef01e4975ddaec9605ab6ccf92c99420c0cb58f1f497300323fe0",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "rldec",
+          "subject_id": "sismics-docs",
+          "run_id": "19e1f8b080dfbe7fadee9f36925560c159a84c0e24ce72a8fa45a9e07d10fc65",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "fb2b2a3f057e8a5ec0533ec0f407ae589d249ff0d2322eeb028239135b16e721",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/sismics-docs/19e1f8b080dfbe7fadee9f36925560c159a84c0e24ce72a8fa45a9e07d10fc65/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "fd5fb3014d0b6da9a796e9b94b3c0b08fb8f7ca4e50c88ff803180f1628610fc",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/sismics-docs/19e1f8b080dfbe7fadee9f36925560c159a84c0e24ce72a8fa45a9e07d10fc65/checksums.sha256",
+            "bytes": 912,
+            "sha256": "fb2b2a3f057e8a5ec0533ec0f407ae589d249ff0d2322eeb028239135b16e721",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "sismics-docs",
+          "run_id": "4e223c848e90cbdc0c50b184744cd678d21cb2be0cbda1701d9e8b51c4f79fee",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "c6e997565aa0f79638b15e1f3d89fd3f152f99024fe92d9be002ab46446262f1",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.0.2",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/sismics-docs/4e223c848e90cbdc0c50b184744cd678d21cb2be0cbda1701d9e8b51c4f79fee/package-checksums.sha256",
+            "bytes": 1010,
+            "sha256": "d081037f7b77cbc1a206b7745b2fe1c58d1aee9ed33a67ab3276be07184ad4c5",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/sismics-docs/4e223c848e90cbdc0c50b184744cd678d21cb2be0cbda1701d9e8b51c4f79fee/checksums.sha256",
+            "bytes": 839,
+            "sha256": "c6e997565aa0f79638b15e1f3d89fd3f152f99024fe92d9be002ab46446262f1",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "sismics-docs",
+          "run_id": "16baa6f0cf20899031beb9409143b9febd71ad1c649a49ec2772b361e26bb721",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "c432d40f443b22e0379425fb307c2d9162641003dc37a3e87102f36d70fc81c8",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/sismics-docs/16baa6f0cf20899031beb9409143b9febd71ad1c649a49ec2772b361e26bb721/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "5aa006417ada83d26bac83410ff2ae5cca78c57a360c7f175bbf5fcd062c92bc",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/sismics-docs/16baa6f0cf20899031beb9409143b9febd71ad1c649a49ec2772b361e26bb721/checksums.sha256",
+            "bytes": 814,
+            "sha256": "c432d40f443b22e0379425fb307c2d9162641003dc37a3e87102f36d70fc81c8",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "sismics-docs",
+          "run_id": "7d5dbdd9ac731767c42d3460768425df6d46cb6da8a4b48bad70370b07cda83e",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "3733813faa8248ee56ab4682b683a3a1ff765c4f6f4827f43d4b68aada5e7f29",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/sismics-docs/7d5dbdd9ac731767c42d3460768425df6d46cb6da8a4b48bad70370b07cda83e/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "0753d7d1a0db2821a7092e1fce8fb1c35ed8bc572a8212988ae764204e837538",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/sismics-docs/7d5dbdd9ac731767c42d3460768425df6d46cb6da8a4b48bad70370b07cda83e/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "3733813faa8248ee56ab4682b683a3a1ff765c4f6f4827f43d4b68aada5e7f29",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "sismics-docs",
+          "run_id": "df4231e9785190997afe2637129159f424d0300acdedf556125d0a229357161d",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "b0c5a1b3d2c3937dda731b0654b1ef639f76ba18c66d1ffb2edecc8b756699ae",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/sismics-docs/df4231e9785190997afe2637129159f424d0300acdedf556125d0a229357161d/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "ef7416ad1da3d5be2048f3fe19e93048dce7f8ed28ed5134028618ffbcabf8b6",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/sismics-docs/df4231e9785190997afe2637129159f424d0300acdedf556125d0a229357161d/checksums.sha256",
+            "bytes": 973,
+            "sha256": "b0c5a1b3d2c3937dda731b0654b1ef639f76ba18c66d1ffb2edecc8b756699ae",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "sismics-docs",
+          "run_id": "3f3bd136f5ea169cf34d53352b0dffe7f0c45197f010d8f018a2907c945217c1",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "ccaaf706d7dc68d62d123f121fb4876727e25c568bd15cc31fca1af9b425953e",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/sismics-docs/3f3bd136f5ea169cf34d53352b0dffe7f0c45197f010d8f018a2907c945217c1/package-checksums.sha256",
+            "bytes": 36266,
+            "sha256": "d7c65e46db191a6bfa0b8f64c982a984ebbbebc4458bda74b2baf42259d59840",
+            "listed_member_count": 231
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/sismics-docs/3f3bd136f5ea169cf34d53352b0dffe7f0c45197f010d8f018a2907c945217c1/checksums.sha256",
+            "bytes": 36095,
+            "sha256": "ccaaf706d7dc68d62d123f121fb4876727e25c568bd15cc31fca1af9b425953e",
+            "listed_member_count": 229
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "sismics-docs",
+          "run_id": "e4285ab2b924df4092b64e2198de89acd934d053cb7b9e2445ee86345c2fecf5",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "1f057a21754a0b0e37f4e645d57815db7e30fe4cc489675ebcafff0c1bcd861e",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/sismics-docs/e4285ab2b924df4092b64e2198de89acd934d053cb7b9e2445ee86345c2fecf5/package-checksums.sha256",
+            "bytes": 824,
+            "sha256": "02e29134327219d9acc4176a8272e0092c777c546d9e6b2ad14a6d0cb7ba7a37",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/sismics-docs/e4285ab2b924df4092b64e2198de89acd934d053cb7b9e2445ee86345c2fecf5/checksums.sha256",
+            "bytes": 653,
+            "sha256": "1f057a21754a0b0e37f4e645d57815db7e30fe4cc489675ebcafff0c1bcd861e",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "rldec",
+          "subject_id": "apache-roller",
+          "run_id": "43ec76678ba18aac10af29e40fc2fb1e1562836686fb8fe3c69163c4978c646e",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "0f46c4d4798410f332beabc6e872985a58b44f87898eed7a8a4d50fd41b6cc57",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/apache-roller/43ec76678ba18aac10af29e40fc2fb1e1562836686fb8fe3c69163c4978c646e/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "79a8e7be926895d4b105db041d82d8cdf9e55cd0c07be6293dea457287e2300c",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/apache-roller/43ec76678ba18aac10af29e40fc2fb1e1562836686fb8fe3c69163c4978c646e/checksums.sha256",
+            "bytes": 912,
+            "sha256": "0f46c4d4798410f332beabc6e872985a58b44f87898eed7a8a4d50fd41b6cc57",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "apache-roller",
+          "run_id": "af50be41280018920b03aa7a30e4151c600f45e8f32bf58ec3dbf70bcff20c71",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "c0c915e0757279aa222663f91f2c4d6957081e6d625cd10138e9268e26527f45",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.0.2",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/apache-roller/af50be41280018920b03aa7a30e4151c600f45e8f32bf58ec3dbf70bcff20c71/package-checksums.sha256",
+            "bytes": 1010,
+            "sha256": "80e37d7f5351f540468483490596615182d1cf4ecebf4edca48d0d69ac1dd174",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/apache-roller/af50be41280018920b03aa7a30e4151c600f45e8f32bf58ec3dbf70bcff20c71/checksums.sha256",
+            "bytes": 839,
+            "sha256": "c0c915e0757279aa222663f91f2c4d6957081e6d625cd10138e9268e26527f45",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "apache-roller",
+          "run_id": "80fe8b8a3e64fa588eacad282b5e89c98a721cded905f784faf7cc8213c68b2e",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "7126a49fdace35791104be3d435b8f164d2dbd7011cadde81ba27a3c05244c1e",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/apache-roller/80fe8b8a3e64fa588eacad282b5e89c98a721cded905f784faf7cc8213c68b2e/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "b3a0616d731d9c0667ec8592e8367759f4d3a8c76b76ad9c4628cb1780ad103f",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/apache-roller/80fe8b8a3e64fa588eacad282b5e89c98a721cded905f784faf7cc8213c68b2e/checksums.sha256",
+            "bytes": 814,
+            "sha256": "7126a49fdace35791104be3d435b8f164d2dbd7011cadde81ba27a3c05244c1e",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "apache-roller",
+          "run_id": "97a6a55397080c92b9fe4d7d93e870c1da364fd3082c5f0720c8ab2e91b48e09",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "f4ea80a6c55d4f4fa3ba69d273d5eb8e90a4f24cff4eaf91739d50a874dfa209",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/apache-roller/97a6a55397080c92b9fe4d7d93e870c1da364fd3082c5f0720c8ab2e91b48e09/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "abe9f10d6fca02593ff8104209ca6c4d16a83a3f9bedc99e3e07c00b6be6b124",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/apache-roller/97a6a55397080c92b9fe4d7d93e870c1da364fd3082c5f0720c8ab2e91b48e09/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "f4ea80a6c55d4f4fa3ba69d273d5eb8e90a4f24cff4eaf91739d50a874dfa209",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "apache-roller",
+          "run_id": "d80bb7f07aa784f6dc1f33702556309bb83f38728d26541f7c2286fa767985a6",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "36f993755282ab1b4fc0b81f46686901f8addf5cc41ff0d6a0c86315f7885bae",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/apache-roller/d80bb7f07aa784f6dc1f33702556309bb83f38728d26541f7c2286fa767985a6/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "b951a784746afad8f883d4d01f0af41090c7ccc41cdbbff46e1267734da6c1f5",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/apache-roller/d80bb7f07aa784f6dc1f33702556309bb83f38728d26541f7c2286fa767985a6/checksums.sha256",
+            "bytes": 973,
+            "sha256": "36f993755282ab1b4fc0b81f46686901f8addf5cc41ff0d6a0c86315f7885bae",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "apache-roller",
+          "run_id": "7e2c0de2e897367c89342eb59bb7f546d358cfc579abd6a4a27be00710eb40d6",
+          "terminal": "UNSUPPORTED_MANDATORY_EVIDENCE",
+          "scientific_checksum": "8964985ea0563f3c7697696bbf2bb7fe9635419e16f6388a8973df101f7bb28e",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/apache-roller/7e2c0de2e897367c89342eb59bb7f546d358cfc579abd6a4a27be00710eb40d6/package-checksums.sha256",
+            "bytes": 812,
+            "sha256": "5c87613f5cd51a74d7751efb4fc84ebf703cf3922e111e349532929052df05f2",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/apache-roller/7e2c0de2e897367c89342eb59bb7f546d358cfc579abd6a4a27be00710eb40d6/checksums.sha256",
+            "bytes": 641,
+            "sha256": "8964985ea0563f3c7697696bbf2bb7fe9635419e16f6388a8973df101f7bb28e",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "apache-roller",
+          "run_id": "222643bacafae1415c48a9dad41b25b530592f67395655e2d0d54ba2ae1a548f",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "d0bb589eb5d12e98dec390e7172c0d40cf519fb34b9bce5591bf1611ed26269b",
+          "run_contract": "m2m-run-manifest-v1",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.0.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/apache-roller/222643bacafae1415c48a9dad41b25b530592f67395655e2d0d54ba2ae1a548f/package-checksums.sha256",
+            "bytes": 825,
+            "sha256": "d899dc40d2abf1b638600a153c5d61a7d7b77eea967c2809c75eb7739fcd5c47",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/apache-roller/222643bacafae1415c48a9dad41b25b530592f67395655e2d0d54ba2ae1a548f/checksums.sha256",
+            "bytes": 654,
+            "sha256": "d0bb589eb5d12e98dec390e7172c0d40cf519fb34b9bce5591bf1611ed26269b",
+            "listed_member_count": 7
+          }
+        }
+      ]
+    },
+    {
+      "campaign_id": "cce40276370624f525c6148d045a8e2959a8dff13a76b77536b77296527e1be3",
+      "campaign_contract": "m2m-campaign-summary-v2",
+      "summary": {
+        "path": "campaigns/cce40276370624f525c6148d045a8e2959a8dff13a76b77536b77296527e1be3/campaign-summary.json",
+        "bytes": 115904,
+        "sha256": "93113f8fb6c7cb04b4e15915ebf5fb9b662d6a0613e303ad12b022af0cbd2ac7"
+      },
+      "cells": [
+        {
+          "method": "rldec",
+          "subject_id": "foodfrenzy",
+          "run_id": "a2443d609c58c4851f569962bdd045072763958616f25e6a82795142a59c0023",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "e528a08c1c785405190b6e395786d8391f58f8f9ca1227481faa6c378bea55fe",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/foodfrenzy/a2443d609c58c4851f569962bdd045072763958616f25e6a82795142a59c0023/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "026a2e56f94cc00c9df721edda558b45abcb117f8f28ef5b0338708c491ef769",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/foodfrenzy/a2443d609c58c4851f569962bdd045072763958616f25e6a82795142a59c0023/checksums.sha256",
+            "bytes": 912,
+            "sha256": "e528a08c1c785405190b6e395786d8391f58f8f9ca1227481faa6c378bea55fe",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "foodfrenzy",
+          "run_id": "946e17b5b530a2dea0ff6d2d755b2b81494b073cfd9a03b2d1fd94e445c415cf",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "a76c4bc93253a5ad22dfce7c8dbab46a7665d2302ee29c6b01a3b2b2f2befa6b",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V2",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/foodfrenzy/946e17b5b530a2dea0ff6d2d755b2b81494b073cfd9a03b2d1fd94e445c415cf/package-checksums.sha256",
+            "bytes": 1010,
+            "sha256": "fdeb76c15ca5998af09b173f9b8e43e300a444cff81d578eea024977540d4d05",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/foodfrenzy/946e17b5b530a2dea0ff6d2d755b2b81494b073cfd9a03b2d1fd94e445c415cf/checksums.sha256",
+            "bytes": 839,
+            "sha256": "a76c4bc93253a5ad22dfce7c8dbab46a7665d2302ee29c6b01a3b2b2f2befa6b",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "foodfrenzy",
+          "run_id": "e54247bdf74d632619c65c1e8b53732e861cf61d54012819dd4dde08b9ae5180",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "31eaff6300a52c31b755b5d6f4876b2056e0cca7a9dd8eda58d324cbfa8168ce",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/foodfrenzy/e54247bdf74d632619c65c1e8b53732e861cf61d54012819dd4dde08b9ae5180/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "787228c257a6ac93bb4f54f24afa912ac586d6e65ee7d71e93f209ed5e6475de",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/foodfrenzy/e54247bdf74d632619c65c1e8b53732e861cf61d54012819dd4dde08b9ae5180/checksums.sha256",
+            "bytes": 814,
+            "sha256": "31eaff6300a52c31b755b5d6f4876b2056e0cca7a9dd8eda58d324cbfa8168ce",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "foodfrenzy",
+          "run_id": "bea3d17db3abe4b2676c88fb490547569b42126e79046bc12b04b985f5c25d80",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "20d8652285e567c37dcc065700fc3c6ffb37e37c1ef28ec03a986094f7135618",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/foodfrenzy/bea3d17db3abe4b2676c88fb490547569b42126e79046bc12b04b985f5c25d80/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "e8ddf2187b0ae95043cde6f8ccbff5df920789b1250ab06fafd99c598594fa54",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/foodfrenzy/bea3d17db3abe4b2676c88fb490547569b42126e79046bc12b04b985f5c25d80/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "20d8652285e567c37dcc065700fc3c6ffb37e37c1ef28ec03a986094f7135618",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "foodfrenzy",
+          "run_id": "65aeba1832bbac144a281cb73daf4cc975e77e0495dc7bcef1c829a3f9f4dbc0",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "0cec496b5aea0f7f258a228fdd53183860f9050dd41b72b5b55591641d6d10d9",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/foodfrenzy/65aeba1832bbac144a281cb73daf4cc975e77e0495dc7bcef1c829a3f9f4dbc0/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "abd99e9ffbf4d192e24e398deaf38544e6882cec5e4e6f5c3458d2256929cbdf",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/foodfrenzy/65aeba1832bbac144a281cb73daf4cc975e77e0495dc7bcef1c829a3f9f4dbc0/checksums.sha256",
+            "bytes": 973,
+            "sha256": "0cec496b5aea0f7f258a228fdd53183860f9050dd41b72b5b55591641d6d10d9",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "foodfrenzy",
+          "run_id": "b31d8e99048aec870a5a47308e11902d67993a437c4ff16a3e6ff0453d600e4a",
+          "terminal": "UNSUPPORTED_MANDATORY_EVIDENCE",
+          "scientific_checksum": "2cef2800b01b685b639b0ee4112e104e4c22709f8621ffdab02b88f1afdc0e91",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/foodfrenzy/b31d8e99048aec870a5a47308e11902d67993a437c4ff16a3e6ff0453d600e4a/package-checksums.sha256",
+            "bytes": 812,
+            "sha256": "b0474c6ad58531de94c6a1c57ee4cf3031a6836228335649fadf0a5879d46eab",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/foodfrenzy/b31d8e99048aec870a5a47308e11902d67993a437c4ff16a3e6ff0453d600e4a/checksums.sha256",
+            "bytes": 641,
+            "sha256": "2cef2800b01b685b639b0ee4112e104e4c22709f8621ffdab02b88f1afdc0e91",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "foodfrenzy",
+          "run_id": "c18201f6ec3f8e3d68f9f81d3db513cf87f34fc71ecaab597e9855881192a03f",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "2a91d2b5f5a22e97cf072c4726d3ab8fcc7618cbaae870ad872a3fa4162921b4",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/foodfrenzy/c18201f6ec3f8e3d68f9f81d3db513cf87f34fc71ecaab597e9855881192a03f/package-checksums.sha256",
+            "bytes": 822,
+            "sha256": "1672c2f0803c0eca4270146b840e4697afdf0e2d9cb4d3e3d0628ff04a2cf0b3",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/foodfrenzy/c18201f6ec3f8e3d68f9f81d3db513cf87f34fc71ecaab597e9855881192a03f/checksums.sha256",
+            "bytes": 651,
+            "sha256": "2a91d2b5f5a22e97cf072c4726d3ab8fcc7618cbaae870ad872a3fa4162921b4",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "rldec",
+          "subject_id": "personal-finance",
+          "run_id": "9d4f83140864c6744e0e16b8ce55367e8caa97c852daca4247b41b9db50bc9f3",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "3689623a41f368e60e3dac788e9b585ba2744b8c40f18ca6d7ba10624b347b29",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/personal-finance/9d4f83140864c6744e0e16b8ce55367e8caa97c852daca4247b41b9db50bc9f3/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "be4e1fa4be1da9954f78d1992c6223b46362047fc7eaf9ed1ebd7d9fb9d7d14c",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/personal-finance/9d4f83140864c6744e0e16b8ce55367e8caa97c852daca4247b41b9db50bc9f3/checksums.sha256",
+            "bytes": 912,
+            "sha256": "3689623a41f368e60e3dac788e9b585ba2744b8c40f18ca6d7ba10624b347b29",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "personal-finance",
+          "run_id": "de42187fa4125c6cefdfc11e4e790b2d997692d9d2ebb9cdc60755697d60dc99",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "cf385c1f19bacda211d81bfd7b0ac815b1adb04180f8c2c149664e96934cf7f2",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V2",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/personal-finance/de42187fa4125c6cefdfc11e4e790b2d997692d9d2ebb9cdc60755697d60dc99/package-checksums.sha256",
+            "bytes": 1010,
+            "sha256": "bda3163e9e621a2728bc5b5711c964f5acc117fbdd499f8f654e3a1dee510f14",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/personal-finance/de42187fa4125c6cefdfc11e4e790b2d997692d9d2ebb9cdc60755697d60dc99/checksums.sha256",
+            "bytes": 839,
+            "sha256": "cf385c1f19bacda211d81bfd7b0ac815b1adb04180f8c2c149664e96934cf7f2",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "personal-finance",
+          "run_id": "6a239bdc2b0f65424cdb0b29ab1c2b8b44427f33c54457a4337fe512bd54c8fb",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "327e406ab36695e2bcdcac5398a21cdadd250ec133318a1c6e4e7c9e2b2cdb1b",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/personal-finance/6a239bdc2b0f65424cdb0b29ab1c2b8b44427f33c54457a4337fe512bd54c8fb/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "c026c1041f83bc19005791e50dc3a74f960fbec05b3d6737a5ce28ff01059d87",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/personal-finance/6a239bdc2b0f65424cdb0b29ab1c2b8b44427f33c54457a4337fe512bd54c8fb/checksums.sha256",
+            "bytes": 814,
+            "sha256": "327e406ab36695e2bcdcac5398a21cdadd250ec133318a1c6e4e7c9e2b2cdb1b",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "personal-finance",
+          "run_id": "b3040ae8a09089b9fdf0de66f253d5231a7e519f1dedb833516bee1a6af9d756",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "5b2bd3752145c0b19ad22d8b412a616d0f9dbe549aa1282079e3f22eedf37eb0",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/personal-finance/b3040ae8a09089b9fdf0de66f253d5231a7e519f1dedb833516bee1a6af9d756/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "0c63163cc8a783ed0757ab50d458c784ca349c7c6ff70607a47984d8f666a182",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/personal-finance/b3040ae8a09089b9fdf0de66f253d5231a7e519f1dedb833516bee1a6af9d756/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "5b2bd3752145c0b19ad22d8b412a616d0f9dbe549aa1282079e3f22eedf37eb0",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "personal-finance",
+          "run_id": "c63dedb56799271629a93e894deeb55c10aa36fcd4d4de633585363524798e9f",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "f746c29eb7fd7c49585e64fbc254a808007839c08fbb5c140249bc8f070c6ee1",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/personal-finance/c63dedb56799271629a93e894deeb55c10aa36fcd4d4de633585363524798e9f/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "f91a60e60363600400b55e992149690001828fab1f44ebf367c592ed17b88f70",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/personal-finance/c63dedb56799271629a93e894deeb55c10aa36fcd4d4de633585363524798e9f/checksums.sha256",
+            "bytes": 973,
+            "sha256": "f746c29eb7fd7c49585e64fbc254a808007839c08fbb5c140249bc8f070c6ee1",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "personal-finance",
+          "run_id": "2c065036535fef30527e78b1a363a111214d2d9bf3d5a4c600fbb145a0127487",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "bb51875698486a1ea84c8e3b05f29139bce8727dd1a2cf0f573e85e7b859620f",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/personal-finance/2c065036535fef30527e78b1a363a111214d2d9bf3d5a4c600fbb145a0127487/package-checksums.sha256",
+            "bytes": 14143,
+            "sha256": "aa27c893d6d780eb79f9616c3d5ffa90a7e9b344443ddb8265a0b26ce8124398",
+            "listed_member_count": 93
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/personal-finance/2c065036535fef30527e78b1a363a111214d2d9bf3d5a4c600fbb145a0127487/checksums.sha256",
+            "bytes": 13972,
+            "sha256": "bb51875698486a1ea84c8e3b05f29139bce8727dd1a2cf0f573e85e7b859620f",
+            "listed_member_count": 91
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "personal-finance",
+          "run_id": "3cf74e31e4be027f10a650cd7318040587adcad83912449c4eafee55792185e2",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "07c74fcaa30bce1483b7852be11631148f3f3a3901856b81103ad8fe8e5465ee",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/personal-finance/3cf74e31e4be027f10a650cd7318040587adcad83912449c4eafee55792185e2/package-checksums.sha256",
+            "bytes": 828,
+            "sha256": "514a9e552d48b8acff50e7ce4ef033397cfdcb6daaa4bc7f7cdad0e3b2a3ccd2",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/personal-finance/3cf74e31e4be027f10a650cd7318040587adcad83912449c4eafee55792185e2/checksums.sha256",
+            "bytes": 657,
+            "sha256": "07c74fcaa30bce1483b7852be11631148f3f3a3901856b81103ad8fe8e5465ee",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "rldec",
+          "subject_id": "ticket-monster",
+          "run_id": "f3ae226c94ecfdc9b8043c8f429ce91649256ade13a55ec1865b3bac20a00f40",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "3c0e7b1abc9d392c23877996e46efa624fbf63af132a8f6dc752169f6ec9ad6c",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/ticket-monster/f3ae226c94ecfdc9b8043c8f429ce91649256ade13a55ec1865b3bac20a00f40/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "ce0e192aef9641b06b4efb8644bf900bfdaab4a1b10165801de98933cec83329",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/ticket-monster/f3ae226c94ecfdc9b8043c8f429ce91649256ade13a55ec1865b3bac20a00f40/checksums.sha256",
+            "bytes": 912,
+            "sha256": "3c0e7b1abc9d392c23877996e46efa624fbf63af132a8f6dc752169f6ec9ad6c",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "ticket-monster",
+          "run_id": "112b17c23c7bfb1e47808b42ef6c1284341b9d47a79f6ee0a8415e3bab1e4630",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "03b57220e3f275cdc67dfc343e4a6605bb9ca406bae26763917c792df42f01e3",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V2",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/ticket-monster/112b17c23c7bfb1e47808b42ef6c1284341b9d47a79f6ee0a8415e3bab1e4630/package-checksums.sha256",
+            "bytes": 1010,
+            "sha256": "37042c998a3ef6e4349f8779af859ac796f57de6ad6b07cd1602df769f60c3c4",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/ticket-monster/112b17c23c7bfb1e47808b42ef6c1284341b9d47a79f6ee0a8415e3bab1e4630/checksums.sha256",
+            "bytes": 839,
+            "sha256": "03b57220e3f275cdc67dfc343e4a6605bb9ca406bae26763917c792df42f01e3",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "ticket-monster",
+          "run_id": "9cf657b5ad96ed2f5f4d8f90779511b19943a83d0dd88cc7c7cf0a1b7eedebbd",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "4b76083f394f5ac3358ddb9ea8fcda2a8402a150642508c90056ff35f99a8482",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/ticket-monster/9cf657b5ad96ed2f5f4d8f90779511b19943a83d0dd88cc7c7cf0a1b7eedebbd/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "11d4fcc109e1c4c33240d295293c19ededcd8abc29053732d582c0e651fca59f",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/ticket-monster/9cf657b5ad96ed2f5f4d8f90779511b19943a83d0dd88cc7c7cf0a1b7eedebbd/checksums.sha256",
+            "bytes": 814,
+            "sha256": "4b76083f394f5ac3358ddb9ea8fcda2a8402a150642508c90056ff35f99a8482",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "ticket-monster",
+          "run_id": "a4986bbbc18a1e0150a5ff28486ccaec0442a5a0a264854cb17814b70a24c312",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "3101cfacbb8a0c98686f54737dc4d7c6706ea9df73da25555c5cd7ad8c68beaa",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/ticket-monster/a4986bbbc18a1e0150a5ff28486ccaec0442a5a0a264854cb17814b70a24c312/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "350e5fd0a4c913899a456a54920a4ac55c113be3fd950c125e263fb8236e0262",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/ticket-monster/a4986bbbc18a1e0150a5ff28486ccaec0442a5a0a264854cb17814b70a24c312/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "3101cfacbb8a0c98686f54737dc4d7c6706ea9df73da25555c5cd7ad8c68beaa",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "ticket-monster",
+          "run_id": "1959a71e38960fc76b8041e4945635c3c14a5987474d6555edc86629873bd867",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "91263a6f7435f0c2556f53ade666a7d9630525f9e0fed4f359052e21e18dfdda",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/ticket-monster/1959a71e38960fc76b8041e4945635c3c14a5987474d6555edc86629873bd867/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "35fbd9993d5c73e8618572bb0f36b376d495da3d4da658a2e046a5fb19fcd493",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/ticket-monster/1959a71e38960fc76b8041e4945635c3c14a5987474d6555edc86629873bd867/checksums.sha256",
+            "bytes": 973,
+            "sha256": "91263a6f7435f0c2556f53ade666a7d9630525f9e0fed4f359052e21e18dfdda",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "ticket-monster",
+          "run_id": "799b752e0002bd1ea925ff050c7d75c34b6977b8b918b8c6c088826cd8e42e51",
+          "terminal": "UNSUPPORTED_MANDATORY_EVIDENCE",
+          "scientific_checksum": "8db5362b69b1e3d9d0f079cfa15120167c94e02302b34dff06f9404976944d5c",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/ticket-monster/799b752e0002bd1ea925ff050c7d75c34b6977b8b918b8c6c088826cd8e42e51/package-checksums.sha256",
+            "bytes": 812,
+            "sha256": "81d1fac50554cb2b45c1518f90b35de0bdc26afc9512da0d63cdcd90edaf99bb",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/ticket-monster/799b752e0002bd1ea925ff050c7d75c34b6977b8b918b8c6c088826cd8e42e51/checksums.sha256",
+            "bytes": 641,
+            "sha256": "8db5362b69b1e3d9d0f079cfa15120167c94e02302b34dff06f9404976944d5c",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "ticket-monster",
+          "run_id": "4b032e109e9351a5e80d0d0f8b9dbc52d4b7bfb8156002780f6f0952a1f4aba1",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "952eac39b608726de5e2d891858c7af04d5d8d90a37ced37568e5356bdd13bc0",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/ticket-monster/4b032e109e9351a5e80d0d0f8b9dbc52d4b7bfb8156002780f6f0952a1f4aba1/package-checksums.sha256",
+            "bytes": 826,
+            "sha256": "de120f1b0e3d30382082a7c269a18a3f993b8f3ce5d6d336ee029aeea23ab292",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/ticket-monster/4b032e109e9351a5e80d0d0f8b9dbc52d4b7bfb8156002780f6f0952a1f4aba1/checksums.sha256",
+            "bytes": 655,
+            "sha256": "952eac39b608726de5e2d891858c7af04d5d8d90a37ced37568e5356bdd13bc0",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "rldec",
+          "subject_id": "sismics-docs",
+          "run_id": "51a33ce80538287e3c00f501d0bb3c21fba51934c11ac6f6fd3581cbd128f629",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "d48343ede19178d65b2981415e53d5cbb83f8880b3fc41cee77c7bdc8d0ee8e5",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/sismics-docs/51a33ce80538287e3c00f501d0bb3c21fba51934c11ac6f6fd3581cbd128f629/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "62101e8c6b52a6945f01887d6b1dc79723ceff98db85a303ff0950898331e801",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/sismics-docs/51a33ce80538287e3c00f501d0bb3c21fba51934c11ac6f6fd3581cbd128f629/checksums.sha256",
+            "bytes": 912,
+            "sha256": "d48343ede19178d65b2981415e53d5cbb83f8880b3fc41cee77c7bdc8d0ee8e5",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "sismics-docs",
+          "run_id": "988f64dc483c5f5a9aaf231dfd74cd8cc35417484b8e1ad9e771e0360284b791",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "da9b2ce9616ddd7945c3ea3a0bf09ae32e727489b135803e98d70f735f3f95da",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V2",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/sismics-docs/988f64dc483c5f5a9aaf231dfd74cd8cc35417484b8e1ad9e771e0360284b791/package-checksums.sha256",
+            "bytes": 1010,
+            "sha256": "4ae8d9d8eb81fe7f7c6906be56e6a7f214f13979e64cfc60d1710c285a6a37d6",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/sismics-docs/988f64dc483c5f5a9aaf231dfd74cd8cc35417484b8e1ad9e771e0360284b791/checksums.sha256",
+            "bytes": 839,
+            "sha256": "da9b2ce9616ddd7945c3ea3a0bf09ae32e727489b135803e98d70f735f3f95da",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "sismics-docs",
+          "run_id": "6e033dc1450a5348735d347cb5a691635fc2229f814a384d84fb5bca444fb8b5",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "e4051e319ca0e2bba41f26705d4de2d85eb056386ea8ad5706fc3dd9ea371dae",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/sismics-docs/6e033dc1450a5348735d347cb5a691635fc2229f814a384d84fb5bca444fb8b5/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "9110fd0c5f86fcbc9b7d3fc02907e64ae2d7ce627d35e63c27623d5c911fb31e",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/sismics-docs/6e033dc1450a5348735d347cb5a691635fc2229f814a384d84fb5bca444fb8b5/checksums.sha256",
+            "bytes": 814,
+            "sha256": "e4051e319ca0e2bba41f26705d4de2d85eb056386ea8ad5706fc3dd9ea371dae",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "sismics-docs",
+          "run_id": "f5d68222c6fade47a63ce8893856a4c2e878f330f05d96fd19a7d6f30d6fe4f2",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "af99b3479b6a5cfeb07a877d54befcf28f37afb9a4e77d49a1d1ff12d4ce768a",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/sismics-docs/f5d68222c6fade47a63ce8893856a4c2e878f330f05d96fd19a7d6f30d6fe4f2/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "93cad116ac3f374a12464677ffb8d2ae02746a178f9b66bf4e7c131941963707",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/sismics-docs/f5d68222c6fade47a63ce8893856a4c2e878f330f05d96fd19a7d6f30d6fe4f2/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "af99b3479b6a5cfeb07a877d54befcf28f37afb9a4e77d49a1d1ff12d4ce768a",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "sismics-docs",
+          "run_id": "90a74be78873df317798beb31dc7bf09a223d575f62a28c2152707e01c277150",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "2c4313ef24547506633f2d3582766e7e3c0fe75f108a760d95a8b20ca0f094c8",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/sismics-docs/90a74be78873df317798beb31dc7bf09a223d575f62a28c2152707e01c277150/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "6d9a94d64eb709c4821518950e69bfccd2cd26510fefdc4f2fae399857536d59",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/sismics-docs/90a74be78873df317798beb31dc7bf09a223d575f62a28c2152707e01c277150/checksums.sha256",
+            "bytes": 973,
+            "sha256": "2c4313ef24547506633f2d3582766e7e3c0fe75f108a760d95a8b20ca0f094c8",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "sismics-docs",
+          "run_id": "acd9aeffbbe0ad1dc4fe5fd7ddaf5fd41d916aca0c389fe37829abb16d6e9ee7",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "ee6e37ca46a3952ee4654bec00d5372e88f6fbfcf0ba63e09c3f8e7c352802b7",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/sismics-docs/acd9aeffbbe0ad1dc4fe5fd7ddaf5fd41d916aca0c389fe37829abb16d6e9ee7/package-checksums.sha256",
+            "bytes": 36266,
+            "sha256": "88981920e8c2c1f9e94e64c0002e0d716d6f6c1b2b20da588489372cb15b56a5",
+            "listed_member_count": 231
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/sismics-docs/acd9aeffbbe0ad1dc4fe5fd7ddaf5fd41d916aca0c389fe37829abb16d6e9ee7/checksums.sha256",
+            "bytes": 36095,
+            "sha256": "ee6e37ca46a3952ee4654bec00d5372e88f6fbfcf0ba63e09c3f8e7c352802b7",
+            "listed_member_count": 229
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "sismics-docs",
+          "run_id": "7c5b5be0126d5cfea4429c3504852f603f7433a35f94f87d2316c0363135bef6",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "cca5721d936028aaf4fd8fd3196ac0dc39c50fd75656930d709615f7b2097190",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/sismics-docs/7c5b5be0126d5cfea4429c3504852f603f7433a35f94f87d2316c0363135bef6/package-checksums.sha256",
+            "bytes": 824,
+            "sha256": "b91234fb6cbc23acb89987a0ddaeb774a992d8705bc91b436d6002f31637249c",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/sismics-docs/7c5b5be0126d5cfea4429c3504852f603f7433a35f94f87d2316c0363135bef6/checksums.sha256",
+            "bytes": 653,
+            "sha256": "cca5721d936028aaf4fd8fd3196ac0dc39c50fd75656930d709615f7b2097190",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "rldec",
+          "subject_id": "apache-roller",
+          "run_id": "a41617bcd82686f904e2e430a6eba8344c30ace4171fa6b33c5f98bb760b3d81",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "b954c7bcde7a8d3989ffcdbe910971d685cecf4e2cbabc43dd1a554f58db2fc5",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "RLDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "RLDEC_CURR_COMBSEQ_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/rldec/apache-roller/a41617bcd82686f904e2e430a6eba8344c30ace4171fa6b33c5f98bb760b3d81/package-checksums.sha256",
+            "bytes": 1083,
+            "sha256": "e2103a4fadbd093dccdab7f74edfb88d038ad485081913585a640a7bc6dbd76f",
+            "listed_member_count": 12
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/rldec/apache-roller/a41617bcd82686f904e2e430a6eba8344c30ace4171fa6b33c5f98bb760b3d81/checksums.sha256",
+            "bytes": 912,
+            "sha256": "b954c7bcde7a8d3989ffcdbe910971d685cecf4e2cbabc43dd1a554f58db2fc5",
+            "listed_member_count": 10
+          }
+        },
+        {
+          "method": "mo2om",
+          "subject_id": "apache-roller",
+          "run_id": "d3cde8713d31f5a9139c3199c589feffac02274517e66ed078e2be5e8a24389f",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "a2fe96a25d055afd300c6c7f737dc4d1e55498bb360d0f10e681428a50bbce26",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MO2OM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MO2OM_CURR_GOVSRC_PARSER_ADAPTED_V2",
+          "package_checksum_manifest": {
+            "path": "runs/mo2om/apache-roller/d3cde8713d31f5a9139c3199c589feffac02274517e66ed078e2be5e8a24389f/package-checksums.sha256",
+            "bytes": 1010,
+            "sha256": "3e2e8f275f3a12e72435c790dbc836de08df6579f0fc31371c724ccdb26aff25",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/mo2om/apache-roller/d3cde8713d31f5a9139c3199c589feffac02274517e66ed078e2be5e8a24389f/checksums.sha256",
+            "bytes": 839,
+            "sha256": "a2fe96a25d055afd300c6c7f737dc4d1e55498bb360d0f10e681428a50bbce26",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "msextractor",
+          "subject_id": "apache-roller",
+          "run_id": "00d3bb8f7bfe46750d2565e60b3d49bcbe74202ceaa4733c38c2f92e3c97cb52",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "e9b7539a957fcbde09451c19f970660fde8eff47a920cf5ae341d9da60d21f77",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MSEXTRACTOR-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MSEX_CURR_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/msextractor/apache-roller/00d3bb8f7bfe46750d2565e60b3d49bcbe74202ceaa4733c38c2f92e3c97cb52/package-checksums.sha256",
+            "bytes": 985,
+            "sha256": "7a17e83e98c9dc98aebd730825ef8456585364a86f06ebd3dfb66df62548e380",
+            "listed_member_count": 11
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/msextractor/apache-roller/00d3bb8f7bfe46750d2565e60b3d49bcbe74202ceaa4733c38c2f92e3c97cb52/checksums.sha256",
+            "bytes": 814,
+            "sha256": "e9b7539a957fcbde09451c19f970660fde8eff47a920cf5ae341d9da60d21f77",
+            "listed_member_count": 9
+          }
+        },
+        {
+          "method": "hierdec",
+          "subject_id": "apache-roller",
+          "run_id": "d1834cc0f766b28848ad7251f9a92b2c6285d66e65f4b6311234a5898c588344",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "7cf0f1206a41c92e0e540efc823514611c98ce3aa99e2c74263ba77ccfd4f0a5",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "HIERDEC-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "HIERDEC_CURR_STATIC_CLASS_PARSER_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/hierdec/apache-roller/d1834cc0f766b28848ad7251f9a92b2c6285d66e65f4b6311234a5898c588344/package-checksums.sha256",
+            "bytes": 1177,
+            "sha256": "e2648d339e187a19dbd8b38749c919b908557b632ddd2ed254a6f498bc373635",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/hierdec/apache-roller/d1834cc0f766b28848ad7251f9a92b2c6285d66e65f4b6311234a5898c588344/checksums.sha256",
+            "bytes": 1006,
+            "sha256": "7cf0f1206a41c92e0e540efc823514611c98ce3aa99e2c74263ba77ccfd4f0a5",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "magnet",
+          "subject_id": "apache-roller",
+          "run_id": "b9a5a638f7566912bed7ff9942b596e8a178a1a5da5f64844456b4071fefd7cc",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "85bab0c0a494080601c2780feedd22933c232003188ed7d74e93c823be6aeaed",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MAGNET-FRDG-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1",
+          "package_checksum_manifest": {
+            "path": "runs/magnet/apache-roller/b9a5a638f7566912bed7ff9942b596e8a178a1a5da5f64844456b4071fefd7cc/package-checksums.sha256",
+            "bytes": 1144,
+            "sha256": "39cdd03ca5f9dee709475475ec87b398f67571379b3b61d2791dfe27c33a3ffb",
+            "listed_member_count": 13
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/magnet/apache-roller/b9a5a638f7566912bed7ff9942b596e8a178a1a5da5f64844456b4071fefd7cc/checksums.sha256",
+            "bytes": 973,
+            "sha256": "85bab0c0a494080601c2780feedd22933c232003188ed7d74e93c823be6aeaed",
+            "listed_member_count": 11
+          }
+        },
+        {
+          "method": "data-centric",
+          "subject_id": "apache-roller",
+          "run_id": "60066556f3d40ba92f2eefb9d5bf1229aa0885e69dfc2521537fba5b79fffff6",
+          "terminal": "UNSUPPORTED_MANDATORY_EVIDENCE",
+          "scientific_checksum": "3ec126ba3fd1c775452534d0d17675a85a4b6b99756a6a95e81ea2269063d28a",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "DCP-EXPLICIT-ORM-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "DCP_PARSER_EXPLICIT_ORM_TABLE_DOCUMENT_RELATIONSHIP_LOSS_FEASIBILITY_V1",
+          "package_checksum_manifest": {
+            "path": "runs/data-centric/apache-roller/60066556f3d40ba92f2eefb9d5bf1229aa0885e69dfc2521537fba5b79fffff6/package-checksums.sha256",
+            "bytes": 812,
+            "sha256": "2b63430fb94189cffdccde19270796efdd595aba74da603031d881ea7bcaa93a",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/data-centric/apache-roller/60066556f3d40ba92f2eefb9d5bf1229aa0885e69dfc2521537fba5b79fffff6/checksums.sha256",
+            "bytes": 641,
+            "sha256": "3ec126ba3fd1c775452534d0d17675a85a4b6b99756a6a95e81ea2269063d28a",
+            "listed_member_count": 7
+          }
+        },
+        {
+          "method": "monoembed",
+          "subject_id": "apache-roller",
+          "run_id": "2269848061592f4fa4f9a0d17b0ad0ce45a00d6246796145547581cadf6858de",
+          "terminal": "EMITTED_EXPLICIT_ADAPTED_INPUT",
+          "scientific_checksum": "735d102367d21156549b9e24a71bd7d7f315ae8253d3a5a224a8f1e799928da2",
+          "run_contract": "m2m-run-manifest-v2",
+          "adapter_id": "MONOEMBED-ADAPTER-V1",
+          "adapter_version": "1.1.0",
+          "treatment_id": "MONOEMBED_340K_AP_PARSERDOC_ADAPTED_V1",
+          "package_checksum_manifest": {
+            "path": "runs/monoembed/apache-roller/2269848061592f4fa4f9a0d17b0ad0ce45a00d6246796145547581cadf6858de/package-checksums.sha256",
+            "bytes": 825,
+            "sha256": "2bdd15c5ea40ca0fb04f9100882d0ce51fc39cf3aadc59561dd386d41ce81c69",
+            "listed_member_count": 9
+          },
+          "scientific_checksum_manifest": {
+            "path": "runs/monoembed/apache-roller/2269848061592f4fa4f9a0d17b0ad0ce45a00d6246796145547581cadf6858de/checksums.sha256",
+            "bytes": 654,
+            "sha256": "735d102367d21156549b9e24a71bd7d7f315ae8253d3a5a224a8f1e799928da2",
+            "listed_member_count": 7
+          }
+        }
+      ]
+    }
+  ]
+}

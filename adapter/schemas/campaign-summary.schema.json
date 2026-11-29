@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/campaign-summary.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "campaign_id", "method_count", "subject_count", "expected_cell_count", "observed_cell_count", "terminal_counts", "emitted_count", "unsupported_count", "unaccounted_count", "cells"],
+  "properties": {
+    "schema_version": {"const": "m2m-campaign-summary-v1"}, "campaign_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "method_count": {"const": 7}, "subject_count": {"const": 5},
+    "expected_cell_count": {"const": 35}, "observed_cell_count": {"type": "integer", "minimum": 0}, "terminal_counts": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "emitted_count": {"type": "integer", "minimum": 0}, "unsupported_count": {"type": "integer", "minimum": 0}, "unaccounted_count": {"type": "integer", "minimum": 0},
+    "cells": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["adapter_id", "treatment_id", "method", "subject_id", "terminal", "run_id", "artifacts", "entity_count", "coverage_status", "highest_loss_severity", "failure_code", "scientific_checksum", "duration_millis"],
+      "properties": {"adapter_id": {"type": "string"}, "treatment_id": {"type": "string"}, "method": {"type": "string"}, "subject_id": {"type": "string"}, "terminal": {"type": "string"},
+        "run_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "artifacts": {"type": "array", "items": {"type": "string"}}, "entity_count": {"type": "integer", "minimum": 0},
+        "coverage_status": {"type": "string"}, "highest_loss_severity": {"type": "string"}, "failure_code": {"type": ["string", "null"]}, "scientific_checksum": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "duration_millis": {"type": "integer", "minimum": 0}}}}
+  }
+}
+

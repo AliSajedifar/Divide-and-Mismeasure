@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/run-manifest.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "run_id", "adapter_id", "adapter_version", "treatment_id", "subject", "parser", "configuration", "terminal", "scientific_artifacts", "limitations"],
+  "properties": {
+    "schema_version": {"const": "m2m-run-manifest-v1"},
+    "run_id": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "adapter_id": {"type": "string", "minLength": 1},
+    "adapter_version": {"type": "string", "minLength": 1},
+    "treatment_id": {"type": "string", "minLength": 1},
+    "subject": {
+      "type": "object", "additionalProperties": false,
+      "required": ["subject_id", "display_name", "system_kind", "repository_identity", "repository_revision", "repository_tree"],
+      "properties": {
+        "subject_id": {"type": "string", "minLength": 1}, "display_name": {"type": "string", "minLength": 1},
+        "system_kind": {"const": "MONOLITH"}, "repository_identity": {"type": "string", "minLength": 1},
+        "repository_revision": {"type": "string", "minLength": 1}, "repository_tree": {"type": "string", "minLength": 1}
+      }
+    },
+    "parser": {
+      "type": "object", "additionalProperties": false,
+      "required": ["catalog_contract", "subject_contract", "profile_id", "parser_gate", "export_gate", "primary_repetition", "canonical_sha256", "extension_sha256", "base_schema_sha256", "extension_schema_sha256"],
+      "properties": {
+        "catalog_contract": {"const": "java-parser-adapter-input-catalog-v1"},
+        "subject_contract": {"const": "java-parser-subject-adapter-input-v1"},
+        "profile_id": {"const": "JAVA_TEN_SUBJECT_VALIDATED_PROFILE_V1"},
+        "parser_gate": {"const": "JAVA_TEN_SUBJECT_VALIDATED_PARSER_COMPLETE"},
+        "export_gate": {"const": "JAVA_TEN_SUBJECT_ADAPTER_INPUT_EXPORT_COMPLETE"},
+        "primary_repetition": {"const": 1},
+        "canonical_sha256": {"$ref": "#/$defs/sha"}, "extension_sha256": {"$ref": "#/$defs/sha"},
+        "base_schema_sha256": {"$ref": "#/$defs/sha"}, "extension_schema_sha256": {"$ref": "#/$defs/sha"}
+      }
+    },
+    "configuration": {"type": "object"},
+    "terminal": {"$ref": "#/$defs/terminal"},
+    "scientific_artifacts": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "limitations": {"type": "array", "items": {"type": "string"}}
+  },
+  "$defs": {
+    "sha": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "terminal": {"enum": ["EMITTED_VALIDATED_INPUT", "EMITTED_EXPLICIT_ADAPTED_INPUT", "UNSUPPORTED_MANDATORY_EVIDENCE", "INVALID_PARSER_PACKAGE", "NON_BIJECTIVE_ENTITY_MAPPING", "INVALID_NATIVE_SHAPE", "LOSS_POLICY_VIOLATION"]}
+  }
+}
+

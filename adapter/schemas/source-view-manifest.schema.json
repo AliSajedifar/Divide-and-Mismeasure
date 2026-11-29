@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/source-view-manifest.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "subject_id", "records"],
+  "properties": {
+    "schema_version": {"const": "m2m-source-view-manifest-v1"}, "subject_id": {"type": "string"},
+    "records": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["canonical_file_id", "source_path", "materialized_path", "original_sha256", "materialized_sha256", "encoding", "original_byte_length", "source_root_id", "build_unit_id", "source_set_role", "inclusion_state", "scope_terminal", "byte_preserving"],
+      "properties": {"canonical_file_id": {"type": "string"}, "source_path": {"type": "string"}, "materialized_path": {"type": "string"},
+        "original_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}, "materialized_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "encoding": {"type": "string"}, "original_byte_length": {"type": "integer", "minimum": 0}, "source_root_id": {"type": "string"},
+        "build_unit_id": {"type": ["string", "null"]}, "source_set_role": {"type": "string"}, "inclusion_state": {"type": "string"},
+        "scope_terminal": {"type": "string"}, "byte_preserving": {"type": "boolean"}}}}
+  }
+}
+

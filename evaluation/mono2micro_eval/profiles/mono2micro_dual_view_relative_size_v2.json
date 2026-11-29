@@ -1,0 +1,18 @@
+{
+  "policy_id": "mono2micro_dual_view_relative_size_v2",
+  "base_profile_id": "mono2micro_static_candidate_v1.3",
+  "predecessor_policy_id": "mono2micro_dual_view_relative_size_v1",
+  "source_metrics": ["SM", "ICP", "IFN", "NED-R", "CHD", "CHM"],
+  "common_operation_metrics": ["SM_method", "ICP_method", "IFN_method", "NED-R_method", "CHD_method", "CHM_method_full"],
+  "supplements": ["CHM_fixed_typed", "CHM_method_fixed_typed", "NED-classic (Java TYPE only)"],
+  "cover_metrics": ["CHD_cover", "CHM_cover_full", "CHM_cover_fixed_typed", "NED-R_cover"],
+  "cover_scope": "Actual assigned threshold cover; exact within-service deduplication, cross-service memberships retained",
+  "cover_structural_metrics": "POLICY_REQUIRED; excluded from executed scalar obligation denominator",
+  "relative_size": "sum(n_i outside inclusive Q <= 2*K*n_i <= 3*Q) / Q; source/operation unique mass, cover membership mass",
+  "operation_population": "source_named_declared_v1; direct native MAGNET or exact source-owner lift; operation-bearing services",
+  "typed_scope": "Project-fixed explicit complete signatures; full partition service set retained; empty project typed scope unavailable",
+  "selectors": "Five saved Java alternatives separate from 140 primary selections; fifteen non-Java results reused by ID",
+  "references_requested": false,
+  "arithmetic": "Unchanged base SM/ICP/IFN/CHD/CHM kernels and tokenizer",
+  "authorization": "Completed campaign v19.0 measurement contract"
+}

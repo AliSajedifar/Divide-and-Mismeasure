@@ -1,0 +1,13 @@
+numpy==1.26.4
+pandas==1.5.3
+scikit-learn==1.5.0
+umap-learn==0.5.5
+matplotlib==3.7.1
+seaborn==0.12.2
+tqdm>=4.65.0
+pyarrow>=8.0.0
+grpcio>=1.42.0
+protobuf==3.20.3
+ipywidgets
+# Uncomment the following if you want to generate embeddings with ME-llm2vec
+# llm2vec==0.1.8

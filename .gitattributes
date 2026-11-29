@@ -1,0 +1,4 @@
+# Method inventories, Adapter source identities and scientific fixtures hash the exact bytes.
+* -text
+*.sh text eol=lf
+*.bash text eol=lf

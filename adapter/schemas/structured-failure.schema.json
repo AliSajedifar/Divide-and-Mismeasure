@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/structured-failure.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "terminal", "code", "adapter_id", "treatment_id", "subject_id", "message", "missing_requirements", "evidence"],
+  "properties": {
+    "schema_version": {"const": "m2m-structured-failure-v1"},
+    "terminal": {"enum": ["UNSUPPORTED_MANDATORY_EVIDENCE", "INVALID_PARSER_PACKAGE", "NON_BIJECTIVE_ENTITY_MAPPING", "INVALID_NATIVE_SHAPE", "LOSS_POLICY_VIOLATION"]},
+    "code": {"type": "string", "minLength": 1}, "adapter_id": {"type": "string"}, "treatment_id": {"type": "string"}, "subject_id": {"type": "string"},
+    "message": {"type": "string"}, "missing_requirements": {"type": "array", "items": {"type": "string"}}, "evidence": {"type": "array", "items": {"type": "string"}}
+  }
+}
+

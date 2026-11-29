@@ -1,0 +1,14 @@
+**
+!NOTICES.md
+!mo2om/config/implementation.json
+!mo2om/config/model.json
+!mo2om/docker/requirements.txt
+!mo2om/docker/source-inventory.json
+!mo2om/notices/JSON-java.txt
+!mo2om/notices/NOCD.txt
+!mo2om/notices/UniXcoder.txt
+!mo2om/scripts/run_java.py
+!mo2om/scripts/verify_implementation.py
+!notices/Apache-2.0.txt
+!scripts/adapter_package.py
+!scripts/source_inventory.py

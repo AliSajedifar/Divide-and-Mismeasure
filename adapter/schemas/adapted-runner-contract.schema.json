@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/adapted-runner-contract.schema.json",
+  "type": "object", "additionalProperties": false,
+  "required": ["schema_version", "treatment_id", "node_identity", "artifacts", "adjacency_contract", "document_contract", "runner_responsibilities", "prohibited_adapter_outputs"],
+  "properties": {
+    "schema_version": {"const": "magnet-parser-frdg-runner-contract-v1"}, "treatment_id": {"const": "MAGNET_PARSER_FRDG_STATIC_ABLATION_V1"},
+    "node_identity": {"const": "canonical executable ID"},
+    "artifacts": {"type": "object", "additionalProperties": false, "required": ["nodes", "occurrences", "documents", "adjacency"],
+      "properties": {"nodes": {"const": "nodes.csv"}, "occurrences": {"const": "occurrences.csv"}, "documents": {"const": "method-documents.jsonl"}, "adjacency": {"const": "adjacency.npz"}}},
+    "adjacency_contract": {"type": "object"}, "document_contract": {"type": "object"},
+    "runner_responsibilities": {"type": "array", "items": {"type": "string"}}, "prohibited_adapter_outputs": {"type": "array", "items": {"type": "string"}}
+  }
+}
+

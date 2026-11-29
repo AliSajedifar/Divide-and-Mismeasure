@@ -1,0 +1,42 @@
+{
+  "data-centric/config/external-implementation.json": {
+    "bytes": 4312,
+    "sha256": "c77eea2e0f1bc33f7d516e10b56236a76b4de2a1414538b96589477eff9a890a"
+  },
+  "data-centric/config/java-dependencies.json": {
+    "bytes": 1696,
+    "sha256": "f246979919f2617babe2f95de01ebf4fcca2587899c701520471f40bb6deeca7"
+  },
+  "data-centric/config/resource-binding.json": {
+    "bytes": 6106,
+    "sha256": "4ed41305962e98dc675ab32c24c1c23adb13c5812fb74236ccc6096613d0beff"
+  },
+  "data-centric/docker/requirements.txt": {
+    "bytes": 889,
+    "sha256": "e06f4f24687e30cee6f9a943152ee0b5c4efeaa12dfd0ca7567696f763530954"
+  },
+  "data-centric/scripts/external_implementation.py": {
+    "bytes": 2536,
+    "sha256": "2a2a96d2251bdfb32419da9d7941d25662d8066185880d068f15b321a80d7972"
+  },
+  "data-centric/scripts/run_java.py": {
+    "bytes": 7059,
+    "sha256": "f8c9869990c1d40d71aeb03c01044e988704e49dc2cef8c6c7d0d0e7ebfb77ea"
+  },
+  "notices/Apache-2.0.txt": {
+    "bytes": 11357,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "NOTICES.md": {
+    "bytes": 9641,
+    "sha256": "2ef70919e55138c159cde8d0c44050b70f52430f155bdd03b26b6441b2a82f09"
+  },
+  "scripts/adapter_package.py": {
+    "bytes": 5093,
+    "sha256": "ee1e5d0dee37b00d8efcbbd52690305a07e4b68900ef4d0b87a6090545fcaa57"
+  },
+  "scripts/source_inventory.py": {
+    "bytes": 2377,
+    "sha256": "bfd4dcec2947a8ad7b513ef3f9d55446063bc0958bac8240879f1d85223e4b3c"
+  }
+}

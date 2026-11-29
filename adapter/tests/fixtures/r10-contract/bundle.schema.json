@@ -1,0 +1,401 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.org/schema/parser/2.1/bundle.schema.json",
+  "title": "Mono2Micro Java Parser Bundle 2.1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "analysis", "repository_snapshots", "build_units", "source_roots", "scope_decisions",
+    "source_files", "entities", "java_types", "executables", "fields", "annotation_facts", "lexical_facts", "comment_facts",
+    "invocation_sites", "relations", "diagnostics", "coverage", "extensions"
+  ],
+  "properties": {
+    "analysis": {"$ref": "#/$defs/analysis"},
+    "repository_snapshots": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/repository_snapshot"}},
+    "build_units": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/build_unit"}},
+    "source_roots": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source_root"}},
+    "scope_decisions": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/scope_decision"}},
+    "source_files": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source_file"}},
+    "entities": {"type": "array", "items": {"$ref": "#/$defs/entity"}},
+    "java_types": {"type": "array", "items": {"$ref": "#/$defs/java_type"}},
+    "executables": {"type": "array", "items": {"$ref": "#/$defs/executable"}},
+    "fields": {"type": "array", "items": {"$ref": "#/$defs/field"}},
+    "annotation_facts": {"type": "array", "items": {"$ref": "#/$defs/annotation_fact"}},
+    "lexical_facts": {"type": "array", "items": {"$ref": "#/$defs/lexical_fact"}},
+    "comment_facts": {"type": "array", "items": {"$ref": "#/$defs/comment_fact"}},
+    "invocation_sites": {"type": "array", "items": {"$ref": "#/$defs/site"}},
+    "relations": {"type": "array", "items": {"$ref": "#/$defs/relation"}},
+    "diagnostics": {"type": "array", "items": {"$ref": "#/$defs/diagnostic"}},
+    "coverage": {"$ref": "#/$defs/coverage"},
+    "extensions": {"type": "array", "items": {"$ref": "#/$defs/extension"}}
+  },
+  "$defs": {
+    "non_empty": {"type": "string", "minLength": 1},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "id": {"type": "string", "pattern": "^[a-z-]+:[0-9a-f]{64}$"},
+    "requirement_refs": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^JPR-[A-Z]+-[0-9]{3}$"}
+    },
+    "position": {
+      "type": "object", "additionalProperties": false, "required": ["line", "column"],
+      "properties": {
+        "line": {"type": "integer", "minimum": 1, "maximum": 9007199254740991},
+        "column": {"type": "integer", "minimum": 0, "maximum": 9007199254740991}
+      }
+    },
+    "span": {
+      "type": "object", "additionalProperties": false,
+      "required": ["file_id", "start_utf8_byte", "end_utf8_byte", "start_original_byte", "end_original_byte", "start_position", "end_position"],
+      "properties": {
+        "file_id": {"$ref": "#/$defs/id"},
+        "start_utf8_byte": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "end_utf8_byte": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "start_original_byte": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "end_original_byte": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "start_position": {"$ref": "#/$defs/position"},
+        "end_position": {"$ref": "#/$defs/position"}
+      }
+    },
+    "environment": {
+      "type": "object", "additionalProperties": false,
+      "required": ["environment_hash", "jdk_distribution", "jdk_version", "build_tool_version", "ordered_classpath", "ordered_module_path", "source_hashes", "generated_output_hashes", "frontend_artifacts"],
+      "properties": {
+        "environment_hash": {"$ref": "#/$defs/sha256"},
+        "jdk_distribution": {"$ref": "#/$defs/non_empty"},
+        "jdk_version": {"$ref": "#/$defs/non_empty"},
+        "build_tool_version": {"$ref": "#/$defs/non_empty"},
+        "ordered_classpath": {"type": "array", "items": {"$ref": "#/$defs/non_empty"}},
+        "ordered_module_path": {"type": "array", "items": {"$ref": "#/$defs/non_empty"}},
+        "source_hashes": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/sha256"}},
+        "generated_output_hashes": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/sha256"}},
+        "frontend_artifacts": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/non_empty"}}
+      }
+    },
+    "analysis": {
+      "type": "object", "additionalProperties": false,
+      "required": ["analysis_id", "schema_version", "identity_version", "requested_mode", "achieved_mode", "scientific_config_hash", "implementation_config_hash", "scope_manifest_hash", "semantic_environment", "active_requirements", "active_profiles"],
+      "properties": {
+        "analysis_id": {"type": "string", "pattern": "^analysis:[0-9a-f]{64}$"},
+        "schema_version": {"const": "2.1"},
+        "identity_version": {"const": "m2m-id-v1"},
+        "requested_mode": {"enum": ["FULL", "DEGRADED"]},
+        "achieved_mode": {"enum": ["FULL", "DEGRADED"]},
+        "scientific_config_hash": {"$ref": "#/$defs/sha256"},
+        "implementation_config_hash": {"$ref": "#/$defs/sha256"},
+        "scope_manifest_hash": {"$ref": "#/$defs/sha256"},
+        "semantic_environment": {"$ref": "#/$defs/environment"},
+        "active_requirements": {"$ref": "#/$defs/requirement_refs"},
+        "active_profiles": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/non_empty"}}
+      }
+    },
+    "repository_snapshot": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "repository_key", "revision", "submodule_state_hash", "content_manifest_hash", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "repository_key": {"$ref": "#/$defs/non_empty"}, "revision": {"$ref": "#/$defs/non_empty"},
+        "submodule_state_hash": {"$ref": "#/$defs/sha256"}, "content_manifest_hash": {"$ref": "#/$defs/sha256"},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "build_unit": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "repository_snapshot_id", "build_system", "module_path", "compiler_level", "compiler_options", "ordered_classpath", "ordered_module_path", "dependency_edges", "environment_hash", "completeness_status", "diagnostic_ids", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "repository_snapshot_id": {"$ref": "#/$defs/id"},
+        "build_system": {"enum": ["MAVEN", "GRADLE", "MANUAL"]}, "module_path": {"$ref": "#/$defs/non_empty"},
+        "compiler_level": {"type": "integer", "minimum": 8, "maximum": 21},
+        "compiler_options": {"type": "object", "additionalProperties": {"type": "string"}},
+        "ordered_classpath": {"type": "array", "items": {"$ref": "#/$defs/non_empty"}},
+        "ordered_module_path": {"type": "array", "items": {"$ref": "#/$defs/non_empty"}},
+        "dependency_edges": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/non_empty"}},
+        "environment_hash": {"$ref": "#/$defs/sha256"},
+        "completeness_status": {"enum": ["COMPLETE", "INCOMPLETE", "FAILED", "NOT_ATTEMPTED"]},
+        "diagnostic_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^diagnostic:[0-9a-f]{64}$"}},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "source_root": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "build_unit_id", "path", "source_set_role", "origin", "inclusion_state", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "build_unit_id": {"$ref": "#/$defs/id"}, "path": {"$ref": "#/$defs/non_empty"},
+        "source_set_role": {"$ref": "#/$defs/source_role"}, "origin": {"$ref": "#/$defs/source_origin"},
+        "inclusion_state": {"enum": ["INCLUDED", "EXCLUDED", "UNRESOLVED"]},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "scope_decision": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "subject_id", "subject_kind", "path", "inclusion_state", "source_set_role", "origin", "component_role", "reason", "evidence_refs", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "subject_id": {"$ref": "#/$defs/id"}, "subject_kind": {"enum": ["SOURCE_ROOT", "SOURCE_FILE"]},
+        "path": {"$ref": "#/$defs/non_empty"}, "inclusion_state": {"enum": ["INCLUDED", "EXCLUDED", "UNRESOLVED"]},
+        "source_set_role": {"$ref": "#/$defs/source_role"}, "origin": {"$ref": "#/$defs/source_origin"},
+        "component_role": {"enum": ["APPLICATION", "SHARED_LIBRARY", "INFRASTRUCTURE_PLATFORM", "INACTIVE_OPTIONAL", "UNKNOWN"]},
+        "reason": {"$ref": "#/$defs/non_empty"},
+        "evidence_refs": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/non_empty"}},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "source_role": {"enum": ["PRODUCTION", "TEST", "GENERATED", "EXAMPLE", "VENDORED", "SHARED_LIBRARY", "INFRASTRUCTURE_PLATFORM", "INACTIVE_OPTIONAL", "UNKNOWN"]},
+    "source_origin": {"enum": ["DECLARED_BUILD", "DISCOVERED", "HANDWRITTEN", "COMMITTED_GENERATED", "BUILD_GENERATED", "GENERATED", "VENDORED", "MANIFEST"]},
+    "source_file": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "source_root_id", "path", "original_hash", "original_byte_length", "encoding", "original_content_base64", "canonical_utf8_length", "canonical_utf8_text", "source_set_role", "origin", "component_role", "inclusion_state", "parse_status", "diagnostic_ids", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "source_root_id": {"$ref": "#/$defs/id"}, "path": {"$ref": "#/$defs/non_empty"},
+        "original_hash": {"$ref": "#/$defs/sha256"}, "original_byte_length": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "encoding": {"$ref": "#/$defs/non_empty"}, "original_content_base64": {"type": "string", "pattern": "^[A-Za-z0-9+/]*={0,2}$"},
+        "canonical_utf8_length": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+        "canonical_utf8_text": {"type": "string"}, "source_set_role": {"$ref": "#/$defs/source_role"},
+        "origin": {"$ref": "#/$defs/source_origin"},
+        "component_role": {"enum": ["APPLICATION", "SHARED_LIBRARY", "INFRASTRUCTURE_PLATFORM", "INACTIVE_OPTIONAL", "UNKNOWN"]},
+        "inclusion_state": {"enum": ["INCLUDED", "EXCLUDED", "UNRESOLVED"]},
+        "parse_status": {"enum": ["PARSED_FULL", "PARSED_PARTIAL", "PARSED_FAILED", "NOT_ATTEMPTED"]},
+        "diagnostic_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^diagnostic:[0-9a-f]{64}$"}},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "entity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "kind", "name", "file_id", "origin", "inclusion_state", "requirement_refs", "extension_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "kind": {"enum": ["PACKAGE", "TYPE", "EXECUTABLE", "FIELD", "PARAMETER", "INITIALIZER"]},
+        "name": {"$ref": "#/$defs/non_empty"}, "qualified_name": {"$ref": "#/$defs/non_empty"},
+        "signature": {"$ref": "#/$defs/non_empty"}, "owner_id": {"$ref": "#/$defs/id"},
+        "file_id": {"$ref": "#/$defs/id"}, "span": {"$ref": "#/$defs/span"}, "exact_source_slice": {"type": "string"},
+        "origin": {"enum": ["HANDWRITTEN", "LANGUAGE_IMPLICIT", "GENERATED", "TRANSFORMED"]},
+        "inclusion_state": {"enum": ["INCLUDED", "EXCLUDED"]},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"},
+        "extension_refs": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
+      },
+      "allOf": [
+        {"if": {"properties": {"origin": {"const": "LANGUAGE_IMPLICIT"}}}, "then": {"not": {"anyOf": [{"required": ["span"]}, {"required": ["exact_source_slice"]}]}}},
+        {"if": {"properties": {"origin": {"enum": ["HANDWRITTEN", "GENERATED", "TRANSFORMED"]}}}, "then": {"required": ["span", "exact_source_slice"]}}
+      ]
+    },
+    "java_type": {
+      "type": "object", "additionalProperties": false,
+      "required": ["entity_id", "declaration_kind", "nesting_kind", "modifiers", "requirement_refs"],
+      "properties": {
+        "entity_id": {"$ref": "#/$defs/id"},
+        "declaration_kind": {"enum": ["CLASS", "INTERFACE", "ENUM", "ANNOTATION", "RECORD"]},
+        "nesting_kind": {"enum": ["TOP_LEVEL", "MEMBER", "LOCAL", "ANONYMOUS"]},
+        "enclosing_type_id": {"$ref": "#/$defs/id"}, "enclosing_executable_id": {"$ref": "#/$defs/id"},
+        "modifiers": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/non_empty"}},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "executable": {
+      "type": "object", "additionalProperties": false,
+      "required": ["entity_id", "owner_type_id", "executable_kind", "declaration_signature", "syntactic_signature", "source_parameter_types", "type_parameter_count", "varargs", "origin", "implicit", "requirement_refs"],
+      "properties": {
+        "entity_id": {"$ref": "#/$defs/id"}, "owner_type_id": {"$ref": "#/$defs/id"},
+        "executable_kind": {"enum": ["METHOD", "CONSTRUCTOR", "STATIC_INITIALIZER", "INSTANCE_INITIALIZER"]},
+        "declaration_signature": {"$ref": "#/$defs/non_empty"}, "syntactic_signature": {"$ref": "#/$defs/non_empty"},
+        "source_parameter_types": {"type": "array", "items": {"type": "string"}},
+        "type_parameter_count": {"type": "integer", "minimum": 0}, "varargs": {"type": "boolean"},
+        "origin": {"enum": ["HANDWRITTEN", "LANGUAGE_IMPLICIT", "GENERATED", "TRANSFORMED"]},
+        "implicit": {"type": "boolean"}, "declaration_span": {"$ref": "#/$defs/span"},
+        "body_span": {"$ref": "#/$defs/span"}, "exact_source_slice": {"type": "string"},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "field": {
+      "type": "object", "additionalProperties": false,
+      "required": ["entity_id", "owner_type_id", "source_order_ordinal", "declared_type_syntax", "declared_type", "declaration_span", "exact_source_slice", "origin", "requirement_refs"],
+      "properties": {
+        "entity_id": {"$ref": "#/$defs/id"}, "owner_type_id": {"$ref": "#/$defs/id"},
+        "source_order_ordinal": {"type": "integer", "minimum": 0},
+        "declared_type_syntax": {"$ref": "#/$defs/non_empty"},
+        "declared_type": {"$ref": "#/$defs/resolution"},
+        "declaration_span": {"$ref": "#/$defs/span"}, "exact_source_slice": {"$ref": "#/$defs/non_empty"},
+        "origin": {"enum": ["HANDWRITTEN", "GENERATED", "TRANSFORMED"]},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "annotation_value": {
+      "type": "object", "additionalProperties": false,
+      "required": ["member_name", "value_kind", "normalized_value", "origin", "resolution"],
+      "properties": {
+        "member_name": {"$ref": "#/$defs/non_empty"},
+        "value_kind": {"enum": ["LITERAL", "ARRAY", "ENUM", "CLASS_LITERAL", "NESTED_ANNOTATION", "CONSTANT"]},
+        "raw_expression": {"$ref": "#/$defs/non_empty"}, "normalized_value": {"$ref": "#/$defs/annotation_normalized_value"},
+        "origin": {"enum": ["EXPLICIT", "DEFAULT"]}, "resolution": {"$ref": "#/$defs/resolution"}
+      },
+      "allOf": [
+        {"if": {"properties": {"origin": {"const": "DEFAULT"}}}, "then": {"not": {"required": ["raw_expression"]}}},
+        {"if": {"properties": {"origin": {"const": "EXPLICIT"}}}, "then": {"required": ["raw_expression"]}}
+      ]
+    },
+    "annotation_normalized_value": {
+      "oneOf": [
+        {"type": "object", "additionalProperties": false, "required": ["kind", "literal_kind", "canonical_value"], "properties": {"kind": {"const": "LITERAL"}, "literal_kind": {"enum": ["BOOLEAN", "BYTE", "SHORT", "INT", "LONG", "FLOAT", "DOUBLE", "CHAR", "STRING"]}, "canonical_value": {"type": "string"}}},
+        {"type": "object", "additionalProperties": false, "required": ["kind", "enum_type", "constant_name"], "properties": {"kind": {"const": "ENUM_CONSTANT"}, "enum_type": {"$ref": "#/$defs/reference"}, "constant_name": {"$ref": "#/$defs/non_empty"}}},
+        {"type": "object", "additionalProperties": false, "required": ["kind", "type_reference"], "properties": {"kind": {"const": "CLASS_LITERAL"}, "type_reference": {"$ref": "#/$defs/reference"}}},
+        {"type": "object", "additionalProperties": false, "required": ["kind", "elements"], "properties": {"kind": {"const": "ARRAY"}, "elements": {"type": "array", "items": {"$ref": "#/$defs/annotation_normalized_value"}}}},
+        {"type": "object", "additionalProperties": false, "required": ["kind", "annotation_type", "member_values"], "properties": {"kind": {"const": "NESTED_ANNOTATION"}, "annotation_type": {"$ref": "#/$defs/reference"}, "member_values": {"type": "array", "items": {"$ref": "#/$defs/annotation_value"}}}},
+        {"type": "object", "additionalProperties": false, "required": ["kind", "constant_reference", "value"], "properties": {"kind": {"const": "CONSTANT"}, "constant_reference": {"$ref": "#/$defs/reference"}, "value": {"$ref": "#/$defs/annotation_normalized_value"}}}
+      ]
+    },
+    "annotation_fact": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "target_id", "file_id", "span", "exact_source_slice", "annotation_type", "member_values", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "target_id": {"$ref": "#/$defs/id"}, "file_id": {"$ref": "#/$defs/id"}, "span": {"$ref": "#/$defs/span"},
+        "exact_source_slice": {"$ref": "#/$defs/non_empty"}, "annotation_type": {"$ref": "#/$defs/resolution"},
+        "member_values": {"type": "array", "items": {"$ref": "#/$defs/annotation_value"}},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "lexical_fact": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "target_id", "file_id", "span", "exact_source_slice", "identifier_role", "raw_text", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "target_id": {"$ref": "#/$defs/id"}, "file_id": {"$ref": "#/$defs/id"},
+        "span": {"$ref": "#/$defs/span"}, "exact_source_slice": {"$ref": "#/$defs/non_empty"},
+        "identifier_role": {"enum": ["TYPE", "METHOD", "CONSTRUCTOR", "FIELD", "PARAMETER", "LOCAL", "PACKAGE"]},
+        "raw_text": {"$ref": "#/$defs/non_empty"}, "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "comment_fact": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "file_id", "span", "exact_source_slice", "raw_text", "comment_kind", "adjacency_target_ids", "association_status", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "file_id": {"$ref": "#/$defs/id"}, "span": {"$ref": "#/$defs/span"},
+        "exact_source_slice": {"$ref": "#/$defs/non_empty"}, "raw_text": {"$ref": "#/$defs/non_empty"},
+        "comment_kind": {"enum": ["LINE", "BLOCK", "JAVADOC"]},
+        "containment_owner_id": {"$ref": "#/$defs/id"}, "doc_target_id": {"$ref": "#/$defs/id"},
+        "adjacency_target_ids": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "association_status": {"enum": ["OWNED", "AMBIGUOUS", "FILE_OWNED", "UNRESOLVED"]},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "site": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "caller_id", "file_id", "kind", "lexical_name", "lexical_descriptor", "span", "exact_source_slice", "argument_count", "declared_target", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "caller_id": {"$ref": "#/$defs/id"}, "file_id": {"$ref": "#/$defs/id"},
+        "kind": {"enum": ["METHOD_CALL", "CONSTRUCTOR_CALL", "METHOD_REFERENCE"]},
+        "lexical_name": {"$ref": "#/$defs/non_empty"}, "lexical_descriptor": {"$ref": "#/$defs/non_empty"},
+        "span": {"$ref": "#/$defs/span"}, "exact_source_slice": {"$ref": "#/$defs/non_empty"},
+        "receiver_source_slice": {"type": "string"}, "argument_count": {"type": "integer", "minimum": 0},
+        "receiver_static_type_reference": {"$ref": "#/$defs/reference"},
+        "declared_target": {"$ref": "#/$defs/resolution"},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "relation": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "semantic_key", "kind", "source_id", "target_reference", "evidence_channel", "requirement_refs"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "semantic_key": {"$ref": "#/$defs/non_empty"},
+        "kind": {"enum": ["DECLARES_TYPE", "DECLARES_EXECUTABLE", "DECLARES_FIELD", "INVOKES_DECLARED"]},
+        "source_id": {"$ref": "#/$defs/id"}, "target_reference": {"$ref": "#/$defs/reference"},
+        "site_id": {"$ref": "#/$defs/id"},
+        "occurrence_index": {"type": "integer", "minimum": 0},
+        "evidence_channel": {"enum": ["JAVA_DECLARED_TARGET", "JAVA_LEXICAL_DECLARATION"]},
+        "declared_target": {"$ref": "#/$defs/resolution"}, "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      },
+      "allOf": [
+        {"if": {"properties": {"kind": {"const": "INVOKES_DECLARED"}}}, "then": {"required": ["site_id", "occurrence_index", "declared_target"]}},
+        {"if": {"properties": {"kind": {"enum": ["DECLARES_TYPE", "DECLARES_EXECUTABLE", "DECLARES_FIELD"]}}}, "then": {"not": {"anyOf": [{"required": ["site_id"]}, {"required": ["occurrence_index"]}, {"required": ["declared_target"]}]}}}
+      ]
+    },
+    "reference": {
+      "oneOf": [
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "stable_id"], "properties": {"reference_kind": {"const": "LOCAL"}, "stable_id": {"$ref": "#/$defs/id"}, "descriptor": {"type": "string"}}},
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "stable_id", "scope_root_id"], "properties": {"reference_kind": {"const": "PROJECT_EXCLUDED"}, "stable_id": {"$ref": "#/$defs/id"}, "scope_root_id": {"$ref": "#/$defs/id"}, "descriptor": {"type": "string"}}},
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "external_id", "descriptor"], "properties": {"reference_kind": {"const": "EXTERNAL"}, "external_id": {"$ref": "#/$defs/id"}, "descriptor": {"$ref": "#/$defs/non_empty"}, "origin": {"type": "string"}}},
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "descriptor", "expected_kind"], "properties": {"reference_kind": {"const": "UNRESOLVED"}, "descriptor": {"$ref": "#/$defs/non_empty"}, "expected_kind": {"$ref": "#/$defs/non_empty"}}},
+        {"type": "object", "additionalProperties": false, "required": ["reference_kind", "values", "descriptor"], "properties": {"reference_kind": {"const": "CANDIDATES"}, "values": {"type": "array", "minItems": 2, "items": {"$ref": "#/$defs/reference"}}, "descriptor": {"$ref": "#/$defs/non_empty"}}}
+      ]
+    },
+    "resolution": {
+      "type": "object", "additionalProperties": false,
+      "required": ["requested", "attempted", "status", "candidates", "diagnostic_ids"],
+      "properties": {
+        "requested": {"type": "boolean"}, "attempted": {"type": "boolean"},
+        "status": {"enum": ["RESOLVED_LOCAL", "RESOLVED_PROJECT_EXCLUDED", "RESOLVED_EXTERNAL", "RECOVERED_PARTIAL", "AMBIGUOUS", "UNRESOLVED", "NOT_ATTEMPTED", "NOT_APPLICABLE", "EXCLUDED", "FAILED"]},
+        "target": {"$ref": "#/$defs/reference"}, "candidates": {"type": "array", "items": {"$ref": "#/$defs/reference"}},
+        "descriptor": {"type": "string"}, "cause_code": {"$ref": "#/$defs/non_empty"},
+        "declaring_type_reference": {"$ref": "#/$defs/reference"},
+        "receiver_type_reference": {"$ref": "#/$defs/reference"},
+        "native_evidence_reference": {"$ref": "#/$defs/non_empty"},
+        "diagnostic_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^diagnostic:[0-9a-f]{64}$"}}
+      }
+    },
+    "diagnostic": {
+      "type": "object", "additionalProperties": false,
+      "required": ["diagnostic_id", "code", "category", "severity", "stage", "parameters", "related_fact_ids", "disposition", "requirement_refs"],
+      "properties": {
+        "diagnostic_id": {"type": "string", "pattern": "^diagnostic:[0-9a-f]{64}$"},
+        "code": {"type": "string", "pattern": "^M2M-[A-Z0-9-]+$"},
+        "category": {"enum": ["SCOPE_CONFIGURATION", "SOURCE", "BUILD_MODEL", "PARSE_RECOVERY", "RESOLUTION", "UNSUPPORTED_CONSTRUCT", "GENERATED_SOURCE", "NORMALIZATION", "COVERAGE", "IDENTITY", "SCHEMA_SERIALIZATION", "EXTENSION_PROFILE", "INTERNAL_TOOL"]},
+        "severity": {"enum": ["INFO", "WARNING", "ERROR", "FATAL"]},
+        "stage": {"enum": ["REQUEST", "SCOPE", "DISCOVERY", "BUILD_MODEL", "BUILD_EXECUTION", "SOURCE_ACQUISITION", "PARSE", "RESOLUTION", "EXTRACTION", "IDENTITY", "REPRESENTATION", "VALIDATION", "SERIALIZATION", "ADAPTER"]},
+        "location": {"$ref": "#/$defs/span"}, "parameters": {"type": "object", "additionalProperties": {"type": "string"}},
+        "related_fact_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "disposition": {"enum": ["CONTINUED", "FACT_DROPPED", "FILE_PARTIAL", "MODE_DOWNGRADED", "BUNDLE_REJECTED", "RUN_ABORTED"]},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "candidate_key": {
+      "type": "object", "additionalProperties": false,
+      "required": ["dimension", "kind", "source_key"],
+      "properties": {
+        "dimension": {"enum": ["SCOPE", "FILE", "ENTITY", "RESOLUTION", "RELATION", "ANNOTATION", "LEXICAL", "NORMALIZATION", "VALIDATION", "ADAPTER"]},
+        "kind": {"$ref": "#/$defs/non_empty"}, "source_key": {"$ref": "#/$defs/non_empty"}
+      }
+    },
+    "coverage_event": {
+      "type": "object", "additionalProperties": false,
+      "required": ["candidate", "terminal_state", "diagnostic_ids"],
+      "properties": {
+        "candidate": {"$ref": "#/$defs/candidate_key"},
+        "terminal_state": {"enum": ["EMITTED", "EMITTED_PARTIAL", "EMITTED_UNRESOLVED", "EXCLUDED", "NOT_ATTEMPTED", "DROPPED_EXPLICIT", "INVALID_REJECTED", "CLASSIFIED_FAILURE", "SKIPPED_BY_POLICY", "UNOBSERVABLE_DENOMINATOR"]},
+        "cause_code": {"$ref": "#/$defs/non_empty"},
+        "diagnostic_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string", "pattern": "^diagnostic:[0-9a-f]{64}$"}}
+      }
+    },
+    "coverage": {
+      "type": "object", "additionalProperties": false,
+      "required": ["contract_version", "observed_candidates", "terminal_candidates", "terminal_buckets", "unobservable_denominators", "conserved", "events", "denominator_definitions", "conservation_checks", "silent_loss_count", "invariant_status", "requirement_refs"],
+      "properties": {
+        "contract_version": {"const": "2.0.0"},
+        "observed_candidates": {"type": "integer", "minimum": 0}, "terminal_candidates": {"type": "integer", "minimum": 0},
+        "terminal_buckets": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+        "unobservable_denominators": {"type": "integer", "minimum": 0}, "conserved": {"const": true},
+        "events": {"type": "array", "items": {"$ref": "#/$defs/coverage_event"}},
+        "denominator_definitions": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/non_empty"}},
+        "conservation_checks": {"type": "object", "minProperties": 1, "additionalProperties": {"const": true}},
+        "silent_loss_count": {"const": 0}, "invariant_status": {"const": "SATISFIED"},
+        "requirement_refs": {"$ref": "#/$defs/requirement_refs"}
+      }
+    },
+    "extension": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "namespace", "version", "profile_id", "required_semantics", "subjects", "provenance", "requirement_refs", "payload"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "namespace": {"type": "string", "pattern": "^[a-zA-Z0-9]+(\\.[a-zA-Z0-9_-]+)+$"},
+        "version": {"$ref": "#/$defs/non_empty"}, "profile_id": {"$ref": "#/$defs/non_empty"},
+        "required_semantics": {"type": "boolean"}, "subjects": {"type": "array", "items": {"$ref": "#/$defs/id"}},
+        "provenance": {"$ref": "#/$defs/non_empty"}, "requirement_refs": {"$ref": "#/$defs/requirement_refs"},
+        "payload": {"type": "object"}
+      }
+    }
+  }
+}
+

@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mono2micro.local/schemas/source-transformation-evidence-v2.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "subject_id",
+    "source_order",
+    "transformation_rule_version",
+    "rule",
+    "canonical_utf8_source",
+    "separator",
+    "separator_policy",
+    "inserted_separator_count",
+    "files"
+  ],
+  "properties": {
+    "schema_version": {"const": "m2m-source-transformation-evidence-v2"},
+    "subject_id": {"type": "string", "minLength": 1},
+    "source_order": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/safe_relative_path"}
+    },
+    "transformation_rule_version": {"const": "MO2OM_PACKAGE_DECLARATION_REMOVAL_V2"},
+    "rule": {
+      "const": "remove only a complete qualified Java package declaration line whose first token after optional horizontal whitespace is exactly 'package', whose semicolon is followed only by whitespace or a line comment, and which is outside comments and literals"
+    },
+    "canonical_utf8_source": {"const": true},
+    "separator": {"const": "LF"},
+    "separator_policy": {"const": "EXACTLY_ONE_INSERTED_LF_BETWEEN_CONTRIBUTIONS"},
+    "inserted_separator_count": {"type": "integer", "minimum": 0},
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "ordinal",
+          "parser_file_id",
+          "safe_relative_path",
+          "input_utf8_byte_count",
+          "input_utf8_sha256",
+          "output_utf8_byte_count",
+          "resulting_contribution_sha256",
+          "removed_lines"
+        ],
+        "properties": {
+          "ordinal": {"type": "integer", "minimum": 0},
+          "parser_file_id": {"type": "string", "minLength": 1},
+          "safe_relative_path": {"$ref": "#/$defs/safe_relative_path"},
+          "input_utf8_byte_count": {"type": "integer", "minimum": 0},
+          "input_utf8_sha256": {"$ref": "#/$defs/sha256"},
+          "output_utf8_byte_count": {"type": "integer", "minimum": 0},
+          "resulting_contribution_sha256": {"$ref": "#/$defs/sha256"},
+          "removed_lines": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {"$ref": "#/$defs/removed_line"}
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "safe_relative_path": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*\\\\)(?!.*(?:^|/)\\.\\.(?:/|$)).+$"
+    },
+    "removed_line": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "parser_file_id",
+        "safe_relative_path",
+        "original_line_number",
+        "original_line_utf8_byte_count",
+        "original_line_utf8_sha256",
+        "transformation_rule_version",
+        "reason",
+        "resulting_contribution_sha256"
+      ],
+      "properties": {
+        "parser_file_id": {"type": "string", "minLength": 1},
+        "safe_relative_path": {"$ref": "#/$defs/safe_relative_path"},
+        "original_line_number": {"type": "integer", "minimum": 1},
+        "original_line_utf8_byte_count": {"type": "integer", "minimum": 1},
+        "original_line_utf8_sha256": {"$ref": "#/$defs/sha256"},
+        "transformation_rule_version": {"const": "MO2OM_PACKAGE_DECLARATION_REMOVAL_V2"},
+        "reason": {"const": "MATCHED_QUALIFIED_PACKAGE_DECLARATION_OUTSIDE_COMMENT_OR_LITERAL"},
+        "resulting_contribution_sha256": {"$ref": "#/$defs/sha256"}
+      }
+    }
+  }
+}

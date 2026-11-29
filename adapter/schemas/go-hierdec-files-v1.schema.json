@@ -1,0 +1,85 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract_version",
+    "treatment_id",
+    "approach",
+    "granularity",
+    "structural",
+    "semantic",
+    "clustering"
+  ],
+  "properties": {
+    "contract_version": {
+      "const": "go-hierdec-files-v1"
+    },
+    "treatment_id": {
+      "const": "HIERDEC_GO_FILE_STATIC_V1"
+    },
+    "approach": {
+      "const": "hierDec"
+    },
+    "granularity": {
+      "const": "file"
+    },
+    "structural": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "features_path",
+        "atoms_path",
+        "similarity"
+      ],
+      "properties": {
+        "features_path": {
+          "const": "structural/file_calls.npy"
+        },
+        "atoms_path": {
+          "const": "structural/file_names.json"
+        },
+        "similarity": {
+          "const": "call"
+        }
+      }
+    },
+    "semantic": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "features_path",
+        "atoms_path",
+        "aggregation"
+      ],
+      "properties": {
+        "features_path": {
+          "const": "semantic/file_tfidf.npy"
+        },
+        "atoms_path": {
+          "const": "semantic/file_names.json"
+        },
+        "aggregation": {
+          "const": "mean"
+        }
+      }
+    },
+    "clustering": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "atoms"
+      ],
+      "properties": {
+        "atoms": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^go-file:[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,82 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "m2m-adapters"
+version = "1.2.0.dev1"
+description = "Loss-aware Parser-to-method input adapters for the seven-method Mono2Micro study"
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+license = "Apache-2.0 AND MIT"
+license-files = ["LICENSE", "docs/NOTICES.md", "docs/licenses/*.txt"]
+authors = [{name = "Mono2Micro Adapter Study"}]
+dependencies = [
+  "ijson==3.5.1",
+  "jsonschema==4.25.1",
+  "numpy==1.26.4",
+  "pyarrow==22.0.0"
+]
+
+[project.optional-dependencies]
+cohort = ["pandas==2.2.0"]
+dev = [
+  "mypy==1.18.2",
+  "pandas==2.2.0",
+  "pytest==8.4.2",
+  "pytest-cov==7.0.0",
+  "ruff==0.13.1"
+]
+
+[project.scripts]
+m2m-adapters = "m2m_adapters.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+m2m_adapters = ["py.typed"]
+
+[tool.setuptools.exclude-package-data]
+m2m_adapters = ["assets/stopwords-en-nltk-3.9.1.txt"]
+
+[tool.setuptools.data-files]
+configs = ["configs/*.json"]
+"configs/veriarch_java" = ["configs/veriarch_java/*.json"]
+"tools" = ["tools/go_dcp_syntax.go"]
+"." = ["requirements-runtime.lock", "requirements.lock"]
+schemas = ["schemas/*.json"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --strict-config"
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["real_parser: exercises the immutable real Parser-v1 export; enabled with M2M_RUN_REAL_PARSER_TESTS=1"]
+
+[tool.coverage.run]
+branch = true
+source = ["m2m_adapters"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+# Clean-room unit/adversarial coverage; frozen-Parser probes are reported
+# separately and are never merged into this threshold.
+fail_under = 67
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unreachable = true
+files = ["src/m2m_adapters"]

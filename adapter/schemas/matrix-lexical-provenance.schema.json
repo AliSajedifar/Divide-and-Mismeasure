@@ -1,0 +1,383 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "source_document",
+    "source_sha256",
+    "composition",
+    "encoding",
+    "stemming",
+    "comments",
+    "fact_order",
+    "vocabulary_settings",
+    "documents",
+    "excluded"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "m2m-matrix-lexical-provenance-v1"
+    },
+    "source_document": {
+      "type": "string"
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "composition": {
+      "const": "ORDERED_NONEMPTY_RAW_TEXT_OR_EXACT_SOURCE_SLICE_LF_JOIN"
+    },
+    "encoding": {
+      "const": "UTF-8"
+    },
+    "stemming": {
+      "const": "NONE"
+    },
+    "comments": {
+      "const": "NOT_CONSUMED"
+    },
+    "fact_order": {
+      "const": "FILE_ID_UTF8_START_END_FACT_ID_UTF8_SOURCE_UTF8"
+    },
+    "vocabulary_settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "tokenizer_version",
+        "tf_scheme",
+        "idf_scheme",
+        "normalization",
+        "entity_count",
+        "vocabulary",
+        "document_frequency",
+        "source_fact_count",
+        "stopwords_sha256"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "m2m-vocabulary-manifest-v1"
+        },
+        "tokenizer_version": {
+          "type": "string"
+        },
+        "tf_scheme": {
+          "type": "string"
+        },
+        "idf_scheme": {
+          "type": "string"
+        },
+        "normalization": {
+          "type": "string"
+        },
+        "entity_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "vocabulary": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "document_frequency": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "source_fact_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "stopwords_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "canonical_id",
+          "native_row",
+          "native_alias",
+          "contributors",
+          "document",
+          "document_sha256",
+          "measurement_state"
+        ],
+        "properties": {
+          "canonical_id": {
+            "type": "string"
+          },
+          "native_row": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "native_alias": {
+            "type": "string"
+          },
+          "contributors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "fact_id",
+                "target_id",
+                "source_pointer",
+                "source_file_id",
+                "span",
+                "fragment"
+              ],
+              "properties": {
+                "fact_id": {
+                  "type": "string"
+                },
+                "target_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "source_pointer": {
+                  "type": "string",
+                  "pattern": "^/lexical_facts/[0-9]+$"
+                },
+                "source_file_id": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "span": {
+                  "type": [
+                    "object",
+                    "null"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "file_id": {
+                      "type": "string"
+                    },
+                    "start_utf8_byte": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "end_utf8_byte": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "start_line": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "end_line": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "start_column": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "end_column": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "start_original_byte": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "end_original_byte": {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    "start_position": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "line",
+                        "column"
+                      ],
+                      "properties": {
+                        "line": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "column": {
+                          "type": "integer",
+                          "minimum": 0
+                        }
+                      }
+                    },
+                    "end_position": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "line",
+                        "column"
+                      ],
+                      "properties": {
+                        "line": {
+                          "type": "integer",
+                          "minimum": 0
+                        },
+                        "column": {
+                          "type": "integer",
+                          "minimum": 0
+                        }
+                      }
+                    }
+                  }
+                },
+                "fragment": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "document": {
+            "type": "string"
+          },
+          "document_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "measurement_state": {
+            "const": "MEASURED"
+          }
+        }
+      }
+    },
+    "excluded": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "fact_id",
+          "target_id",
+          "source_pointer",
+          "source_file_id",
+          "span",
+          "fragment",
+          "reason"
+        ],
+        "properties": {
+          "fact_id": {
+            "type": "string"
+          },
+          "target_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_pointer": {
+            "type": "string",
+            "pattern": "^/lexical_facts/[0-9]+$"
+          },
+          "source_file_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "span": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "file_id": {
+                "type": "string"
+              },
+              "start_utf8_byte": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_utf8_byte": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "start_line": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_line": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "start_column": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_column": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "start_original_byte": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end_original_byte": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "start_position": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "line",
+                  "column"
+                ],
+                "properties": {
+                  "line": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "column": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              },
+              "end_position": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "line",
+                  "column"
+                ],
+                "properties": {
+                  "line": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "column": {
+                    "type": "integer",
+                    "minimum": 0
+                  }
+                }
+              }
+            }
+          },
+          "fragment": {
+            "type": "string"
+          },
+          "reason": {
+            "const": "NO_ADMITTED_TYPE_OWNER"
+          }
+        }
+      }
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
