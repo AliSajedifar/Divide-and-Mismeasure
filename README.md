@@ -24,6 +24,8 @@ For new Java HierDec, MSExtractor and RLDec lexical projections, the affected Ja
 | [Methods quickstart](methods/README.md) | Supported Java projections → native assignments, memberships or hierarchy, according to method | Use a separate environment for each numerical stack. The Windows MSExtractor route below uses CPython 3.11. Mo2oM and Data-Centric runs require a JDK and an operator-supplied implementation matching the per-file pins. Some routes also require separately acquired model weights or corpora. [Install by method](methods/docs/METHODS_LAYOUT.md) · [Selected settings](methods/profiles/selected-settings.json) |
 | [Evaluation quickstart](evaluation/README.md) | Saved native result, matching source evidence and ID mapping → metric rows, manifest and HTML report | The ordinary evaluator runs in a separate CPython 3.11 environment using the standard library. The optional dual-view array reader uses NumPy. [Request and reader contracts](evaluation/docs/usage.md) · [Metric definitions](evaluation/docs/metrics.md) |
 
+For your own Go module, follow the [parser-to-Adapter walkthrough](adapter/docs/go-native-v1.md). If you already have a supported method’s saved output and matching source evidence, follow [Prepare a request for your output](evaluation/docs/usage.md#prepare-a-request-for-your-output).
+
 ## Start with the bundled Ticket Monster project
 
 From the repository root, run the commands below in PowerShell 7.4+ with Windows x64 CPython 3.11. The included projection of the Apache-licensed Ticket Monster monolith has both input ledgers and all 83 ordered Java types. HierDec reads the sealed arrays, runs its static DBSCAN hierarchy and reads back every layer. This starter begins at the Adapter **output** boundary. It needs no parser delivery, model download or reference labels. The Python dependencies are installed from the method lock.
@@ -93,6 +95,12 @@ The [small profile](methods/msextractor/examples/small.json) used seed 0, popula
 - The ordinary FoodFrenzy packet reproduces its HTML from the saved manifest and scalar rows. Packet verification checks internal consistency. Authentication of external source evidence requires the original bytes and a trusted identity. [Evaluation CLI](evaluation/docs/usage.md)
 
 For new treatments or readers, follow the component contracts. [Adapter architecture](adapter/docs/ARCHITECTURE.md) · [Method workers](methods/docs/DEVELOPING_METHODS.md) · [Evaluation development](evaluation/docs/development.md)
+
+## Citing this toolkit
+
+To cite this source release, use *Mono2Micro Benchmark*, version 0.1.0 [computer software], GitHub. [Versioned release](https://github.com/AliSajedifar/microservice-decomposition-benchmark/releases/tag/v0.1.0)
+
+When reporting results for a decomposition method, also cite the original work listed in the [method references](methods/NOTICES.md).
 
 ## Licenses and attribution
 
