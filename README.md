@@ -9,6 +9,10 @@ Choose a workflow by the result you want to produce. Each workflow has its own e
 
 For Baselines, start with [your own project](baseline-benchmark/docs/USAGE.md#from-your-python-source-to-a-result), compare the [five family profiles](baseline-benchmark/docs/USAGE.md#family-profiles), interpret the [local metrics](baseline-benchmark/evaluation/README.md#final-seven-metrics), or [extend a family, adapter or metric](baseline-benchmark/docs/DEVELOPMENT.md).
 
+## Benchmark applications: PetClinic across four languages
+
+The [PetClinic Cross-Language Benchmark](https://github.com/AliSajedifar/petclinic-cross-language-benchmark) provides runnable Java, JavaScript, Go and Python application subjects with a shared behavioral contract and source mappings. Use that repository to run the applications or inspect corresponding operations. This repository provides the decomposition-method and Baseline workflows.
+
 ## Decomposition-method benchmark
 
 Ticket Monster includes its prepared input. The parsers have a [separate repository](https://github.com/AliSajedifar/loss-aware-parsers).
