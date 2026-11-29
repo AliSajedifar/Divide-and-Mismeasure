@@ -1,0 +1,23 @@
+{
+  "profile_id": "mono2micro_static_candidate_v1.3",
+  "profile_version": "1.3",
+  "metrics": {
+    "SM": "SM_density_ordered_v1",
+    "ICP": "ICP_static_logplus1_system_v1",
+    "IFN": "IFN_entity_provider_v1",
+    "CHD_service": "CHD_service_v1",
+    "CHM_service": "CHM_service_v1",
+    "NED": "NED_entity_5_20_v1",
+    "ARI": "ARI_v1",
+    "PairPRF": "PairPRF_v1"
+  },
+  "graph_relation_scope": "distinct_entity_calls",
+  "SM_weighting": "binary_unique_directed_pair",
+  "ICP_weighting": "natural_log_plus_one",
+  "ICP_transform_stage": "after_entity_pair_aggregation",
+  "operation_scope_id": "source_named_declared_v1",
+  "tokenizer_id": "monoembed_simple_name_case_preserving_v1",
+  "cohesion_aggregation": "service_macro",
+  "cohesion_reporting": "value_with_evidence_annotations_v1.3",
+  "summary_policy": "comparable_evidence_summary_v1"
+}

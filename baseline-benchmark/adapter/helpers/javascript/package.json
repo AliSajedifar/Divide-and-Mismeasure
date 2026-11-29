@@ -1,0 +1,8 @@
+{
+  "name": "mono2micro-baseline-lexical",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": "24.21.0"},
+  "dependencies": {"@babel/parser": "8.0.5"}
+}

@@ -1,0 +1,5 @@
+schema_version: mono2micro-baseline-config-v1
+numeric_threads: 1
+python_lexical: python3.14
+java: java
+node: node

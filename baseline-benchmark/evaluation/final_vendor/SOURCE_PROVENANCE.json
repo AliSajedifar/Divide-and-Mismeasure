@@ -1,0 +1,76 @@
+[
+  {
+    "source": "mono2micro_eval/contracts.py",
+    "sha256": "a0a7b519e1dc15baf396c7e5f30256021bc3b23739796e2d905946d745b46a47",
+    "destination": "evaluation/final_vendor/contracts.py",
+    "mode": "UNMODIFIED_FULL_MODULE",
+    "local_sha256": "a0a7b519e1dc15baf396c7e5f30256021bc3b23739796e2d905946d745b46a47"
+  },
+  {
+    "source": "mono2micro_eval/publication_metrics.py",
+    "sha256": "a31787589802a67625085da10e0479429ae2f643cdbda4b25df24ea81e06450d",
+    "destination": "evaluation/final_vendor/publication_metrics.py",
+    "mode": "UNMODIFIED_FULL_MODULE",
+    "local_sha256": "a31787589802a67625085da10e0479429ae2f643cdbda4b25df24ea81e06450d"
+  },
+  {
+    "source": "mono2micro_eval/source_entity.py",
+    "sha256": "4724df330875a62f86bb3963c0f51750ef10e3d7403ea402c3d4dcfdd8333b5e",
+    "destination": "evaluation/final_vendor/source_entity.py",
+    "mode": "UNMODIFIED_FULL_MODULE",
+    "local_sha256": "4724df330875a62f86bb3963c0f51750ef10e3d7403ea402c3d4dcfdd8333b5e"
+  },
+  {
+    "source": "mono2micro_eval/metadata_repair.py",
+    "sha256": "534d9d4567032e374331e4902cdfd1a172707895e8677a967a84d05c50feb5e5",
+    "destination": "evaluation/final_vendor/metadata_repair.py",
+    "mode": "MODULE_WITH_UNUSED_STUDY_INVENTORY_REMOVED",
+    "local_sha256": "b80583a3c829fae213e278a5b3c940762f6a7b541e1cb3e560bf9e47f90e779d",
+    "removed_functions": [
+      "code_closure"
+    ]
+  },
+  {
+    "source": "mono2micro_eval/report_repair.py",
+    "sha256": "b49063e9852fdfe9d47397072cc6e2eb0a04d61cd4d9d196d5d2f22ea351c0c9",
+    "destination": "evaluation/final_vendor/report_repair.py",
+    "mode": "UNMODIFIED_FULL_MODULE",
+    "local_sha256": "b49063e9852fdfe9d47397072cc6e2eb0a04d61cd4d9d196d5d2f22ea351c0c9"
+  },
+  {
+    "source": "mono2micro_eval/metrics/structural.py",
+    "sha256": "ede3f6921ca3205a0078fd07f89dc058713371f55579d0cf492b52de07d23429",
+    "destination": "evaluation/final_vendor/metrics/structural.py",
+    "mode": "UNMODIFIED_FULL_MODULE",
+    "local_sha256": "ede3f6921ca3205a0078fd07f89dc058713371f55579d0cf492b52de07d23429"
+  },
+  {
+    "source": "mono2micro_eval/metrics/cohesion.py",
+    "sha256": "c70a8e8e7072ca2305a1d190cfd8cbacbbf0a7a9d16067eaa6d12cbb406b7abf",
+    "destination": "evaluation/final_vendor/metrics/cohesion.py",
+    "mode": "UNMODIFIED_FULL_MODULE",
+    "local_sha256": "c70a8e8e7072ca2305a1d190cfd8cbacbbf0a7a9d16067eaa6d12cbb406b7abf"
+  },
+  {
+    "source": "mono2micro_eval/dual_views.py",
+    "sha256": "3f7929277b30fa5713414d3462dbe0fa91f370e4fec9da77e46301daf58d1ace",
+    "destination": "evaluation/final_vendor/dual_views.py",
+    "mode": "UNMODIFIED_FUNCTION_EXTRACTION_IMPORT_CLOSURE_ONLY",
+    "functions": [
+      "relative_ned"
+    ],
+    "extracted_body_sha256": "c96e88c34e289181e471a8b265d9b53854adcd95dff4b8fa98eb21551df15751",
+    "local_sha256": "a4430eeefc917c56d9be7d2ecfeb1cf9a3b36f8a3cf75428996b6546572d9ebb"
+  },
+  {
+    "source": "mono2micro_eval/fractional_overlap.py",
+    "sha256": "4bf4c85781e134b525c474af61220166598e6c48e86024539d3d529a73c05a62",
+    "destination": "evaluation/final_vendor/fractional_overlap.py",
+    "mode": "UNMODIFIED_FUNCTION_EXTRACTION_IMPORT_CLOSURE_ONLY",
+    "functions": [
+      "validate_graph"
+    ],
+    "extracted_body_sha256": "52bdc57f07a723a9ad3bf49ee826f9879f474c4aadbe9794d37592533cf2385a",
+    "local_sha256": "6baa0b2174cc50237bba6a1b531a0f3fc5b47857dae4da9e6ce4704ef756318d"
+  }
+]

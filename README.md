@@ -1,8 +1,17 @@
 # Mono2Micro Benchmark
 
-This toolkit runs and evaluates microservice decomposition methods on authenticated parser output. The **Adapter** turns parser records into a verified, method-specific input package. A **Methods** launcher executes its worker and checks the native output against that package’s ordered entities. **Evaluation** joins the saved result with evidence from the same source snapshot to produce metric rows and reports.
+Choose a workflow by the result you want to produce. Each workflow has its own environment, input contract, native readers and evaluator. For cross-workflow comparisons, check the population, evidence, formula and denominator even when metric names match.
 
-The repository includes these three components and the Ticket Monster starter. For a first run, [start with Ticket Monster](#start-with-the-bundled-ticket-monster-project). Its input is already prepared. The parsers have a [separate repository](https://github.com/AliSajedifar/loss-aware-parsers).
+| Workflow | What it does | First run |
+| --- | --- | --- |
+| Decomposition-method benchmark | The root Adapter builds method-specific inputs. Methods launches workers and reads back their outputs. Evaluation joins each saved result to matching source evidence. | [Run HierDec on the bundled Ticket Monster project](#start-with-the-bundled-ticket-monster-project) |
+| [Microservice Decomposition Baseline Benchmark](baseline-benchmark/) | Four language adapters feed five baseline families. Native assignment checks and a dedicated seven-metric evaluator produce receipt-verified reports. | [Run all five baselines on Parcel](baseline-benchmark/README.md#independent-quickstart-windows-powershell) |
+
+For Baselines, start with [your own project](baseline-benchmark/docs/USAGE.md#from-your-python-source-to-a-result), compare the [five family profiles](baseline-benchmark/docs/USAGE.md#family-profiles), interpret the [local metrics](baseline-benchmark/evaluation/README.md#final-seven-metrics), or [extend a family, adapter or metric](baseline-benchmark/docs/DEVELOPMENT.md).
+
+## Decomposition-method benchmark
+
+Ticket Monster includes its prepared input. The parsers have a [separate repository](https://github.com/AliSajedifar/loss-aware-parsers).
 
 | Method | Distributed here | Execution and readback |
 | --- | --- | --- |
@@ -98,10 +107,10 @@ For new treatments or readers, follow the component contracts. [Adapter architec
 
 ## Citing this toolkit
 
-To cite this source release, use *Mono2Micro Benchmark*, version 0.1.0 [computer software], GitHub. [Versioned release](https://github.com/AliSajedifar/microservice-decomposition-benchmark/releases/tag/v0.1.0)
+To cite this source release, use *Mono2Micro Benchmark*, version 0.2.0 [computer software], GitHub. Cite the version used for your results. [v0.2.0 source release](https://github.com/AliSajedifar/microservice-decomposition-benchmark/releases/tag/v0.2.0) · [Initial v0.1.0 release](https://github.com/AliSajedifar/microservice-decomposition-benchmark/releases/tag/v0.1.0)
 
 When reporting results for a decomposition method, also cite the original work listed in the [method references](methods/NOTICES.md).
 
 ## Licenses and attribution
 
-Apache License 2.0 covers the benchmark’s own code, documentation, support scripts and authored examples. Upstream method implementations, source excerpts, corpora and separately acquired models retain their respective terms. Operators supply the exact Adapter English corpus for corpus-dependent projections and the adapted Mo2oM or Data-Centric worker for fresh runs of either method. The distribution includes their interfaces and file identities. External use remains subject to the applicable terms. No additional redistribution grant was established for the excluded materials. The Ticket Monster starter and the saved-output Orchard and Dispatch examples use the bundled inputs. The advanced FoodFrenzy example requires an existing authorized copy of the selected parser delivery. [Project license](LICENSE) · [Material-by-material disposition](LICENSING.md) · [Adapter notices](adapter/docs/NOTICES.md) · [Methods notices](methods/NOTICES.md) · [Evaluation notices](evaluation/NOTICE.md)
+Apache License 2.0 covers the benchmark’s own code, documentation, support scripts and authored examples. Upstream method implementations, source excerpts, corpora and separately acquired models retain their respective terms. Operators supply the exact Adapter English corpus for corpus-dependent projections and the adapted Mo2oM or Data-Centric worker for fresh runs of either method. The distribution includes their interfaces and file identities. External use remains subject to the applicable terms. No additional redistribution grant was established for the excluded materials. The Ticket Monster starter and the saved-output Orchard and Dispatch examples use the bundled inputs. The advanced FoodFrenzy example requires an existing authorized copy of the selected parser delivery. [Project license](LICENSE) · [Material-by-material disposition](LICENSING.md) · [Adapter notices](adapter/docs/NOTICES.md) · [Methods notices](methods/NOTICES.md) · [Evaluation notices](evaluation/NOTICE.md) · [Baseline Benchmark notices](baseline-benchmark/NOTICE.md)
