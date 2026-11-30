@@ -1,21 +1,24 @@
 # Mono2Micro Benchmark
 
-Choose a workflow by the result you want to produce. Each workflow has its own environment, input contract, native readers and evaluator. For cross-workflow comparisons, check the population, evidence, formula and denominator even when metric names match.
+Start here for the research software used in the decomposition study. Choose an entry point based on whether you want to run a benchmark, analyze source or explore a study application.
 
-| Workflow | What it does | First run |
+| Repository | What it provides | Where to start |
 | --- | --- | --- |
-| Decomposition-method benchmark | The root Adapter builds method-specific inputs. Methods launches workers and reads back their outputs. Evaluation joins each saved result to matching source evidence. | [Run HierDec on the bundled Ticket Monster project](#start-with-the-bundled-ticket-monster-project) |
-| [Microservice Decomposition Baseline Benchmark](baseline-benchmark/) | Four language adapters feed five baseline families. Native assignment checks and a dedicated seven-metric evaluator produce receipt-verified reports. | [Run all five baselines on Parcel](baseline-benchmark/README.md#independent-quickstart-windows-powershell) |
+| [Mono2Micro Benchmark](https://github.com/AliSajedifar/microservice-decomposition-benchmark) | Two workflows. The decomposition-method benchmark prepares method-specific inputs, runs workers and evaluates their native results. The Baseline Benchmark has its own four language adapters, five families and seven-metric evaluator. | [Run HierDec on the bundled Ticket Monster projection](#start-with-the-bundled-ticket-monster-project) · [Run all five baselines on Parcel](baseline-benchmark/README.md#independent-quickstart-windows-powershell) |
+| [Loss-aware parsers](https://github.com/AliSajedifar/loss-aware-parsers) | Four language-specific parsers capture source evidence and validate their native outputs. | [Choose a parser for your own project](https://github.com/AliSajedifar/loss-aware-parsers#choose-a-parser) |
+| [PetClinic Cross-Language Benchmark](https://github.com/AliSajedifar/petclinic-cross-language-benchmark) | The four application implementations used as experimental subjects in the study. | [Run a language implementation](https://github.com/AliSajedifar/petclinic-cross-language-benchmark#run-an-application) · [Trace a feature across stacks](https://github.com/AliSajedifar/petclinic-cross-language-benchmark/blob/main/docs/DEVELOPMENT.md) |
+
+The [research artifact guide](docs/RESEARCH_ARTIFACTS.md) connects the input and output contracts, developer guides, demonstrated routes and historical study snapshots.
 
 For Baselines, start with [your own project](baseline-benchmark/docs/USAGE.md#from-your-python-source-to-a-result), compare the [five family profiles](baseline-benchmark/docs/USAGE.md#family-profiles), interpret the [local metrics](baseline-benchmark/evaluation/README.md#final-seven-metrics), or [extend a family, adapter or metric](baseline-benchmark/docs/DEVELOPMENT.md).
 
 ## Benchmark applications: PetClinic across four languages
 
-The [PetClinic Cross-Language Benchmark](https://github.com/AliSajedifar/petclinic-cross-language-benchmark) provides runnable Java, JavaScript, Go and Python application subjects with a shared behavioral contract and source mappings. Use that repository to run the applications or inspect corresponding operations. This repository provides the decomposition-method and Baseline workflows.
+Use the [behavioral contract](https://github.com/AliSajedifar/petclinic-cross-language-benchmark/blob/main/benchmark/contract.yaml) to compare operations in Java, JavaScript, Go and Python. For static analysis, select the source and build metadata required by the language route. The controlled C0 cohort also has [source admission rules](https://github.com/AliSajedifar/petclinic-cross-language-benchmark/tree/c0-v1.0.0-r1-public4/benchmark/scopes). Application startup is a separate workflow.
 
 ## Decomposition-method benchmark
 
-Ticket Monster includes its prepared input. The parsers have a [separate repository](https://github.com/AliSajedifar/loss-aware-parsers).
+Each method has a profile for the input it accepts and the native output its reader can verify.
 
 | Method | Distributed here | Execution and readback |
 | --- | --- | --- |
