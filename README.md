@@ -1,14 +1,29 @@
-# Mono2Micro Benchmark
+# Divide and Mismeasure: Rethinking the Evaluation of Monolith-to-Microservice Decomposition
 
-Start here for the research software used in the decomposition study. Choose an entry point based on whether you want to run a benchmark, analyze source or explore a study application.
+This is the research artifact repository accompanying the manuscript.
 
-| Repository | What it provides | Where to start |
+[Read the manuscript (PDF)](paper/divide-and-mismeasure.pdf) · [Manuscript v1.0 release](https://github.com/AliSajedifar/Divide-and-Mismeasure/releases/tag/manuscript-v1.0) · [Explore the research software](#explore-the-research-software)
+
+Leave an application in one service and no call crosses a service boundary. The *inter-service call proportion* (ICP) measures the share of calls found in the code that cross a proposed boundary. The unsplit application gets the best possible score, zero. How much, then, does a low score tell us about where to split the code?
+
+We ran seven decomposition methods on Core20, a collection of 20 open-source applications with five each in Java, JavaScript, Go and Python. To see how much of a score came from service sizes alone, we shuffled code among services while preserving their sizes. We also tried two alternatives that need no training. One groups code by similar identifiers (names such as `OrderService` and `OrderRepository`), and the other follows the repository’s folders.
+
+Across the five methods in the identifier comparison, 97 comparable method–application pairs had lower ICP than a random split into roughly equal-sized services. **In 36 of those pairs, grouping by names alone matched or beat the method’s ICP** at the same service count. For someone evaluating a new method, that comparison tests how much the method adds beyond the organization already visible in the code.
+
+<img src="paper/figure-1.png" width="560" alt="Grouped bars show all five methods beating balanced random grouping on every application. Against identifier clustering, the share of wins ranges from 40% for MSExtractor to 100% for HierDec.">
+
+*Figure 1. Only HierDec beat identifier clustering on every comparable application. Each bar covers 20 applications, except HierDec against identifier clustering (17). A win requires strictly lower ICP.*
+
+## Explore the research software
+
+The paper records five runs per method and application on Core20 (700 method runs). The public quickstarts below demonstrate individual workflows on bundled examples. The [research artifact guide](docs/RESEARCH_ARTIFACTS.md) identifies the inputs, software versions and saved results used in the study.
+
+| What you want to do | What you will use | Where to start |
 | --- | --- | --- |
-| [Mono2Micro Benchmark](https://github.com/AliSajedifar/microservice-decomposition-benchmark) | Two workflows. The decomposition-method benchmark prepares method-specific inputs, runs workers and evaluates their native results. The Baseline Benchmark has its own four language adapters, five families and seven-metric evaluator. | [Run HierDec on the bundled Ticket Monster projection](#start-with-the-bundled-ticket-monster-project) · [Run all five baselines on Parcel](baseline-benchmark/README.md#independent-quickstart-windows-powershell) |
-| [Loss-aware parsers](https://github.com/AliSajedifar/loss-aware-parsers) | Four language-specific parsers capture source evidence and validate their native outputs. | [Choose a parser for your own project](https://github.com/AliSajedifar/loss-aware-parsers#choose-a-parser) |
-| [PetClinic Cross-Language Benchmark](https://github.com/AliSajedifar/petclinic-cross-language-benchmark) | The four application implementations used as experimental subjects in the study. | [Run a language implementation](https://github.com/AliSajedifar/petclinic-cross-language-benchmark#run-an-application) · [Trace a feature across stacks](https://github.com/AliSajedifar/petclinic-cross-language-benchmark/blob/main/docs/DEVELOPMENT.md) |
-
-The [research artifact guide](docs/RESEARCH_ARTIFACTS.md) connects the input and output contracts, developer guides, demonstrated routes and historical study snapshots.
+| Run a decomposition method | The toolkit prepares method-specific inputs, runs workers and evaluates their results. The Ticket Monster example starts with prepared Java input. | [Run HierDec on Ticket Monster](#start-with-the-bundled-ticket-monster-project) · [Method profiles and input contracts](#decomposition-method-benchmark) |
+| Try the independent Baseline Benchmark | The Parcel example runs five baseline families on a bundled Python input and writes a CSV with seven metrics per family. | [Run all five baselines on Parcel](baseline-benchmark/README.md#independent-quickstart-windows-powershell) |
+| Analyze your own project | Four language-specific parsers capture source evidence and validate their outputs. | [Choose a Java, JavaScript, Go or Python parser](https://github.com/AliSajedifar/loss-aware-parsers#choose-a-parser) |
+| Explore the PetClinic applications | Four implementations of the same clinic workflows let you follow a feature across languages. | [Run a PetClinic application](https://github.com/AliSajedifar/petclinic-cross-language-benchmark#run-an-application) · [Trace a feature across stacks](https://github.com/AliSajedifar/petclinic-cross-language-benchmark/blob/main/docs/DEVELOPMENT.md) |
 
 For Baselines, start with [your own project](baseline-benchmark/docs/USAGE.md#from-your-python-source-to-a-result), compare the [five family profiles](baseline-benchmark/docs/USAGE.md#family-profiles), interpret the [local metrics](baseline-benchmark/evaluation/README.md#final-seven-metrics), or [extend a family, adapter or metric](baseline-benchmark/docs/DEVELOPMENT.md).
 
@@ -112,9 +127,13 @@ The [small profile](methods/msextractor/examples/small.json) used seed 0, popula
 
 For new treatments or readers, follow the component contracts. [Adapter architecture](adapter/docs/ARCHITECTURE.md) · [Method workers](methods/docs/DEVELOPING_METHODS.md) · [Evaluation development](evaluation/docs/development.md)
 
+## Cite the manuscript
+
+Ali Sajedifar, Asal Khajeh, Artin Bahrami, Radmehr Rahimpour, Kiyan Rezaee, Morteza Ziabakhsh, Niloofar Nikfarjam, Sadegh Eskandari, and Mohammad M. Ghassemi. *Divide and Mismeasure: Rethinking the Evaluation of Monolith-to-Microservice Decomposition*. Research manuscript, version 1.0. [Manuscript v1.0](https://github.com/AliSajedifar/Divide-and-Mismeasure/releases/tag/manuscript-v1.0)
+
 ## Citing this toolkit
 
-To cite this source release, use *Mono2Micro Benchmark*, version 0.2.0 [computer software], GitHub. Cite the version used for your results. [v0.2.0 source release](https://github.com/AliSajedifar/microservice-decomposition-benchmark/releases/tag/v0.2.0) · [Initial v0.1.0 release](https://github.com/AliSajedifar/microservice-decomposition-benchmark/releases/tag/v0.1.0)
+To cite this source release, use *Mono2Micro Benchmark*, version 0.2.0 [computer software], GitHub. Cite the version used for your results. [v0.2.0 source release](https://github.com/AliSajedifar/Divide-and-Mismeasure/releases/tag/v0.2.0) · [Initial v0.1.0 release](https://github.com/AliSajedifar/Divide-and-Mismeasure/releases/tag/v0.1.0)
 
 When reporting results for a decomposition method, also cite the original work listed in the [method references](methods/NOTICES.md).
 

@@ -13,7 +13,7 @@ Choose by the producer, evidence and population the receiving adapter accepts. F
 
 ## Current software and demonstrated routes
 
-The [benchmark](https://github.com/AliSajedifar/microservice-decomposition-benchmark/commits/main/), [parser](https://github.com/AliSajedifar/loss-aware-parsers/commits/main/) and [application](https://github.com/AliSajedifar/petclinic-cross-language-benchmark/commits/main/) histories give the current branch revisions. For a run, record the commit actually checked out in each participating repository. The benchmark release [v0.2.0](https://github.com/AliSajedifar/microservice-decomposition-benchmark/releases/tag/v0.2.0) resolves to `1d50115f20037069e2d50b50d550efc2d7e46d7f`. The subsequent [`bb63e44` change](https://github.com/AliSajedifar/microservice-decomposition-benchmark/commit/bb63e447447e96967ef32699648446d48adfab62) added the PetClinic README reference.
+The [benchmark](https://github.com/AliSajedifar/Divide-and-Mismeasure/commits/main/), [parser](https://github.com/AliSajedifar/loss-aware-parsers/commits/main/) and [application](https://github.com/AliSajedifar/petclinic-cross-language-benchmark/commits/main/) histories give the current branch revisions. For a run, record the commit actually checked out in each participating repository. The benchmark release [v0.2.0](https://github.com/AliSajedifar/Divide-and-Mismeasure/releases/tag/v0.2.0) resolves to `1d50115f20037069e2d50b50d550efc2d7e46d7f`. The subsequent [`bb63e44` change](https://github.com/AliSajedifar/microservice-decomposition-benchmark/commit/bb63e447447e96967ef32699648446d48adfab62) added the PetClinic README reference.
 
 | Demonstration | Starting artifact or profile | What was exercised |
 |---|---|---|
